@@ -37,7 +37,27 @@ header .btn{padding:10px 16px;font-size:14px;border-radius:10px}
 .chip b{display:block;font:700 22px 'Space Grotesk',Inter,sans-serif;color:var(--lime);line-height:1}
 .chip.a{left:2%;top:16%}.chip.b{right:0;top:44%}.chip.c{left:8%;bottom:8%}
 /* demo */
-.demo .w{display:grid;grid-template-columns:1fr auto;gap:64px;align-items:center}
+.demo .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.steps{list-style:none;margin:26px 0 18px;padding:0;max-width:460px;position:relative}
+.steps:before{content:"";position:absolute;left:15px;top:18px;bottom:18px;width:2px;background:var(--line)}
+.steps li{position:relative;display:flex;gap:14px;align-items:center;padding:9px 0;color:var(--mut);transition:color .4s}
+.steps li i{flex:none;position:relative;z-index:1;width:32px;height:32px;border-radius:50%;border:2px solid var(--line);background:var(--g1);display:grid;place-items:center;font:700 13px 'Space Grotesk',Inter,sans-serif;font-style:normal;transition:all .4s}
+.steps li b{display:block;font:600 16px 'Space Grotesk',Inter,sans-serif;color:inherit}
+.steps li small{font-size:13px;color:var(--mut)}
+.steps li.on{color:#fff}.steps li.on i{border-color:var(--lime);color:var(--lime);box-shadow:0 0 0 6px rgba(205,244,100,.12)}
+.steps li.done i{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.stage{position:relative;display:grid;place-items:center;min-height:760px;perspective:1600px}
+.stage .ring{position:absolute;left:50%;top:50%;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;border:1.5px solid rgba(205,244,100,.22);opacity:0;pointer-events:none}
+.stage.live .ring{animation:ring 3.6s cubic-bezier(.2,.6,.3,1) infinite}.stage.live .ring:nth-child(2){animation-delay:1.2s}.stage.live .ring:nth-child(3){animation-delay:2.4s}
+@keyframes ring{0%{transform:scale(.55);opacity:.9}100%{transform:scale(1.9);opacity:0}}
+.stage:before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(205,244,100,.16),transparent 62%);pointer-events:none}
+.tilt{transition:transform .25s ease-out;transform-style:preserve-3d;animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.fchip{position:absolute;z-index:5;display:flex;align-items:center;gap:10px;background:rgba(18,20,24,.94);border:1px solid #353a42;border-radius:16px;padding:12px 16px;font:600 14px Inter,sans-serif;color:#fff;box-shadow:0 24px 50px -18px rgba(0,0,0,.9);opacity:0;transform:translateY(14px) scale(.96);transition:opacity .45s,transform .45s cubic-bezier(.2,.8,.3,1.2);pointer-events:none;max-width:230px}
+.fchip span{flex:none;width:28px;height:28px;border-radius:9px;background:var(--lime);color:var(--ink);display:grid;place-items:center;font-weight:800}
+.fchip.show{opacity:1;transform:none}
+.fchip.f1{left:0;top:30%}.fchip.f2{right:0;top:58%}
+
 .demo h2{margin-bottom:16px}
 .stats{display:none}
 .niches{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:8px 0 16px;max-width:460px}
@@ -154,7 +174,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
  .hero .w{gap:0}.trust{gap:10px;font-size:12.5px}.hero h1{font-size:clamp(34px,9.6vw,46px);line-height:1.02}.hv{height:230px;margin:40px -24px 0}.hv .fan img{width:150px;top:0}.hv .fan .c2{transform:translateX(-104%) rotateY(18deg) rotate(-7deg) scale(.88)}.hv .fan .c3{transform:translateX(4%) rotateY(-18deg) rotate(7deg) scale(.88)}.chip{display:none}
  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}.stats div{background:var(--g1);border:1px solid var(--line);border-radius:14px;padding:12px 10px;font-size:12.5px;color:#c9ccd1;line-height:1.3}.stats b{display:block;font:700 24px 'Space Grotesk',Inter,sans-serif;color:var(--lime);margin-bottom:2px}
  .cta{max-width:none}.tag{font-size:13px}.niches{max-width:none}.niches button{flex-direction:column;align-items:flex-start;gap:10px;padding:14px;min-width:0}.niches button .ic{width:36px;height:36px;border-radius:10px}.niches b{font-size:16px}.niches small{font-size:12.5px;margin-top:2px}
- .demo .w{gap:28px}.phone{margin:0 auto;width:300px;height:615px}.car .book{flex-basis:84%}.car-nav{display:flex}.car-nav button{display:none}
+ .demo .w{gap:28px}.phone{margin:0 auto;width:300px;height:615px}.stage{min-height:0;padding:20px 0}.stage .ring{width:300px;height:300px;margin:-150px 0 0 -150px}.fchip{display:none}.steps{margin:20px 0 14px}.car .book{flex-basis:84%}.car-nav{display:flex}.car-nav button{display:none}
  .sec{padding:68px 0}.sec h2{font-size:32px}.oans{position:static;padding:26px;min-height:0}.oans .dz{font-size:24px}.oans .rs{font-size:18px}
  .ochips{flex-direction:row;flex-wrap:wrap}.ochips button{font-size:16px;padding:11px 14px;border-radius:99px}.ochips button:after{display:none}
  .fixo{display:block}footer{padding-bottom:100px}.end h2{font-size:36px}.end{padding:80px 0}
@@ -182,9 +202,10 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 <h2>Veja uma ligação do kit acontecendo.</h2>
 <p class="lead">Escolha o comércio e acompanhe como o roteiro passa pela recepção e chega no dono.</p>
 <div class="niches" role="group" aria-label="Escolha o comércio"><button type="button" aria-pressed="true" data-n="0"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 15a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM8.1 8.1 20 20M8.1 15.9 20 4"/></svg></span><span><b>Barbearia</b><small>Pega o contato</small></span></button><button type="button" aria-pressed="false" data-n="1"><span class="ic"><svg viewBox="0 0 24 24"><path d="M7 2v8a2 2 0 0 0 4 0V2M9 10v12M17 2c-2 0-3 3-3 6s1 4 3 4v10"/></svg></span><span><b>Restaurante</b><small>Marca a reunião</small></span></button><button type="button" aria-pressed="false" data-n="2"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="5" cy="10" r="2"/><circle cx="9" cy="5" r="2"/><circle cx="15" cy="5" r="2"/><circle cx="19" cy="10" r="2"/><path d="M12 12c-3 0-6 4-6 7 0 2 2 2 3 2s2-1 3-1 2 1 3 1 3 0 3-2c0-3-3-7-6-7z"/></svg></span><span><b>Pet shop</b><small>Agenda o retorno</small></span></button><button type="button" aria-pressed="false" data-n="3"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 4v5a5 5 0 0 0 10 0V4M9 14v2a5 5 0 0 0 10 0v-3"/><circle cx="19" cy="11" r="2"/></svg></span><span><b>Clínica</b><small>Fala com o doutor</small></span></button></div>
+<ol class="steps" id="steps"><li><i>1</i><span><b>Passa pela recepção</b><small>"Quem cuida do Google de vocês aí?"</small></span></li><li><i>2</i><span><b>Pega nome e horário do dono</b><small>Sem parecer vendedor</small></span></li><li><i>3</i><span><b>Marca a reunião ou o retorno</b><small>"Amanhã às 10h ou quinta às 15h?"</small></span></li></ol>
 <button id="rep" class="rep" type="button">Ver de novo</button>
 </div>
-<div class="phone" aria-label="Exemplo de ligação do kit"><div class="scr"><div class="island"></div>
+<div class="stage" id="stage"><i class="ring"></i><i class="ring"></i><i class="ring"></i><div class="fchip f1" id="fc1"><span>✓</span>Passou pela recepção</div><div class="fchip f2" id="fc2"><span>✓</span><em id="fc2t" style="font-style:normal">Contato do dono</em></div><div class="tilt" id="tilt"><div class="phone" aria-label="Exemplo de ligação do kit"><div class="scr"><div class="island"></div>
 <div class="sbar"><span>9:41</span><svg width="52" height="10" viewBox="0 0 62 12" aria-hidden="true"><g fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="36" y="1" width="22" height="10" rx="3" fill="none" stroke="#fff" stroke-opacity=".5"/><rect x="38" y="3" width="15" height="6" rx="1.5"/><rect x="59" y="4" width="2" height="4" rx="1" fill-opacity=".5"/></g><path d="M23 4.5a8 8 0 0 1 10 0M25 7a4.5 4.5 0 0 1 6 0M27.3 9.4a1 1 0 0 1 1.4 0" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></div>
 <div class="call"><div class="av" id="av" aria-hidden="true">BB</div><b id="pnome">Barbearia do bairro</b><small id="pst">Chamando…</small></div>
 <div class="feed" id="feed" aria-live="polite"></div>
@@ -193,7 +214,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 <span><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="1"/><circle cx="12" cy="6" r="1"/><circle cx="18" cy="6" r="1"/><circle cx="6" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="18" cy="12" r="1"/><circle cx="12" cy="18" r="1"/></svg></span>
 <span><svg viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></span>
 <span class="hang"><svg viewBox="0 0 24 24"><path d="M3 15c5-5 13-5 18 0l-2.5 2.5-3.5-1.5v-3a10 10 0 0 0-6 0v3l-3.5 1.5z" fill="#fff" stroke="none"/></svg></span>
-</div><div class="hbar"></div></div></div>
+</div><div class="hbar"></div></div></div></div></div>
 </div></section>
 
 
@@ -302,17 +323,20 @@ function tick(){sec++;pst.textContent='Em ligação · '+('0'+Math.floor(sec/60)
 var red=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function clear(){T.forEach(clearTimeout);T=[];clearInterval(clk);feed.innerHTML=''}
 function add(m){var ty=document.getElementById('ty');if(ty)ty.remove();var d=document.createElement('div');
- if(m[0]==='ok'){d.className='ok';d.textContent='✓ '+m[1];clearInterval(clk);pst.textContent='Ligação encerrada'}
+ if(m[0]==='ok'){d.className='ok';d.textContent='✓ '+m[1];document.getElementById('fc2t').textContent=m[1].split(':')[0];stage(4);clearInterval(clk);pst.textContent='Ligação encerrada'}
  else{d.className='m '+m[0];var q=document.createElement('span');q.className='q';q.textContent=m[0]==='v'?'Você':'Comércio';d.appendChild(q);d.appendChild(document.createTextNode(m[1]))}
  feed.appendChild(d);while(feed.scrollHeight>feed.clientHeight&&feed.children.length>1)feed.removeChild(feed.firstChild)}
-function play(i){clear();cur=i;var c=N[i];document.getElementById('pnome').textContent=c.n;document.getElementById('av').textContent=c.e;sec=0;pst.textContent='Em ligação · 00:00';if(!red)clk=setInterval(tick,1000);
+var stp=document.querySelectorAll('#steps li'),stg=document.getElementById('stage'),fc1=document.getElementById('fc1'),fc2=document.getElementById('fc2');
+function stage(n){stp.forEach(function(li,k){li.classList.toggle('on',k===n-1&&n<4);li.classList.toggle('done',k<n-1||n>=4)});fc1.classList.toggle('show',n>=2);fc2.classList.toggle('show',n>=4);stg.classList.toggle('live',n>=1&&n<4)}
+function play(i){clear();cur=i;stage(1);var c=N[i];document.getElementById('pnome').textContent=c.n;document.getElementById('av').textContent=c.e;sec=0;pst.textContent='Em ligação · 00:00';if(!red)clk=setInterval(tick,1000);
  if(red){c.s.forEach(add);return}
- var t=300;c.s.forEach(function(m){
+ var t=300,half=Math.floor(c.s.length/2);c.s.forEach(function(m,k){if(k===2)T.push(setTimeout(function(){stage(2)},t));if(k===half+1)T.push(setTimeout(function(){stage(3)},t));
   if(m[0]==='o'){T.push(setTimeout(function(){var d=document.createElement('div');d.className='typing';d.innerHTML='<i></i><i></i><i></i>';d.id='ty';feed.appendChild(d)},t));t+=700}
   T.push(setTimeout(function(){add(m)},t));t+=m[0]==='v'?1500:1100});
 }
 document.querySelectorAll('.niches button').forEach(function(b){b.onclick=function(){document.querySelectorAll('.niches button').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');play(+b.dataset.n);try{rlEv('nicho_demo',b.querySelector('b').textContent)}catch(e){}}});
 document.getElementById('rep').onclick=function(){play(cur)};
+(function(){var st=document.getElementById('stage'),tl=document.getElementById('tilt');if(red||!matchMedia('(hover:hover)').matches)return;st.addEventListener('mousemove',function(e){var r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;tl.style.transform='rotateY('+(x*14)+'deg) rotateX('+(-y*10)+'deg)'});st.addEventListener('mouseleave',function(){tl.style.transform=''})})();
 var started=false;if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!started){started=true;play(0)}},{threshold:.4});io.observe(feed)}else play(0);
 
 var O=[["\"Tá caro.\"","\"Entendo. Caro comparado com o quê? Se um cliente novo por mês vier por isso, quanto ele vale pra você?\"","Depois, ofereça o pacote básico. Você não baixa o preço: você muda o pacote."],
