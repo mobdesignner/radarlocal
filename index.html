@@ -298,7 +298,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mut);fo
 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 10px}.cmp .cr{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 8px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}.cmp .cr i{font-style:normal;font-size:12px;color:var(--mut)}.cmp .cr s{font:700 22px/1.1 "Space Grotesk";color:#ff6b6b;text-decoration-thickness:2px}.cmp .cr b{font:700 22px/1.1 "Space Grotesk";color:var(--ac)}.cmp .cr em{font-style:normal;font-size:11.5px;color:var(--mut)}.cmp .ok{border-color:rgba(205,244,100,.5);background:rgba(205,244,100,.07)}.eco{display:block;font-size:13px;color:var(--tx,#e8e8e8)}
 .fx-in>div{min-width:0}.fx-in small{white-space:normal}
 .fixo{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none}
-.fx-in{display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(17,19,24,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(205,244,100,.45);border-radius:18px;padding:10px 10px 10px 16px;box-shadow:0 18px 40px -10px rgba(0,0,0,.8)}.fx-in b{display:block;font:700 20px/1.1 "Space Grotesk";color:var(--ac)}.fx-in small{white-space:nowrap;display:block;font-size:11.5px;color:var(--mut);margin-top:2px}.fixo .btn{flex:none;padding:14px 22px;border-radius:13px;box-shadow:none}
+.fx-in{display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(17,19,24,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(205,244,100,.45);border-radius:18px;padding:10px 10px 10px 16px;box-shadow:0 18px 40px -10px rgba(0,0,0,.8)}.fx-in b.fx-a{font-size:16px}.fx-in b{display:block;font:700 20px/1.1 "Space Grotesk",Inter,system-ui,sans-serif;color:var(--ac)}.fx-in small{white-space:nowrap;display:block;font-size:11.5px;color:var(--mut);margin-top:2px}.fixo .btn{flex:none;padding:14px 22px;border-radius:13px;box-shadow:none}
 .fixo{transform:translateY(130%);transition:transform .35s}.fixo.on{transform:none}@media(max-width:760px){.fixo{display:block}.sec{padding:70px 0}}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.on{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.fatura b:after{animation:none;transform:scaleX(1)}}
@@ -556,7 +556,7 @@ fbq('track','PageView');
 </div></section>
 
 <footer><div class="w"><span>Radar Local · prospecção para comércio local</span><span>Pagamento processado pela Cakto</span></div></footer>
-<div class="fixo"><div class="fx-in"><div><b class="vp2">R$ 47</b><small id="fxs">ou 11x de R$ 5,24 · até 27/11</small></div><a class="btn b1 buy" href="#">Quero o meu</a></div></div>
+<div class="fixo"><div class="fx-in"><div><b class="fx-a">Planos a partir de R$&nbsp;44,90</b><small>Vitalício R$ 87,90 · ou mensal</small></div><a class="btn b1 fx-ver" href="#preco">Ver planos</a></div></div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
@@ -567,7 +567,8 @@ var _q=location.search||'';document.querySelectorAll('a.buy').forEach(function(a
 // ===== preço (28/11): vitalício R$ 87,90 e mensal R$ 44,90 (já com a taxa da Cakto) =====
 var PRECO=87.9;
 document.querySelectorAll('.vp').forEach(function(e){e.textContent='por R$ 87,90'});document.querySelectorAll('.vp2').forEach(function(e){e.textContent='R$ 87,90'});document.querySelectorAll('.vpn').forEach(function(e){e.textContent='87,90'});
-(function(){var f=document.getElementById('fxs');if(f)f.textContent='ou 12x de R$ 9,06'})();
+document.querySelectorAll('a.fx-ver').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var el=document.getElementById('preco');if(el)el.scrollIntoView({behavior:'smooth',block:'start'});try{rlEv('clique_planos','barra')}catch(_){}})});
+
 document.querySelectorAll('#preco .p2c').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});c.addEventListener('touchstart',function(){c.classList.add('toque')},{passive:true});c.addEventListener('touchend',function(){setTimeout(function(){c.classList.remove('toque')},120)},{passive:true})});
 document.querySelectorAll('#preco .p2-seg [data-v]').forEach(function(b){b.onclick=function(){document.querySelectorAll('#preco .p2-seg [data-v]').forEach(function(x){x.classList.toggle('on',x===b)});var el=document.getElementById(b.dataset.v);el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('foco');setTimeout(function(){el.classList.remove('foco')},1200)}});
 fbq('track','ViewContent',{content_name:'Radar Local',content_category:'radar',value:PRECO,currency:'BRL'});
@@ -611,7 +612,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
  var v=document.querySelector('.hvis');if(v&&matchMedia('(pointer:fine)').matches){v.addEventListener('mousemove',function(e){var r=v.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
   v.querySelectorAll('.ph1,.ph2,.demo').forEach(function(el,i){var k=[18,-14,10][i];el.style.marginLeft=(x*k)+'px';el.style.marginTop=(y*k)+'px'})})}})();
 // ===== botão fixo no celular só depois do topo =====
-(function(){var f=document.querySelector('.fixo'),t=document.getElementById('teste');function v(){var lim=t?t.offsetTop+t.offsetHeight-innerHeight*.4:520;f.classList.toggle('on',scrollY>lim)}addEventListener('scroll',v,{passive:true});v()})();
+(function(){var f=document.querySelector('.fixo'),t=document.getElementById('teste');var pr=document.getElementById('preco');function v(){var lim=t?t.offsetTop+t.offsetHeight-innerHeight*.4:520,r=pr?pr.getBoundingClientRect():null,nos=r&&r.top<innerHeight*.6&&r.bottom>innerHeight*.4;f.classList.toggle('on',scrollY>lim&&!nos)}addEventListener('scroll',v,{passive:true});v()})();
 // ===== animação de entrada =====
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.12});
 document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
