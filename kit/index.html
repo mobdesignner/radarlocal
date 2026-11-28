@@ -180,7 +180,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
  .fixo{display:block}footer{padding-bottom:100px}.end h2{font-size:36px}.end{padding:80px 0}
  .buyrow .btn{flex:1 1 100%}.ticket{padding:26px}.ticket .tot b{font-size:40px}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header><div class="w"><a class="logo" href="#"><span class="lg"></span>Radar <b>Local</b></a><a class="btn buy" href="#">Quero o kit</a></div></header>
 
@@ -320,7 +320,7 @@ var N=[
 ];
 var feed=document.getElementById('feed'),T=[],cur=0,clk=null,sec=0,pst=document.getElementById('pst');
 function tick(){sec++;pst.textContent='Em ligação · '+('0'+Math.floor(sec/60)).slice(-2)+':'+('0'+sec%60).slice(-2)}
-var red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var red=false;
 function clear(){T.forEach(clearTimeout);T=[];clearInterval(clk);feed.innerHTML=''}
 function add(m){var ty=document.getElementById('ty');if(ty)ty.remove();var d=document.createElement('div');
  if(m[0]==='ok'){d.className='ok';d.textContent='✓ '+m[1];document.getElementById('fc2t').textContent=m[1].split(':')[0];stage(4);clearInterval(clk);pst.textContent='Ligação encerrada'}
