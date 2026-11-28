@@ -25,8 +25,7 @@ header .btn{padding:10px 16px;font-size:14px;border-radius:10px}
 .hero .w{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;position:relative}
 .tag{display:inline-flex;align-items:center;gap:8px;font:600 14px Inter,sans-serif;color:#dfe2e6;border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:99px;padding:7px 14px 7px 10px;margin-bottom:22px}
 .tag i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(205,244,100,.18)}
-.hero h1{font-size:clamp(50px,5.2vw,66px);line-height:.94;letter-spacing:-.045em;margin:0 0 22px}
-.hero h1 span{display:block;color:var(--lime)}
+.hero h1{font-size:clamp(50px,4.8vw,62px);line-height:.94;letter-spacing:-.045em;margin:0 0 22px}
 .hero .sub{font-size:19px;color:#c3c6cc;margin:0 0 30px;max-width:44ch}
 .cta{display:flex;flex-direction:column;gap:14px;max-width:440px}
 .cta .btn{font-size:18px;padding:20px 26px;box-shadow:0 20px 50px -18px rgba(205,244,100,.6)}
@@ -34,13 +33,22 @@ header .btn{padding:10px 16px;font-size:14px;border-radius:10px}
 .hv{position:relative;height:520px}
 .hv .fan{height:100%;margin:0;max-width:none}
 .hv .fan img{top:40px;width:290px}
-.hv.mob{display:none}
 .chip{position:absolute;z-index:5;background:rgba(18,20,24,.92);border:1px solid #343841;border-radius:14px;padding:10px 14px;font:600 14px Inter,sans-serif;color:#fff;box-shadow:0 20px 40px -15px rgba(0,0,0,.8);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .chip b{display:block;font:700 22px 'Space Grotesk',Inter,sans-serif;color:var(--lime);line-height:1}
 .chip.a{left:2%;top:16%}.chip.b{right:0;top:44%}.chip.c{left:8%;bottom:8%}
 /* demo */
 .demo .w{display:grid;grid-template-columns:1fr auto;gap:64px;align-items:center}
 .demo h2{margin-bottom:16px}
+.stats{display:none}
+.niches{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 16px;max-width:460px}
+.niches button{display:flex;align-items:center;gap:12px;text-align:left;background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:16px;padding:14px;cursor:pointer;color:var(--tx);font:inherit}
+.niches button .ic{flex:none;width:40px;height:40px;border-radius:12px;background:var(--g2);display:grid;place-items:center}
+.niches svg{width:21px;height:21px;fill:none;stroke:#c9ccd1;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.niches b{display:block;font:600 16px 'Space Grotesk',Inter,sans-serif;color:#fff}
+.niches small{display:block;font-size:12.5px;color:var(--mut);line-height:1.3}
+.niches button[aria-pressed=true]{border-color:var(--lime);background:rgba(205,244,100,.07)}
+.niches button[aria-pressed=true] .ic{background:var(--lime)}.niches button[aria-pressed=true] svg{stroke:var(--ink)}
+.niches button[aria-pressed=true] small{color:var(--lime)}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
 .tabs button{font:600 15px Inter,sans-serif;background:transparent;color:#c9ccd1;border:1px solid var(--line);border-radius:99px;padding:10px 16px;cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--lime);color:var(--ink);border-color:var(--lime)}
@@ -49,11 +57,11 @@ header .btn{padding:10px 16px;font-size:14px;border-radius:10px}
 .phone:before{content:"";position:absolute;right:-3px;top:150px;width:3px;height:70px;border-radius:0 3px 3px 0;background:#3a3e45}
 .phone:after{content:"";position:absolute;left:-3px;top:120px;width:3px;height:44px;border-radius:3px 0 0 3px;background:#3a3e45;box-shadow:0 64px 0 #3a3e45,0 120px 0 #3a3e45}
 .scr{position:relative;height:100%;border-radius:46px;overflow:hidden;background:radial-gradient(120% 60% at 50% 0%,#1f2a12 0%,#0d0f12 55%,#08090b 100%);display:flex;flex-direction:column}
-.island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:96px;height:28px;border-radius:20px;background:#000;z-index:3}
-.sbar{display:flex;justify-content:space-between;align-items:center;padding:15px 28px 0;height:46px;font:600 14px Inter,sans-serif;color:#fff}
+.island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:78px;height:24px;border-radius:20px;background:#000;z-index:3}
+.sbar{display:flex;justify-content:space-between;align-items:center;padding:14px 26px 0 34px;height:44px;font:600 13px Inter,sans-serif;color:#fff}
 .sbar svg{display:block}
 .call{text-align:center;padding:10px 16px 8px}
-.av{width:56px;height:56px;margin:0 auto 8px;border-radius:50%;background:linear-gradient(145deg,#2c3320,#15181c);border:1px solid rgba(205,244,100,.35);display:grid;place-items:center;font-size:28px}
+.av{width:56px;height:56px;margin:0 auto 8px;border-radius:50%;background:linear-gradient(145deg,#2c3320,#15181c);border:1px solid rgba(205,244,100,.35);display:grid;place-items:center;font:700 20px 'Space Grotesk',Inter,sans-serif;color:var(--lime)}
 .call b{display:block;font:600 19px 'Space Grotesk',Inter,sans-serif;color:#fff}
 .call small{color:var(--lime);font:500 13.5px Inter,sans-serif}
 .feed{flex:1;overflow:hidden;padding:6px 14px 10px;display:flex;flex-direction:column;gap:9px;justify-content:flex-end;-webkit-mask:linear-gradient(transparent,#000 18%);mask:linear-gradient(transparent,#000 18%)}
@@ -136,7 +144,9 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 @media(max-width:900px){.vs,.who{grid-template-columns:1fr}.col{padding:24px}.fan{height:300px;margin-bottom:40px}.fan img{width:180px}.mid .btn{width:100%}}
 @media(max-width:900px){
  .hero{padding:28px 0 56px}.hero .w,.obg,.offer,.demo .w{grid-template-columns:minmax(0,1fr)}.hero .w>*,.obg>*,.offer>*,.demo .w>*{min-width:0}.hero h1{font-size:50px}.hero .sub{font-size:17px}
- .hv.desk{display:none}.hv.mob{display:block;height:320px;margin:0 -24px 8px}.hv.mob .fan img{width:190px;top:20px}.chip{padding:8px 11px;font-size:12.5px}.chip b{font-size:18px}.chip.a{left:12px;top:6%}.chip.b{right:12px;top:42%}.chip.c{left:16px;bottom:4%}.cta{max-width:none}.tag{font-size:13px}
+ .hero .w{gap:0}.trust{gap:10px;font-size:12.5px}.hero h1{font-size:clamp(34px,9.6vw,46px);line-height:1.02}.hv{height:230px;margin:40px -24px 0}.hv .fan img{width:150px;top:0}.hv .fan .c2{transform:translateX(-104%) rotateY(18deg) rotate(-7deg) scale(.88)}.hv .fan .c3{transform:translateX(4%) rotateY(-18deg) rotate(7deg) scale(.88)}.chip{display:none}
+ .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}.stats div{background:var(--g1);border:1px solid var(--line);border-radius:14px;padding:12px 10px;font-size:12.5px;color:#c9ccd1;line-height:1.3}.stats b{display:block;font:700 24px 'Space Grotesk',Inter,sans-serif;color:var(--lime);margin-bottom:2px}
+ .cta{max-width:none}.tag{font-size:13px}.niches{max-width:none}
  .demo .w{gap:28px}.phone{margin:0 auto;width:300px;height:615px}.shelf{grid-template-columns:1fr;gap:44px}.book img{max-width:280px}
  .sec{padding:68px 0}.sec h2{font-size:32px}.oans{position:static;padding:26px;min-height:0}.oans .dz{font-size:24px}.oans .rs{font-size:18px}
  .ochips{flex-direction:row;flex-wrap:wrap}.ochips button{font-size:16px;padding:11px 14px;border-radius:99px}.ochips button:after{display:none}
@@ -150,29 +160,26 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 <section class="hero"><div class="w">
 <div class="ht">
 <div class="tag"><i></i>Para quem vende para comércio local</div>
-<h1>Chegue no dono. <span>Feche o cliente.</span></h1>
-<div class="hv mob" aria-hidden="true"><div class="fan"><img class="c2" src="acesso-kfc7/Scripts-por-Nicho-Radar-Local.webp" alt="" width="331" height="468"><img class="c3" src="acesso-kfc7/Entrega-que-Segura-Cliente-Radar-Local.webp" alt="" width="331" height="468"><img class="c1" src="acesso-kfc7/Kit-Fecha-Cliente-Radar-Local.webp" alt="" width="331" height="468"></div>
-<div class="chip a"><b>16</b>nichos prontos</div><div class="chip b"><b>12</b>objeções respondidas</div><div class="chip c"><b>66</b>páginas diretas</div></div>
-
-<p class="sub">Os roteiros de ligação, WhatsApp, visita e direct que levam a conversa do "quem cuida do Google de vocês?" até o contrato assinado. Para qualquer serviço, em qualquer nicho.</p>
+<h1>Cada ligação que trava é um cliente indo pro concorrente.</h1>
+<p class="sub">Tem comércio no seu bairro precisando do seu serviço agora. Com os roteiros certos, você chega no dono, responde qualquer objeção e fecha contrato que paga todo mês.</p>
 <div class="cta"><a class="btn buy" href="#">Quero o kit por R$ 14,90</a>
 <div class="trust"><span>Acesso na hora</span><span>Garantia de 7 dias</span><span>Pix ou cartão</span></div></div>
 </div>
-<div class="hv desk" aria-hidden="true"><div class="fan"><img class="c2" src="acesso-kfc7/Scripts-por-Nicho-Radar-Local.webp" alt="" width="331" height="468"><img class="c3" src="acesso-kfc7/Entrega-que-Segura-Cliente-Radar-Local.webp" alt="" width="331" height="468"><img class="c1" src="acesso-kfc7/Kit-Fecha-Cliente-Radar-Local.webp" alt="" width="331" height="468"></div>
+<div class="hv" aria-hidden="true"><div class="fan"><img class="c2" src="acesso-kfc7/Scripts-por-Nicho-Radar-Local.webp" alt="" width="331" height="468"><img class="c3" src="acesso-kfc7/Entrega-que-Segura-Cliente-Radar-Local.webp" alt="" width="331" height="468"><img class="c1" src="acesso-kfc7/Kit-Fecha-Cliente-Radar-Local.webp" alt="" width="331" height="468"></div>
 <div class="chip a"><b>16</b>nichos prontos</div><div class="chip b"><b>12</b>objeções respondidas</div><div class="chip c"><b>66</b>páginas diretas</div></div>
+<div class="stats" aria-label="O que vem no kit"><div><b>16</b>nichos prontos</div><div><b>12</b>objeções respondidas</div><div><b>66</b>páginas diretas</div></div>
 </div></section>
 
 <section class="sec alt demo"><div class="w">
 <div>
 <h2>Veja uma ligação do kit acontecendo.</h2>
 <p class="lead">Escolha o comércio e acompanhe como o roteiro passa pela recepção e chega no dono.</p>
-<div class="tabs" role="group" aria-label="Escolha o nicho">
-<button type="button" aria-pressed="true" data-n="0">Barbearia</button><button type="button" aria-pressed="false" data-n="1">Restaurante</button><button type="button" aria-pressed="false" data-n="2">Pet shop</button><button type="button" aria-pressed="false" data-n="3">Clínica</button></div>
+<div class="niches" role="group" aria-label="Escolha o comércio"><button type="button" aria-pressed="true" data-n="0"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 15a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM8.1 8.1 20 20M8.1 15.9 20 4"/></svg></span><span><b>Barbearia</b><small>Pega o contato do dono</small></span></button><button type="button" aria-pressed="false" data-n="1"><span class="ic"><svg viewBox="0 0 24 24"><path d="M7 2v8a2 2 0 0 0 4 0V2M9 10v12M17 2c-2 0-3 3-3 6s1 4 3 4v10"/></svg></span><span><b>Restaurante</b><small>Marca a reunião</small></span></button><button type="button" aria-pressed="false" data-n="2"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="5" cy="10" r="2"/><circle cx="9" cy="5" r="2"/><circle cx="15" cy="5" r="2"/><circle cx="19" cy="10" r="2"/><path d="M12 12c-3 0-6 4-6 7 0 2 2 2 3 2s2-1 3-1 2 1 3 1 3 0 3-2c0-3-3-7-6-7z"/></svg></span><span><b>Pet shop</b><small>Agenda o retorno</small></span></button><button type="button" aria-pressed="false" data-n="3"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 4v5a5 5 0 0 0 10 0V4M9 14v2a5 5 0 0 0 10 0v-3"/><circle cx="19" cy="11" r="2"/></svg></span><span><b>Clínica</b><small>Fala com o doutor</small></span></button></div>
 <button id="rep" class="rep" type="button">Ver de novo</button>
 </div>
 <div class="phone" aria-label="Exemplo de ligação do kit"><div class="scr"><div class="island"></div>
-<div class="sbar"><span>9:41</span><svg width="62" height="12" viewBox="0 0 62 12" aria-hidden="true"><g fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="36" y="1" width="22" height="10" rx="3" fill="none" stroke="#fff" stroke-opacity=".5"/><rect x="38" y="3" width="15" height="6" rx="1.5"/><rect x="59" y="4" width="2" height="4" rx="1" fill-opacity=".5"/></g><path d="M23 4.5a8 8 0 0 1 10 0M25 7a4.5 4.5 0 0 1 6 0M27.3 9.4a1 1 0 0 1 1.4 0" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></div>
-<div class="call"><div class="av" id="av" aria-hidden="true">✂️</div><b id="pnome">Barbearia do bairro</b><small id="pst">Chamando…</small></div>
+<div class="sbar"><span>9:41</span><svg width="52" height="10" viewBox="0 0 62 12" aria-hidden="true"><g fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="36" y="1" width="22" height="10" rx="3" fill="none" stroke="#fff" stroke-opacity=".5"/><rect x="38" y="3" width="15" height="6" rx="1.5"/><rect x="59" y="4" width="2" height="4" rx="1" fill-opacity=".5"/></g><path d="M23 4.5a8 8 0 0 1 10 0M25 7a4.5 4.5 0 0 1 6 0M27.3 9.4a1 1 0 0 1 1.4 0" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></div>
+<div class="call"><div class="av" id="av" aria-hidden="true">BB</div><b id="pnome">Barbearia do bairro</b><small id="pst">Chamando…</small></div>
 <div class="feed" id="feed" aria-live="polite"></div>
 <div class="ctrl" aria-hidden="true">
 <span><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4M3 3l18 18"/></svg></span>
@@ -276,10 +283,10 @@ var CHECKOUT="https://pay.cakto.com.br/wz2rpuy_1384617";
 var _q=location.search||'';document.querySelectorAll('a.buy').forEach(function(a){a.href=CHECKOUT+_q});
 
 var N=[
- {n:"Barbearia do bairro",e:"✂️",s:[["o","Barbearia, bom dia!"],["v","Oi, tudo bem? Quem cuida do Google e do Instagram de vocês aí?"],["o","Quem cuida é o dono, mas ele não chegou."],["v","Ah, beleza. Que horário ele costuma estar? É sobre o perfil de vocês no Google."],["o","Ele chega umas 10h."],["v","Show! Ele tem um WhatsApp que eu possa mandar? É rapidinho."],["o","Anota aí: 11 9…"],["ok","Contato do dono e horário anotados"]]},
- {n:"Restaurante da esquina",e:"🍝",s:[["o","Alô, restaurante."],["v","Oi! Falo com o responsável?"],["o","Sou eu mesmo."],["v","Prazer! Vi que vocês têm nota boa no Google, mas o cardápio lá é uma foto difícil de ler no celular."],["v","Preparei um cardápio digital de exemplo pra vocês. Te mostro em 10 minutinhos: amanhã às 10h ou quinta às 15h?"],["o","Quinta às 15h pode ser."],["ok","Reunião marcada: quinta, 15h"]]},
- {n:"Pet shop",e:"🐾",s:[["o","Pet shop, boa tarde!"],["v","Oi, tudo bem? Quem cuida do Instagram de vocês aí?"],["o","É a dona, ela tá no banho e tosa agora."],["v","Tranquilo, não quero atrapalhar. Qual o melhor horário pra falar com ela?"],["o","De manhã, antes das 10h."],["v","Perfeito, ligo amanhã às 9h. Qual o nome dela?"],["o","Carla."],["ok","Retorno marcado: amanhã, 9h, com a Carla"]]},
- {n:"Clínica",e:"🦷",s:[["o","Clínica, bom dia."],["v","Bom dia! Quem cuida do perfil de vocês no Google?"],["o","É o doutor, mas ele está atendendo."],["v","Entendo. Que horário ele costuma ter uma folga? É sobre o perfil da clínica no Google."],["o","Entre 13h e 14h."],["v","Ótimo, ligo às 13h. Pode avisar que é o [seu nome]?"],["ok","Retorno marcado: 13h, com o responsável"]]}
+ {n:"Barbearia do bairro",e:"BB",s:[["o","Barbearia, bom dia!"],["v","Oi, tudo bem? Quem cuida do Google e do Instagram de vocês aí?"],["o","Quem cuida é o dono, mas ele não chegou."],["v","Ah, beleza. Que horário ele costuma estar? É sobre o perfil de vocês no Google."],["o","Ele chega umas 10h."],["v","Show! Ele tem um WhatsApp que eu possa mandar? É rapidinho."],["o","Anota aí: 11 9…"],["ok","Contato do dono e horário anotados"]]},
+ {n:"Restaurante da esquina",e:"RE",s:[["o","Alô, restaurante."],["v","Oi! Falo com o responsável?"],["o","Sou eu mesmo."],["v","Prazer! Vi que vocês têm nota boa no Google, mas o cardápio lá é uma foto difícil de ler no celular."],["v","Preparei um cardápio digital de exemplo pra vocês. Te mostro em 10 minutinhos: amanhã às 10h ou quinta às 15h?"],["o","Quinta às 15h pode ser."],["ok","Reunião marcada: quinta, 15h"]]},
+ {n:"Pet shop",e:"PS",s:[["o","Pet shop, boa tarde!"],["v","Oi, tudo bem? Quem cuida do Instagram de vocês aí?"],["o","É a dona, ela tá no banho e tosa agora."],["v","Tranquilo, não quero atrapalhar. Qual o melhor horário pra falar com ela?"],["o","De manhã, antes das 10h."],["v","Perfeito, ligo amanhã às 9h. Qual o nome dela?"],["o","Carla."],["ok","Retorno marcado: amanhã, 9h, com a Carla"]]},
+ {n:"Clínica",e:"CL",s:[["o","Clínica, bom dia."],["v","Bom dia! Quem cuida do perfil de vocês no Google?"],["o","É o doutor, mas ele está atendendo."],["v","Entendo. Que horário ele costuma ter uma folga? É sobre o perfil da clínica no Google."],["o","Entre 13h e 14h."],["v","Ótimo, ligo às 13h. Pode avisar que é o [seu nome]?"],["ok","Retorno marcado: 13h, com o responsável"]]}
 ];
 var feed=document.getElementById('feed'),T=[],cur=0,clk=null,sec=0,pst=document.getElementById('pst');
 function tick(){sec++;pst.textContent='Em ligação · '+('0'+Math.floor(sec/60)).slice(-2)+':'+('0'+sec%60).slice(-2)}
@@ -295,7 +302,7 @@ function play(i){clear();cur=i;var c=N[i];document.getElementById('pnome').textC
   if(m[0]==='o'){T.push(setTimeout(function(){var d=document.createElement('div');d.className='typing';d.innerHTML='<i></i><i></i><i></i>';d.id='ty';feed.appendChild(d)},t));t+=700}
   T.push(setTimeout(function(){add(m)},t));t+=m[0]==='v'?1500:1100});
 }
-document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');play(+b.dataset.n);try{rlEv('nicho_demo',b.textContent)}catch(e){}}});
+document.querySelectorAll('.niches button').forEach(function(b){b.onclick=function(){document.querySelectorAll('.niches button').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');play(+b.dataset.n);try{rlEv('nicho_demo',b.querySelector('b').textContent)}catch(e){}}});
 document.getElementById('rep').onclick=function(){play(cur)};
 var started=false;if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!started){started=true;play(0)}},{threshold:.4});io.observe(feed)}else play(0);
 
