@@ -481,27 +481,27 @@ fbq('track','PageView');
 #preco .p2c li:before{content:"";flex:none;width:17px;height:17px;margin-top:1px;border-radius:50%;background:var(--ac) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23141a00' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4L18 8'/%3E%3C/svg%3E") center/11px no-repeat}
 #preco .p2c li.no{color:#7f838b}#preco .p2c li.no:before{background:#34363b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M8 8l8 8M16 8l-8 8'/%3E%3C/svg%3E") center/10px no-repeat}
 #preco .p2c li b{color:var(--tx)}
-#preco .p2c.top{background:linear-gradient(180deg,#1c2014,#16180f);border-color:rgba(205,244,100,.55);box-shadow:0 30px 70px -35px rgba(205,244,100,.45)}
-#preco .p2c.top .bt{background:var(--ac);color:var(--ink);box-shadow:0 10px 26px -10px rgba(205,244,100,.7)}
-#preco .p2c.top .v i{color:var(--ac);font-weight:600}
+#preco .p2c.p2top{background:linear-gradient(180deg,#1c2014,#16180f);border-color:rgba(205,244,100,.55);box-shadow:0 30px 70px -35px rgba(205,244,100,.45)}
+#preco .p2c.p2top .bt{background:var(--ac);color:var(--ink);box-shadow:0 10px 26px -10px rgba(205,244,100,.7)}
+#preco .p2c.p2top .v i{color:var(--ac);font-weight:600}
 #preco .p2c .selo{position:absolute;top:-12px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;background:var(--ac);color:var(--ink);font-size:12.5px;font-weight:700;padding:4px 11px;border-radius:8px;white-space:nowrap}
 #preco .p2c.foco{outline:2px solid rgba(205,244,100,.5);outline-offset:3px}
 #preco .p2c{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s,outline-color .3s;will-change:transform;isolation:isolate}
 #preco .p2c:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;opacity:0;transition:opacity .35s;background:radial-gradient(360px circle at var(--mx,50%) var(--my,0%),rgba(205,244,100,.14),transparent 60%)}
 #preco .p2c .selo{z-index:2}
-@media(hover:hover){#preco .p2c:hover{transform:translateY(-6px);border-color:rgba(205,244,100,.35)}#preco .p2c:hover:before{opacity:1}#preco .p2c.top:hover{border-color:var(--ac);box-shadow:0 40px 80px -30px rgba(205,244,100,.55)}#preco .p2c:hover li:before{transform:scale(1.12)}}
+@media(hover:hover){#preco .p2c:hover{transform:translateY(-6px);border-color:rgba(205,244,100,.35)}#preco .p2c:hover:before{opacity:1}#preco .p2c.p2top:hover{border-color:var(--ac);box-shadow:0 40px 80px -30px rgba(205,244,100,.55)}#preco .p2c:hover li:before{transform:scale(1.12)}}
 #preco .p2c li:before{transition:transform .25s}
 #preco .p2c .bt{position:relative;overflow:hidden;transition:transform .2s,box-shadow .25s,background .25s}
 #preco .p2c .bt:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .6s}
 #preco .p2c .bt:hover:after{left:130%}
-#preco .p2c .bt:hover{transform:translateY(-1px)}#preco .p2c.top .bt:hover{box-shadow:0 14px 34px -10px rgba(205,244,100,.85)}#preco .p2m .bt:hover{background:#2c3037}
+#preco .p2c .bt:hover{transform:translateY(-1px)}#preco .p2c.p2top .bt:hover{box-shadow:0 14px 34px -10px rgba(205,244,100,.85)}#preco .p2m .bt:hover{background:#2c3037}
 #preco .p2c .bt:active{transform:scale(.97)}
-#preco .p2c.top .bt:after{animation:p2brilho 4s ease-in-out 1.5s infinite}
+#preco .p2c.p2top .bt:after{animation:p2brilho 4s ease-in-out 1.5s infinite}
 @keyframes p2brilho{0%,70%{left:-60%}100%{left:130%}}
 #preco .p2c.toque{transform:scale(.985)}
-#preco .p2c.top .v b{display:inline-block;transition:transform .35s cubic-bezier(.2,.8,.2,1)}@media(hover:hover){#preco .p2c.top:hover .v b{transform:scale(1.06)}}
+#preco .p2c.p2top .v b{display:inline-block;transition:transform .35s cubic-bezier(.2,.8,.2,1)}@media(hover:hover){#preco .p2c.p2top:hover .v b{transform:scale(1.06)}}
 #preco .p2-rod{text-align:center;color:var(--mut);font-size:12.5px;margin-top:22px}
-@media(max-width:700px){#preco .p2{grid-template-columns:1fr;gap:26px;margin-top:38px}#preco .p2c.top{order:-1}#preco .p2m .rs{display:none}#preco .p2m .v{margin-top:22px}}
+@media(max-width:700px){#preco .p2{grid-template-columns:1fr;gap:26px;margin-top:38px}#preco .p2c.p2top{order:-1}#preco .p2m .rs{display:none}#preco .p2m .v{margin-top:22px}}
 </style>
 <div class="p2-hd">
   <span class="eb">Preço</span><h2>Escolha seu plano.<br><span>O vitalício custa menos que 2&nbsp;meses.</span></h2>
@@ -519,7 +519,7 @@ fbq('track','PageView');
       <li>Captura ilimitada no Google Maps</li><li>Mensagens prontas e modo ligação</li><li>Gerador de sites para clientes</li><li>Programa para Windows e app Android</li>
       <li class="no">Acesso só enquanto pagar · cancele quando quiser</li></ul>
   </div>
-  <div class="p2c top rv" id="p2v">
+  <div class="p2c p2top rv" id="p2v">
     <span class="selo"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 8l4.5 3L12 4l4.5 7L21 8l-2 11H5z"/></svg>Mais escolhido</span>
     <h3>Vitalício</h3><div class="s">Paga uma vez, usa pra sempre</div>
     <span class="rs"><s>R$ 538,80</s> em 12 meses de mensal</span>
