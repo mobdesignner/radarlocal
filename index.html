@@ -456,33 +456,75 @@ fbq('track','PageView');
 </div></section>
 
 <section class="sec alt" id="preco"><div class="w">
-  <div style="text-align:center"><span class="eb">Preço</span><h2>Pague uma vez.<br><span class="hl">Seu pra sempre.</span></h2></div>
-  <div class="pr rv">
-    <span class="tag" id="tagp">LANÇAMENTO · ATÉ 27/11</span>
-    <div class="crono" id="crono" hidden><span>O preço de lançamento acaba em</span><div class="cr-n"><b id="crH">00</b><i>h</i><b id="crM">00</b><i>min</i><b id="crS">00</b><i>s</i></div><small>Hoje, 27/11, às 23:59. Depois: R$&nbsp;87.</small></div>
-    <h3>Radar Local Completo</h3>
-    <p class="de" id="dep">Ferramentas parecidas cobram cerca de <s>R$ 97 por mês</s>. Depois de 27/11: <s>R$ 87</s></p>
-    <div class="vl"><small>R$</small><span id="vlp">47</span></div>
-    <p class="parc" id="parc">ou <b>11x de R$ 5,24</b> no cartão</p>
-    <p class="un">pagamento único · Pix ou cartão</p>
-    <ul>
-      <li>Programa para Windows + acesso pelo celular</li>
-      <li>App Android que funciona sem PC</li>
-      <li>Captura ilimitada no Google Maps, score e diagnóstico</li>
-      <li>WhatsApp, propostas com Pix, rota e pipeline</li>
-      <li><b>Gerador de sites institucionais para os seus clientes</b></li>
-      <li>Atualizações automáticas e licença vitalícia</li>
-    </ul>
-    <a class="btn b1 buy" href="#"><span class="bl">Quero o meu <span class="vp">por R$ 47</span></span> →</a>
-    <p class="mini" style="text-align:center">Acesso liberado por e-mail logo após o pagamento.</p>
+<style>
+#preco .p2-hd{text-align:center}#preco .p2-hd h2 span{color:var(--ac)}
+#preco .p2-seg{display:inline-flex;gap:4px;padding:5px;margin-top:22px;border-radius:14px;background:#14161a;border:1px solid var(--line)}
+#preco .p2-seg span{padding:9px 16px;border-radius:10px;font-size:14px;font-weight:600;color:var(--mut);display:flex;align-items:center;gap:8px;cursor:pointer}
+#preco .p2-seg span.on{background:#23262c;color:var(--tx)}
+#preco .p2-seg em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--ac);background:rgba(205,244,100,.12);padding:2px 7px;border-radius:6px}
+#preco .p2-gar{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:12px;font-size:13.5px;color:var(--mut)}
+#preco .p2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:44px auto 0;max-width:780px;text-align:left}
+#preco .p2c{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 24px 26px;transition:outline-color .3s}
+#preco .p2c h3{font-size:19px;font-weight:700;margin:0}
+#preco .p2c .s{color:var(--mut);font-size:15px;margin-top:4px}
+#preco .p2c .rs{display:block;margin-top:22px;min-height:21px;font-size:14px;color:#8a8e96}#preco .p2c .rs s{color:#7f838b}
+#preco .p2c .v{display:flex;align-items:baseline;gap:6px;margin-top:4px}
+#preco .p2c .v small{font-size:17px;color:var(--mut);font-weight:500}
+#preco .p2c .v b{font-size:48px;font-weight:800;letter-spacing:-.035em;line-height:1;font-family:"Space Grotesk",Inter,sans-serif}
+#preco .p2c .v i{font-style:normal;color:var(--mut);font-size:16px;margin-left:2px}
+#preco .p2c .d{font-size:13.5px;color:var(--mut);margin-top:8px}#preco .p2c .d b{color:var(--tx)}
+#preco .p2c .bt{display:block;text-align:center;margin-top:20px;padding:14px;border-radius:12px;font-weight:700;font-size:15.5px;text-decoration:none;background:#23262c;color:var(--tx)}
+#preco .p2c hr{border:0;border-top:1px solid var(--line);margin:24px 0 20px}
+#preco .p2c .ip{font-weight:700;font-size:14.5px;margin:0 0 12px}
+#preco .p2c ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+#preco .p2c li{display:flex;gap:11px;font-size:14.5px;color:#dcdee2;line-height:1.4;padding:0}
+#preco .p2c li:before{content:"";flex:none;width:17px;height:17px;margin-top:1px;border-radius:50%;background:var(--ac) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23141a00' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4L18 8'/%3E%3C/svg%3E") center/11px no-repeat}
+#preco .p2c li.no{color:#7f838b}#preco .p2c li.no:before{background:#34363b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M8 8l8 8M16 8l-8 8'/%3E%3C/svg%3E") center/10px no-repeat}
+#preco .p2c li b{color:var(--tx)}
+#preco .p2c.top{background:linear-gradient(180deg,#1c2014,#16180f);border-color:rgba(205,244,100,.55);box-shadow:0 30px 70px -35px rgba(205,244,100,.45)}
+#preco .p2c.top .bt{background:var(--ac);color:var(--ink);box-shadow:0 10px 26px -10px rgba(205,244,100,.7)}
+#preco .p2c.top .v i{color:var(--ac);font-weight:600}
+#preco .p2c .selo{position:absolute;top:-12px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:6px;background:var(--ac);color:var(--ink);font-size:12.5px;font-weight:700;padding:4px 11px;border-radius:8px;white-space:nowrap}
+#preco .p2c.foco{outline:2px solid rgba(205,244,100,.5);outline-offset:3px}
+#preco .p2-rod{text-align:center;color:var(--mut);font-size:12.5px;margin-top:22px}
+@media(max-width:700px){#preco .p2{grid-template-columns:1fr;gap:26px;margin-top:38px}#preco .p2c.top{order:-1}#preco .p2m .rs{display:none}#preco .p2m .v{margin-top:22px}}
+</style>
+<div class="p2-hd">
+  <span class="eb">Preço</span><h2>Escolha seu plano.<br><span>O vitalício custa menos que 2&nbsp;meses.</span></h2>
+  <div class="p2-seg"><span role="button" tabindex="0" data-v="p2m">Mensal</span><span role="button" tabindex="0" class="on" data-v="p2v">Vitalício <em>Economize 83%</em></span></div>
+  <div class="p2-gar"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.5 8 11 4.6-1.5 8-6 8-11V5zm-1.2 13.6-3.4-3.4 1.4-1.4 2 2 4.6-4.6 1.4 1.4z"/></svg>Garantia de 7 dias · Pix ou cartão</div>
+</div>
+<div class="p2">
+  <div class="p2c p2m rv" id="p2m">
+    <h3>Mensal</h3><div class="s">Para testar no seu ritmo</div>
+    <span class="rs">&nbsp;</span>
+    <div class="v"><small>R$</small><b>44,90</b><i>/mês</i></div>
+    <div class="d">Menos de <b>R$ 1,50</b> por dia</div>
+    <a class="bt buym" href="#">Assinar o mensal</a>
+    <hr><p class="ip">Inclui:</p><ul>
+      <li>Captura ilimitada no Google Maps</li><li>Mensagens prontas e modo ligação</li><li>Gerador de sites para clientes</li><li>Programa para Windows e app Android</li>
+      <li class="no">Acesso só enquanto pagar · cancele quando quiser</li></ul>
   </div>
-  <div class="gar"><i>7 dias</i><p><b>Garantia incondicional.</b> Testou e não gostou? Peça o dinheiro de volta em até 7 dias, sem justificativa.</p></div>
+  <div class="p2c top rv" id="p2v">
+    <span class="selo"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 8l4.5 3L12 4l4.5 7L21 8l-2 11H5z"/></svg>Mais escolhido</span>
+    <h3>Vitalício</h3><div class="s">Paga uma vez, usa pra sempre</div>
+    <span class="rs"><s>R$ 538,80</s> em 12 meses de mensal</span>
+    <div class="v"><small>R$</small><b>87,90</b><i>/uma vez</i></div>
+    <div class="d">ou <b>12x de R$ 9,06</b> no cartão</div>
+    <a class="bt buy" href="#">Quero o vitalício</a>
+    <hr><p class="ip">Inclui:</p><ul>
+      <li>Captura ilimitada no Google Maps</li><li>Mensagens prontas e modo ligação</li><li>Gerador de sites para clientes</li><li>Programa para Windows e app Android</li>
+      <li><span><b>Acesso para sempre</b> e atualizações futuras</span></li></ul>
+  </div>
+</div>
+<p class="p2-rod">Pagamento seguro pela Cakto · acesso liberado na hora no seu&nbsp;e&#8209;mail</p>
+<div class="gar"><i>7 dias</i><p><b>Garantia incondicional.</b> Testou e não gostou? Peça o dinheiro de volta em até 7 dias, sem justificativa.</p></div>
 </div></section>
 
 <section class="sec"><div class="w">
   <div style="text-align:center"><span class="eb">Perguntas frequentes</span><h2>Antes de você perguntar</h2></div>
   <div class="fq">
-    <details><summary>Tem mensalidade escondida?</summary><p>Não. É pagamento único e a licença é sua pra sempre, com as atualizações.</p></details>
+    <details><summary>Tem mensalidade escondida?</summary><p>Não. O vitalício é pagamento único e a licença é sua pra sempre, com as atualizações. Se preferir, existe o plano mensal, que você cancela quando quiser.</p></details>
     <details><summary>Como funcionam os sites para os meus clientes?</summary><p>No Radar você abre o comércio e clica em gerar site. Ele monta um site institucional com os dados do Google e a estrutura do ramo. Você ajusta clicando nos textos e fotos e publica com 1 clique, com link próprio ou no domínio do cliente. O valor que você cobra pelo site é seu.</p></details>
     <details><summary>Preciso pagar algo a mais para publicar os sites?</summary><p>A publicação usa uma conta gratuita do Netlify, que você cria em 2 minutos. Domínio próprio (.com.br) é opcional e pago à parte pelo cliente.</p></details>
     <details><summary>Funciona no iPhone?</summary><p>Sim: o programa roda no PC e você acessa pelo celular (iPhone ou Android) por um link. Sem PC, o app funciona no Android.</p></details>
@@ -508,11 +550,11 @@ var ICO={"logo": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor
 // ===== checkout (mantém as UTMs do anúncio) =====
 var CHECKOUT="https://pay.cakto.com.br/n5sqxui_1348794";
 var _q=location.search||'';document.querySelectorAll('a.buy').forEach(function(a){a.href=CHECKOUT+_q});document.querySelectorAll('a.buym').forEach(function(a){a.href='https://pay.cakto.com.br/aovu5uu_1383992'+_q});
-// ===== preço: lançamento até 27/11 23:59 (Brasília), depois R$ 87 =====
-var FIM=Date.UTC(2026,10,28,3,0,0);var lanc=Date.now()<FIM;var PRECO=lanc?47:87;
-if(!lanc){document.querySelectorAll('.vp').forEach(function(e){e.textContent='por R$ 87'});document.querySelectorAll('.vp2').forEach(function(e){e.textContent='R$ 87'});
- document.getElementById('vlp').textContent='87';document.querySelectorAll('.vpn').forEach(function(e){e.textContent='87'});document.getElementById('fxs').textContent='ou 12x de R$ 8,99';document.getElementById('parc').innerHTML='ou <b>12x de R$ 8,99</b> no cartão';document.getElementById('tagp').textContent='PAGAMENTO ÚNICO · VITALÍCIO';document.getElementById('dep').innerHTML='Pague uma vez e use pra sempre, com as atualizações.';
- }
+// ===== preço (28/11): vitalício R$ 87,90 e mensal R$ 44,90 (já com a taxa da Cakto) =====
+var PRECO=87.9;
+document.querySelectorAll('.vp').forEach(function(e){e.textContent='por R$ 87,90'});document.querySelectorAll('.vp2').forEach(function(e){e.textContent='R$ 87,90'});document.querySelectorAll('.vpn').forEach(function(e){e.textContent='87,90'});
+(function(){var f=document.getElementById('fxs');if(f)f.textContent='ou 12x de R$ 9,06'})();
+document.querySelectorAll('#preco .p2-seg [data-v]').forEach(function(b){b.onclick=function(){document.querySelectorAll('#preco .p2-seg [data-v]').forEach(function(x){x.classList.toggle('on',x===b)});var el=document.getElementById(b.dataset.v);el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('foco');setTimeout(function(){el.classList.remove('foco')},1200)}});
 fbq('track','ViewContent',{content_name:'Radar Local',content_category:'radar',value:PRECO,currency:'BRL'});
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.buy');if(a){fbq('track','InitiateCheckout',{content_name:'Radar Local',value:PRECO,currency:'BRL'})}},true);
 // ===== contador próprio (sem dados pessoais) =====
@@ -524,7 +566,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
  rlEv('visita');
  addEventListener('scroll',function(){var h=document.documentElement;if((scrollY+innerHeight)/h.scrollHeight>.5)rlEv('leu_50')},{passive:true});
  var pr=document.getElementById('preco');if(pr&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){rlEv('viu_preco');o.disconnect()}},{threshold:.35});o.observe(pr)}
- document.addEventListener('click',function(e){var m=e.target.closest&&e.target.closest('a.buym');if(m){rlEv('clique_comprar','mensal');try{fbq('track','InitiateCheckout',{content_name:'Radar Local Mensal',value:47,currency:'BRL'})}catch(_){}}},true);
+ document.addEventListener('click',function(e){var m=e.target.closest&&e.target.closest('a.buym');if(m){rlEv('clique_comprar','mensal');try{fbq('track','InitiateCheckout',{content_name:'Radar Local Mensal',value:44.9,currency:'BRL'})}catch(_){}}},true);
  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.buy');if(a)rlEv('clique_comprar',(a.closest('section,header,.fixo')||{}).id||(a.closest('.fixo')?'barra':'')||'')},true);
 })();
 // ===== palavra que gira no título =====
