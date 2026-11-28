@@ -332,7 +332,7 @@ fbq('track','PageView');
 <header class="top"><div class="w">
   <a class="logo" href="#"><i><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#cdf464" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5" stroke-opacity=".45"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/><circle cx="12" cy="12" r="1.4" fill="#cdf464"/></svg></i><span>Radar <em>Local</em></span></a>
   <nav><a href="#teste">Teste grátis</a><a href="#como">Como funciona</a><a href="#sites">Sites prontos</a><a href="#preco">Preço</a></nav>
-  <a class="btn b1 buy" href="#">Quero o meu</a>
+  <a class="btn b1 fx-ver" href="#preco">Ver planos</a>
 </div></header>
 
 <section class="hero"><div class="w hg">
@@ -567,7 +567,7 @@ var _q=location.search||'';document.querySelectorAll('a.buy').forEach(function(a
 // ===== preço (28/11): vitalício R$ 87,90 e mensal R$ 44,90 (já com a taxa da Cakto) =====
 var PRECO=87.9;
 document.querySelectorAll('.vp').forEach(function(e){e.textContent='por R$ 87,90'});document.querySelectorAll('.vp2').forEach(function(e){e.textContent='R$ 87,90'});document.querySelectorAll('.vpn').forEach(function(e){e.textContent='87,90'});
-document.querySelectorAll('a.fx-ver').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var el=document.getElementById('preco');if(el)el.scrollIntoView({behavior:'smooth',block:'start'});try{rlEv('clique_planos','barra')}catch(_){}})});
+document.querySelectorAll('a.fx-ver,a[href="#preco"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var el=document.querySelector('#preco .p2')||document.getElementById('preco');if(el){var hd=document.querySelector('header.top'),off=(hd?hd.offsetHeight:0)+(innerWidth<=700?28:36);scrollTo({top:el.getBoundingClientRect().top+scrollY-off,behavior:'smooth'})}try{rlEv('clique_planos',a.closest('header')?'topo':a.closest('.fixo')?'barra':'link')}catch(_){}})});
 
 document.querySelectorAll('#preco .p2c').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});c.addEventListener('touchstart',function(){c.classList.add('toque')},{passive:true});c.addEventListener('touchend',function(){setTimeout(function(){c.classList.remove('toque')},120)},{passive:true})});
 document.querySelectorAll('#preco .p2-seg [data-v]').forEach(function(b){b.onclick=function(){document.querySelectorAll('#preco .p2-seg [data-v]').forEach(function(x){x.classList.toggle('on',x===b)});var el=document.getElementById(b.dataset.v);el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('foco');setTimeout(function(){el.classList.remove('foco')},1200)}});
