@@ -20,33 +20,54 @@ header .w{display:flex;justify-content:space-between;align-items:center;height:6
 .logo{font:600 17px 'Space Grotesk',Inter,sans-serif;display:flex;gap:9px;align-items:center;color:#fff;text-decoration:none}.logo b{color:var(--lime)}
 .lg{width:20px;height:20px;border-radius:50%;border:2.5px solid var(--lime);position:relative}.lg:after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--lime)}
 header .btn{padding:10px 16px;font-size:14px;border-radius:10px}
-.hero{padding:64px 0 72px;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;right:-260px;top:-180px;width:900px;height:900px;border-radius:50%;background:repeating-radial-gradient(circle,rgba(205,244,100,.09) 0 1.5px,transparent 1.5px 90px);mask:radial-gradient(circle,#000 30%,transparent 70%);-webkit-mask:radial-gradient(circle,#000 30%,transparent 70%);pointer-events:none}
-.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;position:relative}
-.hero h1{font-size:64px;line-height:.98;margin:0 0 22px;max-width:11ch}
-.hero .sub{font-size:19px;color:#c3c6cc;margin:0 0 30px;max-width:46ch}
-.buyrow{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.pp{display:flex;flex-direction:column;line-height:1.1}.pp b{font:700 34px 'Space Grotesk',Inter,sans-serif;color:#fff;white-space:nowrap}.pp span{font-size:14px;color:var(--mut)}
-.inc{margin:28px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;font-size:15px;color:#c9ccd1}
-.inc li{padding-left:24px;position:relative}.inc li:before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;border-radius:4px;background:var(--lime)}
-.phone{width:min(360px,100%);margin:0 auto;background:#050607;border-radius:42px;padding:12px;border:1px solid #30343c;box-shadow:0 60px 120px -40px rgba(205,244,100,.28),0 0 0 8px #15171b}
-.scr{background:var(--g1);border-radius:32px;overflow:hidden;height:600px;display:flex;flex-direction:column}
-.ptop{padding:16px 18px 12px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px}
-.av{width:40px;height:40px;border-radius:50%;background:var(--g2);display:grid;place-items:center;font-size:19px}
-.ptop b{display:block;font:600 15px 'Space Grotesk',Inter,sans-serif;color:#fff}.ptop small{color:var(--lime);font-size:12.5px}
-.tabs{display:flex;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
-.tabs button{flex:none;font:600 13px Inter;background:transparent;color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:6px 12px;cursor:pointer}
+.hero{padding:44px 0 80px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;left:50%;top:50%;width:1100px;height:1100px;transform:translate(-8%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(205,244,100,.16),transparent 55%),repeating-radial-gradient(circle,rgba(205,244,100,.10) 0 1.5px,transparent 1.5px 80px);mask:radial-gradient(circle,#000 25%,transparent 66%);-webkit-mask:radial-gradient(circle,#000 25%,transparent 66%);pointer-events:none}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;position:relative}
+.tag{display:inline-flex;align-items:center;gap:8px;font:600 14px Inter,sans-serif;color:#dfe2e6;border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:99px;padding:7px 14px 7px 10px;margin-bottom:22px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(205,244,100,.18)}
+.hero h1{font-size:clamp(50px,5.2vw,66px);line-height:.94;letter-spacing:-.045em;margin:0 0 22px}
+.hero h1 span{display:block;color:var(--lime)}
+.hero .sub{font-size:19px;color:#c3c6cc;margin:0 0 30px;max-width:44ch}
+.cta{display:flex;flex-direction:column;gap:14px;max-width:440px}
+.cta .btn{font-size:18px;padding:20px 26px;box-shadow:0 20px 50px -18px rgba(205,244,100,.6)}
+.trust{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:#b9bdc4}.trust span{display:flex;align-items:center;gap:6px}.trust span:before{content:"✓";color:var(--lime);font-weight:800}
+.hv{position:relative;height:520px}
+.hv .fan{height:100%;margin:0;max-width:none}
+.hv .fan img{top:40px;width:290px}
+.hv.mob{display:none}
+.chip{position:absolute;z-index:5;background:rgba(18,20,24,.92);border:1px solid #343841;border-radius:14px;padding:10px 14px;font:600 14px Inter,sans-serif;color:#fff;box-shadow:0 20px 40px -15px rgba(0,0,0,.8);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.chip b{display:block;font:700 22px 'Space Grotesk',Inter,sans-serif;color:var(--lime);line-height:1}
+.chip.a{left:2%;top:16%}.chip.b{right:0;top:44%}.chip.c{left:8%;bottom:8%}
+/* demo */
+.demo .w{display:grid;grid-template-columns:1fr auto;gap:64px;align-items:center}
+.demo h2{margin-bottom:16px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
+.tabs button{font:600 15px Inter,sans-serif;background:transparent;color:#c9ccd1;border:1px solid var(--line);border-radius:99px;padding:10px 16px;cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--lime);color:var(--ink);border-color:var(--lime)}
-.feed{flex:1;overflow:hidden;padding:16px 14px;display:flex;flex-direction:column;gap:10px;justify-content:flex-end}
-.m{max-width:84%;padding:10px 13px;border-radius:16px;font-size:14.2px;line-height:1.45;animation:in .35s ease both}
+.rep{background:none;border:0;color:var(--mut);font:600 14px Inter,sans-serif;cursor:pointer;padding:6px 0;text-decoration:underline;text-underline-offset:3px}
+.phone{position:relative;width:312px;height:640px;border-radius:56px;padding:11px;background:linear-gradient(150deg,#555b64 0%,#1d2025 22%,#0d0e10 50%,#2a2d33 80%,#4a4f57 100%);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.18),0 70px 120px -40px rgba(205,244,100,.30),0 30px 60px -20px rgba(0,0,0,.9)}
+.phone:before{content:"";position:absolute;right:-3px;top:150px;width:3px;height:70px;border-radius:0 3px 3px 0;background:#3a3e45}
+.phone:after{content:"";position:absolute;left:-3px;top:120px;width:3px;height:44px;border-radius:3px 0 0 3px;background:#3a3e45;box-shadow:0 64px 0 #3a3e45,0 120px 0 #3a3e45}
+.scr{position:relative;height:100%;border-radius:46px;overflow:hidden;background:radial-gradient(120% 60% at 50% 0%,#1f2a12 0%,#0d0f12 55%,#08090b 100%);display:flex;flex-direction:column}
+.island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:96px;height:28px;border-radius:20px;background:#000;z-index:3}
+.sbar{display:flex;justify-content:space-between;align-items:center;padding:15px 28px 0;height:46px;font:600 14px Inter,sans-serif;color:#fff}
+.sbar svg{display:block}
+.call{text-align:center;padding:10px 16px 8px}
+.av{width:56px;height:56px;margin:0 auto 8px;border-radius:50%;background:linear-gradient(145deg,#2c3320,#15181c);border:1px solid rgba(205,244,100,.35);display:grid;place-items:center;font-size:28px}
+.call b{display:block;font:600 19px 'Space Grotesk',Inter,sans-serif;color:#fff}
+.call small{color:var(--lime);font:500 13.5px Inter,sans-serif}
+.feed{flex:1;overflow:hidden;padding:6px 14px 10px;display:flex;flex-direction:column;gap:9px;justify-content:flex-end;-webkit-mask:linear-gradient(transparent,#000 18%);mask:linear-gradient(transparent,#000 18%)}
+.ctrl{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:10px 22px 24px;justify-items:center}
+.ctrl span{width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center}
+.ctrl span.hang{background:#ff3b30}
+.ctrl svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hbar{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:110px;height:4px;border-radius:4px;background:rgba(255,255,255,.55)}
+.m{max-width:86%;padding:9px 12px;border-radius:16px;font-size:13.6px;line-height:1.45;animation:in .35s ease both}
 .m.v{align-self:flex-end;background:var(--lime);color:var(--ink);border-bottom-right-radius:5px}
 .m.o{align-self:flex-start;background:#262a32;color:var(--tx);border-bottom-left-radius:5px}
 .m .q{display:block;font:700 11px Inter;opacity:.65;margin-bottom:2px}
 .ok{align-self:center;background:rgba(205,244,100,.12);border:1px solid rgba(205,244,100,.5);color:var(--lime);font:700 13.5px Inter;border-radius:99px;padding:8px 14px;animation:in .35s ease both}
 .typing{align-self:flex-start;background:#262a32;border-radius:16px;padding:12px 14px;display:flex;gap:4px}.typing i{width:6px;height:6px;border-radius:50%;background:var(--mut);animation:b 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
-.pbot{padding:12px 14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--mut)}
-.pbot button{background:var(--g2);border:1px solid var(--line);color:#fff;border-radius:10px;padding:8px 12px;font:600 13px Inter;cursor:pointer}
-.cap{text-align:center;font-size:14px;color:var(--mut);margin-top:16px}
 @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @keyframes b{0%,60%,100%{opacity:.3}30%{opacity:1}}
 .sec{padding:96px 0;overflow-x:clip}.alt{background:var(--g1);border-block:1px solid var(--line)}
@@ -64,7 +85,8 @@ header .btn{padding:10px 16px;font-size:14px;border-radius:10px}
 .oans .ps{font-size:15px;color:#555b63;margin:0}
 .oans .from{display:inline-block;margin-top:22px;font:700 13px Inter;color:#4a6b00;background:#e3f2b8;border-radius:8px;padding:5px 10px}
 .shelf{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.book img{width:100%;aspect-ratio:331/468;object-fit:cover;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,0,0,.8);margin-bottom:20px;display:block}
+.book img.th{width:92px;aspect-ratio:331/468;margin-bottom:16px;border-radius:8px;border:1px solid var(--line);display:block}
+.xbook img{width:100%;aspect-ratio:331/468;object-fit:cover;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,0,0,.8);margin-bottom:20px;display:block}
 .book h3{font-size:24px;margin-bottom:4px}.book .pg{font-size:14px;color:var(--lime);font-weight:600;margin-bottom:14px}
 .book ul{margin:0;padding:0;list-style:none;font-size:15px;color:#d0d3d8}.book li{padding:8px 0;border-top:1px solid var(--line)}
 .strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:24px;padding:4px 24px 24px;margin:0 -24px;scrollbar-width:thin}
@@ -96,7 +118,6 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 .fixo{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;transform:translateY(150%);transition:transform .3s}.fixo.on{transform:none}
 .fx{display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(18,20,24,.97);border:1px solid rgba(205,244,100,.45);border-radius:18px;padding:10px 10px 10px 16px}
 .fx b{font:700 21px 'Space Grotesk',Inter,sans-serif;color:#fff;display:block;line-height:1.1}.fx small{color:var(--mut);font-size:12.5px}.fx .btn{padding:13px 18px;font-size:15px;border-radius:12px}
-.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.trust span{font-size:13.5px;color:#d6d9de;border:1px solid var(--line);border-radius:99px;padding:6px 12px;background:rgba(255,255,255,.02)}
 .vs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .col{border-radius:22px;padding:30px;border:1px solid var(--line)}
 .col h3{font-size:22px;margin-bottom:16px}
@@ -114,11 +135,12 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 .who div{border-top:2px solid var(--lime);padding-top:20px}.who h3{font-size:22px;margin-bottom:8px}.who p{color:#c3c6cc;margin:0}
 @media(max-width:900px){.vs,.who{grid-template-columns:1fr}.col{padding:24px}.fan{height:300px;margin-bottom:40px}.fan img{width:180px}.mid .btn{width:100%}}
 @media(max-width:900px){
- .hero{padding:36px 0 56px}.hero .w,.obg,.offer{grid-template-columns:minmax(0,1fr)}.hero .w>*,.obg>*,.offer>*{min-width:0}.hero h1{font-size:44px}.hero .sub{font-size:17px}
- .inc{grid-template-columns:1fr}.shelf{grid-template-columns:1fr;gap:44px}.book img{max-width:280px}
+ .hero{padding:28px 0 56px}.hero .w,.obg,.offer,.demo .w{grid-template-columns:minmax(0,1fr)}.hero .w>*,.obg>*,.offer>*,.demo .w>*{min-width:0}.hero h1{font-size:50px}.hero .sub{font-size:17px}
+ .hv.desk{display:none}.hv.mob{display:block;height:320px;margin:0 -24px 8px}.hv.mob .fan img{width:190px;top:20px}.chip{padding:8px 11px;font-size:12.5px}.chip b{font-size:18px}.chip.a{left:12px;top:6%}.chip.b{right:12px;top:42%}.chip.c{left:16px;bottom:4%}.cta{max-width:none}.tag{font-size:13px}
+ .demo .w{gap:28px}.phone{margin:0 auto;width:300px;height:615px}.shelf{grid-template-columns:1fr;gap:44px}.book img{max-width:280px}
  .sec{padding:68px 0}.sec h2{font-size:32px}.oans{position:static;padding:26px;min-height:0}.oans .dz{font-size:24px}.oans .rs{font-size:18px}
  .ochips{flex-direction:row;flex-wrap:wrap}.ochips button{font-size:16px;padding:11px 14px;border-radius:99px}.ochips button:after{display:none}
- .scr{height:540px}.fixo{display:block}footer{padding-bottom:100px}.end h2{font-size:36px}.end{padding:80px 0}
+ .fixo{display:block}footer{padding-bottom:100px}.end h2{font-size:36px}.end{padding:80px 0}
  .buyrow .btn{flex:1 1 100%}.ticket{padding:26px}.ticket .tot b{font-size:40px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -126,24 +148,38 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 <header><div class="w"><a class="logo" href="#"><span class="lg"></span>Radar <b>Local</b></a><a class="btn buy" href="#">Quero o kit</a></div></header>
 
 <section class="hero"><div class="w">
-<div>
-<h1>Saiba o que falar até o dono dizer sim.</h1>
-<p class="sub">Roteiros de ligação, WhatsApp, visita e direct para vender qualquer serviço a comércio local. Do "quem cuida do Google de vocês?" até o contrato assinado.</p>
-<div class="buyrow"><a class="btn buy" href="#">Quero o Kit Fecha Cliente</a><div class="pp"><b>R$ 14,90</b><span>3 e-books, pagamento único</span></div></div>
-<div class="trust"><span>Acesso imediato</span><span>Garantia de 7 dias</span><span>Pix ou cartão</span></div>
-<ul class="inc"><li>Como chegar no dono pela recepção</li><li>16 nichos com roteiro pronto</li><li>12 objeções respondidas</li><li>Preço, proposta e contrato</li></ul>
+<div class="ht">
+<div class="tag"><i></i>Para quem vende para comércio local</div>
+<h1>Chegue no dono. <span>Feche o cliente.</span></h1>
+<div class="hv mob" aria-hidden="true"><div class="fan"><img class="c2" src="acesso-kfc7/Scripts-por-Nicho-Radar-Local.webp" alt="" width="331" height="468"><img class="c3" src="acesso-kfc7/Entrega-que-Segura-Cliente-Radar-Local.webp" alt="" width="331" height="468"><img class="c1" src="acesso-kfc7/Kit-Fecha-Cliente-Radar-Local.webp" alt="" width="331" height="468"></div>
+<div class="chip a"><b>16</b>nichos prontos</div><div class="chip b"><b>12</b>objeções respondidas</div><div class="chip c"><b>66</b>páginas diretas</div></div>
+
+<p class="sub">Os roteiros de ligação, WhatsApp, visita e direct que levam a conversa do "quem cuida do Google de vocês?" até o contrato assinado. Para qualquer serviço, em qualquer nicho.</p>
+<div class="cta"><a class="btn buy" href="#">Quero o kit por R$ 14,90</a>
+<div class="trust"><span>Acesso na hora</span><span>Garantia de 7 dias</span><span>Pix ou cartão</span></div></div>
 </div>
+<div class="hv desk" aria-hidden="true"><div class="fan"><img class="c2" src="acesso-kfc7/Scripts-por-Nicho-Radar-Local.webp" alt="" width="331" height="468"><img class="c3" src="acesso-kfc7/Entrega-que-Segura-Cliente-Radar-Local.webp" alt="" width="331" height="468"><img class="c1" src="acesso-kfc7/Kit-Fecha-Cliente-Radar-Local.webp" alt="" width="331" height="468"></div>
+<div class="chip a"><b>16</b>nichos prontos</div><div class="chip b"><b>12</b>objeções respondidas</div><div class="chip c"><b>66</b>páginas diretas</div></div>
+</div></section>
+
+<section class="sec alt demo"><div class="w">
 <div>
-<div class="phone" aria-label="Exemplo de ligação do kit">
-<div class="scr">
-<div class="ptop"><div class="av" id="av" aria-hidden="true">✂️</div><div><b id="pnome">Barbearia do bairro</b><small id="pst">Ligando…</small></div></div>
+<h2>Veja uma ligação do kit acontecendo.</h2>
+<p class="lead">Escolha o comércio e acompanhe como o roteiro passa pela recepção e chega no dono.</p>
 <div class="tabs" role="group" aria-label="Escolha o nicho">
 <button type="button" aria-pressed="true" data-n="0">Barbearia</button><button type="button" aria-pressed="false" data-n="1">Restaurante</button><button type="button" aria-pressed="false" data-n="2">Pet shop</button><button type="button" aria-pressed="false" data-n="3">Clínica</button></div>
-<div class="feed" id="feed" aria-live="polite"></div>
-<div class="pbot"><span>Roteiro do capítulo de ligação</span><button id="rep" type="button">Repetir</button></div>
-</div></div>
-<p class="cap">Toque num nicho para ver a ligação de cada um.</p>
+<button id="rep" class="rep" type="button">Ver de novo</button>
 </div>
+<div class="phone" aria-label="Exemplo de ligação do kit"><div class="scr"><div class="island"></div>
+<div class="sbar"><span>9:41</span><svg width="62" height="12" viewBox="0 0 62 12" aria-hidden="true"><g fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="36" y="1" width="22" height="10" rx="3" fill="none" stroke="#fff" stroke-opacity=".5"/><rect x="38" y="3" width="15" height="6" rx="1.5"/><rect x="59" y="4" width="2" height="4" rx="1" fill-opacity=".5"/></g><path d="M23 4.5a8 8 0 0 1 10 0M25 7a4.5 4.5 0 0 1 6 0M27.3 9.4a1 1 0 0 1 1.4 0" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></div>
+<div class="call"><div class="av" id="av" aria-hidden="true">✂️</div><b id="pnome">Barbearia do bairro</b><small id="pst">Chamando…</small></div>
+<div class="feed" id="feed" aria-live="polite"></div>
+<div class="ctrl" aria-hidden="true">
+<span><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4M3 3l18 18"/></svg></span>
+<span><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="1"/><circle cx="12" cy="6" r="1"/><circle cx="18" cy="6" r="1"/><circle cx="6" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="18" cy="12" r="1"/><circle cx="12" cy="18" r="1"/></svg></span>
+<span><svg viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></span>
+<span class="hang"><svg viewBox="0 0 24 24"><path d="M3 15c5-5 13-5 18 0l-2.5 2.5-3.5-1.5v-3a10 10 0 0 0-6 0v3l-3.5 1.5z" fill="#fff" stroke="none"/></svg></span>
+</div><div class="hbar"></div></div></div>
 </div></section>
 
 
@@ -182,13 +218,12 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 <section class="sec alt"><div class="w">
 <h2>Três e-books, 66 páginas, zero enrolação.</h2>
 <p class="lead">Servem para quem vende site, Google Meu Negócio, social media, tráfego, fotos, cardápio digital ou placas de avaliação. Você abre, troca o nome do comércio e usa.</p>
-<div class="fan" aria-hidden="true"><img class="c2" src="acesso-kfc7/Scripts-por-Nicho-Radar-Local.webp" alt="" width="331" height="468"><img class="c3" src="acesso-kfc7/Entrega-que-Segura-Cliente-Radar-Local.webp" alt="" width="331" height="468"><img class="c1" src="acesso-kfc7/Kit-Fecha-Cliente-Radar-Local.webp" alt="" width="331" height="468"></div>
 <div class="shelf">
-<div class="book"><h3>Kit Fecha Cliente</h3><div class="pg">32 páginas: o método completo</div><ul>
+<div class="book"><img class="th" src="acesso-kfc7/Kit-Fecha-Cliente-Radar-Local.webp" alt="" width="331" height="468" loading="lazy"><h3>Kit Fecha Cliente</h3><div class="pg">32 páginas: o método completo</div><ul>
 <li>Nicho, oferta e o seu pitch de uma frase</li><li>Ligação, WhatsApp, visita e direct</li><li>Reunião de 10 minutos, roteiro minuto a minuto</li><li>Preço, 3 pacotes, proposta e contrato</li><li>Retenção, relatório e indicação</li></ul></div>
-<div class="book"><h3>Scripts por Nicho</h3><div class="pg">20 páginas: 16 nichos</div><ul>
+<div class="book"><img class="th" src="acesso-kfc7/Scripts-por-Nicho-Radar-Local.webp" alt="" width="331" height="468" loading="lazy"><h3>Scripts por Nicho</h3><div class="pg">20 páginas: 16 nichos</div><ul>
 <li>Barbearia, salão, estética, dentista, pet shop</li><li>Academia, restaurante, hamburgueria, açaí, padaria</li><li>Oficina, imobiliária, loja, clínica, advocacia, escola</li><li>Dor, oferta e melhor horário de cada um</li><li>Ligação, WhatsApp e objeção típica</li></ul></div>
-<div class="book"><h3>Entrega que Segura Cliente</h3><div class="pg">14 páginas: depois do sim</div><ul>
+<div class="book"><img class="th" src="acesso-kfc7/Entrega-que-Segura-Cliente-Radar-Local.webp" alt="" width="331" height="468" loading="lazy"><h3>Entrega que Segura Cliente</h3><div class="pg">14 páginas: depois do sim</div><ul>
 <li>Onboarding dos primeiros 7 dias</li><li>Google Meu Negócio e respostas para avaliações</li><li>Site, fotos com celular e Instagram</li><li>Calendário de 30 dias e ideias por nicho</li><li>Relatório mensal que segura o cliente</li></ul></div>
 </div></div></section>
 <section class="sec"><div class="w">
@@ -246,14 +281,15 @@ var N=[
  {n:"Pet shop",e:"🐾",s:[["o","Pet shop, boa tarde!"],["v","Oi, tudo bem? Quem cuida do Instagram de vocês aí?"],["o","É a dona, ela tá no banho e tosa agora."],["v","Tranquilo, não quero atrapalhar. Qual o melhor horário pra falar com ela?"],["o","De manhã, antes das 10h."],["v","Perfeito, ligo amanhã às 9h. Qual o nome dela?"],["o","Carla."],["ok","Retorno marcado: amanhã, 9h, com a Carla"]]},
  {n:"Clínica",e:"🦷",s:[["o","Clínica, bom dia."],["v","Bom dia! Quem cuida do perfil de vocês no Google?"],["o","É o doutor, mas ele está atendendo."],["v","Entendo. Que horário ele costuma ter uma folga? É sobre o perfil da clínica no Google."],["o","Entre 13h e 14h."],["v","Ótimo, ligo às 13h. Pode avisar que é o [seu nome]?"],["ok","Retorno marcado: 13h, com o responsável"]]}
 ];
-var feed=document.getElementById('feed'),T=[],cur=0;
+var feed=document.getElementById('feed'),T=[],cur=0,clk=null,sec=0,pst=document.getElementById('pst');
+function tick(){sec++;pst.textContent='Em ligação · '+('0'+Math.floor(sec/60)).slice(-2)+':'+('0'+sec%60).slice(-2)}
 var red=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function clear(){T.forEach(clearTimeout);T=[];feed.innerHTML=''}
+function clear(){T.forEach(clearTimeout);T=[];clearInterval(clk);feed.innerHTML=''}
 function add(m){var ty=document.getElementById('ty');if(ty)ty.remove();var d=document.createElement('div');
- if(m[0]==='ok'){d.className='ok';d.textContent='✓ '+m[1];document.getElementById('pst').textContent='Ligação encerrada'}
+ if(m[0]==='ok'){d.className='ok';d.textContent='✓ '+m[1];clearInterval(clk);pst.textContent='Ligação encerrada'}
  else{d.className='m '+m[0];var q=document.createElement('span');q.className='q';q.textContent=m[0]==='v'?'Você':'Comércio';d.appendChild(q);d.appendChild(document.createTextNode(m[1]))}
  feed.appendChild(d);while(feed.scrollHeight>feed.clientHeight&&feed.children.length>1)feed.removeChild(feed.firstChild)}
-function play(i){clear();cur=i;var c=N[i];document.getElementById('pnome').textContent=c.n;document.getElementById('av').textContent=c.e;document.getElementById('pst').textContent='Em ligação';
+function play(i){clear();cur=i;var c=N[i];document.getElementById('pnome').textContent=c.n;document.getElementById('av').textContent=c.e;sec=0;pst.textContent='Em ligação · 00:00';if(!red)clk=setInterval(tick,1000);
  if(red){c.s.forEach(add);return}
  var t=300;c.s.forEach(function(m){
   if(m[0]==='o'){T.push(setTimeout(function(){var d=document.createElement('div');d.className='typing';d.innerHTML='<i></i><i></i><i></i>';d.id='ty';feed.appendChild(d)},t));t+=700}
@@ -280,6 +316,6 @@ document.querySelectorAll('.ochips button').forEach(function(b){b.onclick=functi
  var p=document.getElementById('preco');addEventListener('scroll',function(){if(scrollY>document.body.scrollHeight*.5)rlEv('leu_50');if(p&&p.getBoundingClientRect().top<innerHeight*.7)rlEv('viu_preco')},{passive:true});
  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.buy');if(a){rlEv('clique_comprar','kit');try{fbq('track','InitiateCheckout',{content_name:'Kit Fecha Cliente',value:14.9,currency:'BRL'})}catch(_){}}},true);
 })();
-(function(){var f=document.querySelector('.fixo');function v(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',v,{passive:true});v()})();
+(function(){var f=document.querySelector('.fixo'),d=document.querySelector('.demo');function v(){var r=d.getBoundingClientRect(),over=r.top<innerHeight*.6&&r.bottom>innerHeight*.4;f.classList.toggle('on',scrollY>700&&!over)}addEventListener('scroll',v,{passive:true});v()})();
 </script>
 </body></html>
