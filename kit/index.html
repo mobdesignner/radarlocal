@@ -49,7 +49,7 @@ header .btn{padding:10px 16px;font-size:14px;border-radius:10px}
 .cap{text-align:center;font-size:14px;color:var(--mut);margin-top:16px}
 @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @keyframes b{0%,60%,100%{opacity:.3}30%{opacity:1}}
-.sec{padding:96px 0}.alt{background:var(--g1);border-block:1px solid var(--line)}
+.sec{padding:96px 0;overflow-x:clip}.alt{background:var(--g1);border-block:1px solid var(--line)}
 .sec h2{font-size:44px;line-height:1.04;margin:0 0 16px;max-width:18ch}
 .lead{font-size:18px;color:#c3c6cc;max-width:60ch;margin:0 0 40px}
 .obg{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;align-items:start}
@@ -96,6 +96,23 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 .fixo{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;transform:translateY(150%);transition:transform .3s}.fixo.on{transform:none}
 .fx{display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(18,20,24,.97);border:1px solid rgba(205,244,100,.45);border-radius:18px;padding:10px 10px 10px 16px}
 .fx b{font:700 21px 'Space Grotesk',Inter,sans-serif;color:#fff;display:block;line-height:1.1}.fx small{color:var(--mut);font-size:12.5px}.fx .btn{padding:13px 18px;font-size:15px;border-radius:12px}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.trust span{font-size:13.5px;color:#d6d9de;border:1px solid var(--line);border-radius:99px;padding:6px 12px;background:rgba(255,255,255,.02)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.col{border-radius:22px;padding:30px;border:1px solid var(--line)}
+.col h3{font-size:22px;margin-bottom:16px}
+.col ul{margin:0;padding:0;list-style:none}.col li{padding:12px 0 12px 34px;position:relative;border-top:1px solid var(--line);font-size:16px}
+.col li:before{position:absolute;left:0;top:11px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font:800 13px Inter,sans-serif}
+.no{background:rgba(255,107,107,.04)}.no h3{color:#ffb3b3}.no li{color:#b9bdc4}.no li:before{content:"✕";background:rgba(255,107,107,.15);color:var(--red)}
+.yes{background:rgba(205,244,100,.06);border-color:rgba(205,244,100,.45)}.yes h3{color:var(--lime)}.yes li{color:#fff}.yes li:before{content:"✓";background:var(--lime);color:var(--ink)}
+.mid{text-align:center;margin-top:40px}
+.fan{position:relative;height:440px;margin:10px auto 56px;max-width:640px;perspective:1400px}
+.fan img{position:absolute;top:0;left:50%;width:270px;height:auto;border-radius:12px;border:1px solid #33373f;box-shadow:0 40px 80px -30px rgba(0,0,0,.9)}
+.fan .c1{transform:translateX(-50%);z-index:3;box-shadow:0 50px 100px -30px rgba(205,244,100,.25),0 40px 80px -30px rgba(0,0,0,.9)}
+.fan .c2{transform:translateX(-112%) rotateY(18deg) rotate(-6deg) scale(.9);z-index:1;opacity:.9}
+.fan .c3{transform:translateX(12%) rotateY(-18deg) rotate(6deg) scale(.9);z-index:2;opacity:.9}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.who div{border-top:2px solid var(--lime);padding-top:20px}.who h3{font-size:22px;margin-bottom:8px}.who p{color:#c3c6cc;margin:0}
+@media(max-width:900px){.vs,.who{grid-template-columns:1fr}.col{padding:24px}.fan{height:300px;margin-bottom:40px}.fan img{width:180px}.mid .btn{width:100%}}
 @media(max-width:900px){
  .hero{padding:36px 0 56px}.hero .w,.obg,.offer{grid-template-columns:minmax(0,1fr)}.hero .w>*,.obg>*,.offer>*{min-width:0}.hero h1{font-size:44px}.hero .sub{font-size:17px}
  .inc{grid-template-columns:1fr}.shelf{grid-template-columns:1fr;gap:44px}.book img{max-width:280px}
@@ -113,6 +130,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 <h1>Saiba o que falar até o dono dizer sim.</h1>
 <p class="sub">Roteiros de ligação, WhatsApp, visita e direct para vender qualquer serviço a comércio local. Do "quem cuida do Google de vocês?" até o contrato assinado.</p>
 <div class="buyrow"><a class="btn buy" href="#">Quero o Kit Fecha Cliente</a><div class="pp"><b>R$ 14,90</b><span>3 e-books, pagamento único</span></div></div>
+<div class="trust"><span>Acesso imediato</span><span>Garantia de 7 dias</span><span>Pix ou cartão</span></div>
 <ul class="inc"><li>Como chegar no dono pela recepção</li><li>16 nichos com roteiro pronto</li><li>12 objeções respondidas</li><li>Preço, proposta e contrato</li></ul>
 </div>
 <div>
@@ -128,7 +146,32 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 </div>
 </div></section>
 
+
+
+
+
+
+
 <section class="sec alt"><div class="w">
+<h2>A diferença está no que você fala.</h2>
+<p class="lead">Serviço bom todo mundo tem. Quem fecha é quem sabe conduzir a conversa do primeiro "alô" até o contrato.</p>
+<div class="vs">
+<div class="col no"><h3>Sem roteiro</h3><ul>
+<li>Liga, a recepção diz "ele não está" e acaba ali</li>
+<li>Manda o preço por WhatsApp e fica no vácuo</li>
+<li>Trava quando o dono diz "tá caro"</li>
+<li>Cobra pouco porque não sabe montar pacote</li>
+<li>Fecha um mês e perde o cliente no seguinte</li></ul></div>
+<div class="col yes"><h3>Com o Kit Fecha Cliente</h3><ul>
+<li>Sabe pedir o contato e o horário do dono sem parecer vendedor</li>
+<li>Troca o "manda por WhatsApp" por uma reunião de 10 minutos</li>
+<li>Tem a resposta pronta para cada objeção</li>
+<li>Apresenta 3 pacotes, proposta e contrato</li>
+<li>Entrega com relatório mensal e pede indicação</li></ul></div>
+</div>
+<div class="mid"><a class="btn buy" href="#">Quero o kit por R$ 14,90</a></div>
+</div></section>
+<section class="sec"><div class="w">
 <h2>Ele vai falar uma dessas. Você vai saber responder.</h2>
 <p class="lead">O kit traz a resposta pronta para as objeções que mais travam a venda para comércio local. Toque em uma.</p>
 <div class="obg">
@@ -136,34 +179,26 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 <button type="button" aria-pressed="true" data-o="0">"Tá caro."</button><button type="button" aria-pressed="false" data-o="1">"Vou pensar."</button><button type="button" aria-pressed="false" data-o="2">"Me manda por WhatsApp."</button><button type="button" aria-pressed="false" data-o="3">"Meu sobrinho faz."</button><button type="button" aria-pressed="false" data-o="4">"Não tenho tempo."</button></div>
 <div class="oans" aria-live="polite"><p class="dz" id="odz"></p><p class="rs" id="ors"></p><p class="ps" id="ops"></p><span class="from">Do capítulo de objeções</span></div>
 </div></div></section>
-
-<section class="sec"><div class="w">
+<section class="sec alt"><div class="w">
 <h2>Três e-books, 66 páginas, zero enrolação.</h2>
 <p class="lead">Servem para quem vende site, Google Meu Negócio, social media, tráfego, fotos, cardápio digital ou placas de avaliação. Você abre, troca o nome do comércio e usa.</p>
+<div class="fan" aria-hidden="true"><img class="c2" src="acesso-kfc7/Scripts-por-Nicho-Radar-Local.webp" alt="" width="331" height="468"><img class="c3" src="acesso-kfc7/Entrega-que-Segura-Cliente-Radar-Local.webp" alt="" width="331" height="468"><img class="c1" src="acesso-kfc7/Kit-Fecha-Cliente-Radar-Local.webp" alt="" width="331" height="468"></div>
 <div class="shelf">
-<div class="book"><img src="acesso-kfc7/Kit-Fecha-Cliente-Radar-Local.webp" alt="Capa do Kit Fecha Cliente" width="331" height="468" loading="lazy"><h3>Kit Fecha Cliente</h3><div class="pg">32 páginas: o método completo</div><ul>
+<div class="book"><h3>Kit Fecha Cliente</h3><div class="pg">32 páginas: o método completo</div><ul>
 <li>Nicho, oferta e o seu pitch de uma frase</li><li>Ligação, WhatsApp, visita e direct</li><li>Reunião de 10 minutos, roteiro minuto a minuto</li><li>Preço, 3 pacotes, proposta e contrato</li><li>Retenção, relatório e indicação</li></ul></div>
-<div class="book"><img src="acesso-kfc7/Scripts-por-Nicho-Radar-Local.webp" alt="Capa do Scripts por Nicho" width="331" height="468" loading="lazy"><h3>Scripts por Nicho</h3><div class="pg">20 páginas: 16 nichos</div><ul>
+<div class="book"><h3>Scripts por Nicho</h3><div class="pg">20 páginas: 16 nichos</div><ul>
 <li>Barbearia, salão, estética, dentista, pet shop</li><li>Academia, restaurante, hamburgueria, açaí, padaria</li><li>Oficina, imobiliária, loja, clínica, advocacia, escola</li><li>Dor, oferta e melhor horário de cada um</li><li>Ligação, WhatsApp e objeção típica</li></ul></div>
-<div class="book"><img src="acesso-kfc7/Entrega-que-Segura-Cliente-Radar-Local.webp" alt="Capa do Entrega que Segura Cliente" width="331" height="468" loading="lazy"><h3>Entrega que Segura Cliente</h3><div class="pg">14 páginas: depois do sim</div><ul>
+<div class="book"><h3>Entrega que Segura Cliente</h3><div class="pg">14 páginas: depois do sim</div><ul>
 <li>Onboarding dos primeiros 7 dias</li><li>Google Meu Negócio e respostas para avaliações</li><li>Site, fotos com celular e Instagram</li><li>Calendário de 30 dias e ideias por nicho</li><li>Relatório mensal que segura o cliente</li></ul></div>
 </div></div></section>
-
-<section class="sec alt"><div class="w">
-<h2>Folheie antes de comprar.</h2>
-<p class="lead">Páginas reais do kit. Arraste para o lado.</p>
-<div class="strip">
-<figure><img src="p1.webp" alt="Roteiro de ligação com o dono" width="595" height="842" loading="eager"><figcaption>Ligação com o dono</figcaption></figure>
-<figure><img src="p2.webp" alt="Roteiro para passar pela recepção" width="595" height="842" loading="eager"><figcaption>Passando pela recepção</figcaption></figure>
-<figure><img src="p3.webp" alt="Objeções respondidas" width="595" height="842" loading="eager"><figcaption>Objeções respondidas</figcaption></figure>
-<figure><img src="p7.webp" alt="Tabela de preços por serviço" width="595" height="842" loading="eager"><figcaption>Quanto cobrar por serviço</figcaption></figure>
-<figure><img src="p4.webp" alt="Script do nicho barbearia" width="595" height="842" loading="eager"><figcaption>Script de barbearia</figcaption></figure>
-<figure><img src="p5.webp" alt="Script do nicho restaurante" width="595" height="842" loading="eager"><figcaption>Script de restaurante</figcaption></figure>
-<figure><img src="p6.webp" alt="Calendário de 30 dias" width="595" height="842" loading="eager"><figcaption>Calendário de 30 dias</figcaption></figure>
-<figure><img src="p8.webp" alt="Modelo de relatório mensal" width="595" height="842" loading="eager"><figcaption>Relatório mensal</figcaption></figure>
+<section class="sec"><div class="w">
+<h2>Feito para quem vende para comércio local.</h2>
+<div class="who">
+<div><h3>Está começando</h3><p>Sabe fazer o serviço, mas não sabe como abordar o primeiro cliente. O kit começa do nicho e da primeira frase.</p></div>
+<div><h3>Já vende, mas trava</h3><p>Consegue conversar, mas perde na hora do preço ou do "vou pensar". O kit traz as respostas e o fechamento.</p></div>
+<div><h3>Quer cobrar melhor</h3><p>Fecha barato e perde cliente rápido. O kit mostra como montar pacotes, proposta, contrato e entrega que segura.</p></div>
 </div></div></section>
-
-<section class="sec" id="preco"><div class="w offer">
+<section class="sec alt" id="preco"><div class="w offer">
 <div class="side">
 <h2>Menos que um lanche, para não travar na próxima ligação.</h2>
 <p>Você recebe os 3 PDFs por e-mail assim que o pagamento é aprovado. Lê no celular ou no computador.</p>
@@ -181,7 +216,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 </div>
 </div></section>
 
-<section class="sec alt"><div class="w">
+<section class="sec"><div class="w">
 <h2>Perguntas frequentes</h2>
 <div class="fq">
 <details><summary>Serve para o meu serviço?</summary><p>Sim. O kit foi escrito para quem vende qualquer serviço para comércio local: site, Google Meu Negócio, social media, tráfego, fotos, cardápio digital, placas de avaliação e outros.</p></details>
