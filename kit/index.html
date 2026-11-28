@@ -92,9 +92,16 @@ header .btn{padding:10px 16px;font-size:14px;border-radius:10px}
 .oans .rs{font-size:20px;line-height:1.5;margin:0 0 20px;padding-left:18px;border-left:4px solid var(--lime2)}
 .oans .ps{font-size:15px;color:#555b63;margin:0}
 .oans .from{display:inline-block;margin-top:22px;font:700 13px Inter;color:#4a6b00;background:#e3f2b8;border-radius:8px;padding:5px 10px}
-.shelf{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.book img.th{width:92px;aspect-ratio:331/468;margin-bottom:16px;border-radius:8px;border:1px solid var(--line);display:block}
-.xbook img{width:100%;aspect-ratio:331/468;object-fit:cover;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,0,0,.8);margin-bottom:20px;display:block}
+.car{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:24px;padding:6px 24px 10px;margin:0 -24px;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.car .book{flex:0 0 calc((100% - 40px)/3);scroll-snap-align:start;background:var(--g2);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column}
+.car .cv{display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,rgba(205,244,100,.18),transparent 65%),#0e1013;border-radius:16px;padding:26px 0;margin-bottom:20px}
+.car .cv img{width:62%;max-width:210px;height:auto;aspect-ratio:331/468;border-radius:10px;border:1px solid #363a42;box-shadow:0 30px 50px -20px rgba(0,0,0,.9);display:block}
+.car-nav{display:none;align-items:center;justify-content:center;gap:14px;margin-top:22px}
+.car-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--g2);color:#fff;font-size:18px;cursor:pointer}
+.dots{display:flex;gap:8px}.dots i{width:8px;height:8px;border-radius:99px;background:#3a3e46;transition:width .25s,background .25s}.dots i.on{width:26px;background:var(--lime)}
+.hl{color:var(--lime)}
+.sub strong{color:#fff;font-weight:700}
 .book h3{font-size:24px;margin-bottom:4px}.book .pg{font-size:14px;color:var(--lime);font-weight:600;margin-bottom:14px}
 .book ul{margin:0;padding:0;list-style:none;font-size:15px;color:#d0d3d8}.book li{padding:8px 0;border-top:1px solid var(--line)}
 .strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:24px;padding:4px 24px 24px;margin:0 -24px;scrollbar-width:thin}
@@ -147,7 +154,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
  .hero .w{gap:0}.trust{gap:10px;font-size:12.5px}.hero h1{font-size:clamp(34px,9.6vw,46px);line-height:1.02}.hv{height:230px;margin:40px -24px 0}.hv .fan img{width:150px;top:0}.hv .fan .c2{transform:translateX(-104%) rotateY(18deg) rotate(-7deg) scale(.88)}.hv .fan .c3{transform:translateX(4%) rotateY(-18deg) rotate(7deg) scale(.88)}.chip{display:none}
  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}.stats div{background:var(--g1);border:1px solid var(--line);border-radius:14px;padding:12px 10px;font-size:12.5px;color:#c9ccd1;line-height:1.3}.stats b{display:block;font:700 24px 'Space Grotesk',Inter,sans-serif;color:var(--lime);margin-bottom:2px}
  .cta{max-width:none}.tag{font-size:13px}.niches{max-width:none}
- .demo .w{gap:28px}.phone{margin:0 auto;width:300px;height:615px}.shelf{grid-template-columns:1fr;gap:44px}.book img{max-width:280px}
+ .demo .w{gap:28px}.phone{margin:0 auto;width:300px;height:615px}.car .book{flex-basis:84%}.car-nav{display:flex}.car-nav button{display:none}
  .sec{padding:68px 0}.sec h2{font-size:32px}.oans{position:static;padding:26px;min-height:0}.oans .dz{font-size:24px}.oans .rs{font-size:18px}
  .ochips{flex-direction:row;flex-wrap:wrap}.ochips button{font-size:16px;padding:11px 14px;border-radius:99px}.ochips button:after{display:none}
  .fixo{display:block}footer{padding-bottom:100px}.end h2{font-size:36px}.end{padding:80px 0}
@@ -160,8 +167,8 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 <section class="hero"><div class="w">
 <div class="ht">
 <div class="tag"><i></i>Para quem vende para comércio local</div>
-<h1>Cada ligação que trava é um cliente indo pro concorrente.</h1>
-<p class="sub">Tem comércio no seu bairro precisando do seu serviço agora. Com os roteiros certos, você chega no dono, responde qualquer objeção e fecha contrato que paga todo mês.</p>
+<h1>Enquanto você trava na ligação, outro fecha <span class="hl">o contrato mensal que era seu.</span></h1>
+<p class="sub">Tem <strong>comércio no seu bairro precisando do seu serviço agora</strong>. Pegue os roteiros prontos, chegue no dono, responda qualquer objeção e <strong>feche clientes que pagam todo mês</strong>. Tudo por menos que um lanche.</p>
 <div class="cta"><a class="btn buy" href="#">Quero o kit por R$ 14,90</a>
 <div class="trust"><span>Acesso na hora</span><span>Garantia de 7 dias</span><span>Pix ou cartão</span></div></div>
 </div>
@@ -225,14 +232,16 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#646a73;font-size:1
 <section class="sec alt"><div class="w">
 <h2>Três e-books, 66 páginas, zero enrolação.</h2>
 <p class="lead">Servem para quem vende site, Google Meu Negócio, social media, tráfego, fotos, cardápio digital ou placas de avaliação. Você abre, troca o nome do comércio e usa.</p>
-<div class="shelf">
-<div class="book"><img class="th" src="acesso-kfc7/Kit-Fecha-Cliente-Radar-Local.webp" alt="" width="331" height="468" loading="lazy"><h3>Kit Fecha Cliente</h3><div class="pg">32 páginas: o método completo</div><ul>
+<div class="car" id="car" aria-label="Os 3 e-books do kit">
+<div class="book"><div class="cv"><img src="acesso-kfc7/Kit-Fecha-Cliente-Radar-Local.webp" alt="" width="331" height="468" loading="lazy"></div><h3>Kit Fecha Cliente</h3><div class="pg">32 páginas: o método completo</div><ul>
 <li>Nicho, oferta e o seu pitch de uma frase</li><li>Ligação, WhatsApp, visita e direct</li><li>Reunião de 10 minutos, roteiro minuto a minuto</li><li>Preço, 3 pacotes, proposta e contrato</li><li>Retenção, relatório e indicação</li></ul></div>
-<div class="book"><img class="th" src="acesso-kfc7/Scripts-por-Nicho-Radar-Local.webp" alt="" width="331" height="468" loading="lazy"><h3>Scripts por Nicho</h3><div class="pg">20 páginas: 16 nichos</div><ul>
+<div class="book"><div class="cv"><img src="acesso-kfc7/Scripts-por-Nicho-Radar-Local.webp" alt="" width="331" height="468" loading="lazy"></div><h3>Scripts por Nicho</h3><div class="pg">20 páginas: 16 nichos</div><ul>
 <li>Barbearia, salão, estética, dentista, pet shop</li><li>Academia, restaurante, hamburgueria, açaí, padaria</li><li>Oficina, imobiliária, loja, clínica, advocacia, escola</li><li>Dor, oferta e melhor horário de cada um</li><li>Ligação, WhatsApp e objeção típica</li></ul></div>
-<div class="book"><img class="th" src="acesso-kfc7/Entrega-que-Segura-Cliente-Radar-Local.webp" alt="" width="331" height="468" loading="lazy"><h3>Entrega que Segura Cliente</h3><div class="pg">14 páginas: depois do sim</div><ul>
+<div class="book"><div class="cv"><img src="acesso-kfc7/Entrega-que-Segura-Cliente-Radar-Local.webp" alt="" width="331" height="468" loading="lazy"></div><h3>Entrega que Segura Cliente</h3><div class="pg">14 páginas: depois do sim</div><ul>
 <li>Onboarding dos primeiros 7 dias</li><li>Google Meu Negócio e respostas para avaliações</li><li>Site, fotos com celular e Instagram</li><li>Calendário de 30 dias e ideias por nicho</li><li>Relatório mensal que segura o cliente</li></ul></div>
-</div></div></section>
+</div>
+<div class="car-nav"><button type="button" id="cp" aria-label="Anterior">‹</button><div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div><button type="button" id="cn" aria-label="Próximo">›</button></div>
+</div></section>
 <section class="sec"><div class="w">
 <h2>Feito para quem vende para comércio local.</h2>
 <div class="who">
@@ -324,5 +333,12 @@ document.querySelectorAll('.ochips button').forEach(function(b){b.onclick=functi
  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.buy');if(a){rlEv('clique_comprar','kit');try{fbq('track','InitiateCheckout',{content_name:'Kit Fecha Cliente',value:14.9,currency:'BRL'})}catch(_){}}},true);
 })();
 (function(){var f=document.querySelector('.fixo'),d=document.querySelector('.demo');function v(){var r=d.getBoundingClientRect(),over=r.top<innerHeight*.6&&r.bottom>innerHeight*.4;f.classList.toggle('on',scrollY>700&&!over)}addEventListener('scroll',v,{passive:true});v()})();
+
+(function(){var c=document.getElementById('car'),d=document.querySelectorAll('.dots i');if(!c)return;
+ function w(){var b=c.querySelector('.book');return b.getBoundingClientRect().width+20}
+ c.addEventListener('scroll',function(){var i=Math.round(c.scrollLeft/w());d.forEach(function(x,k){x.classList.toggle('on',k===Math.min(i,d.length-1))})},{passive:true});
+ document.getElementById('cp').onclick=function(){c.scrollBy({left:-w(),behavior:'smooth'})};
+ document.getElementById('cn').onclick=function(){c.scrollBy({left:w(),behavior:'smooth'})};
+})();
 </script>
 </body></html>
