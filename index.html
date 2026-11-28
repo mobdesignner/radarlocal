@@ -339,7 +339,7 @@ fbq('track','PageView');
   <div>
     <h1>Encontre dezenas de clientes <span class="hl">com 1 clique.</span> Comece a vender hoje.</h1>
     <p class="lead">Você digita o ramo e a cidade. O Radar entrega a lista de cada <span class="rot"><span id="rotw">barbearia</span></span> que precisa de você, diz quem chamar primeiro, escreve a mensagem e gera o site pronto. <b>Sua parte é só fechar.</b></p>
-    <div class="hbts"><a class="btn b1 go-teste" href="#teste">Quero encontrar meus clientes →</a><a class="btn b2" href="#como">Ver como funciona</a></div>
+    <div class="hbts"><a class="btn b1 go-teste" href="#teste">Quero encontrar meus clientes →</a><a class="btn b2 fx-ver" href="#preco">Ver planos</a></div>
   </div>
   <div class="hvis" aria-hidden="true">
     <div class="bg-r"><span class="an a1"></span><span class="an a2"></span><span class="an a3"></span><span class="cx"></span><span class="cy"></span><span class="sw2"></span></div>
@@ -567,7 +567,7 @@ var _q=location.search||'';document.querySelectorAll('a.buy').forEach(function(a
 // ===== preço (28/11): vitalício R$ 87,90 e mensal R$ 44,90 (já com a taxa da Cakto) =====
 var PRECO=87.9;
 document.querySelectorAll('.vp').forEach(function(e){e.textContent='por R$ 87,90'});document.querySelectorAll('.vp2').forEach(function(e){e.textContent='R$ 87,90'});document.querySelectorAll('.vpn').forEach(function(e){e.textContent='87,90'});
-document.querySelectorAll('a.fx-ver,a[href="#preco"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var el=document.querySelector('#preco .p2')||document.getElementById('preco');if(el){var hd=document.querySelector('header.top'),off=(hd?hd.offsetHeight:0)+(innerWidth<=700?28:36);scrollTo({top:el.getBoundingClientRect().top+scrollY-off,behavior:'smooth'})}try{rlEv('clique_planos',a.closest('header')?'topo':a.closest('.fixo')?'barra':'link')}catch(_){}})});
+document.querySelectorAll('a.fx-ver,a[href="#preco"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var el=document.querySelector('#preco .p2')||document.getElementById('preco');if(el){var hd=document.querySelector('header.top'),off=(hd?hd.offsetHeight:0)+(innerWidth<=700?28:36);scrollTo({top:el.getBoundingClientRect().top+scrollY-off,behavior:'smooth'})}try{rlEv('clique_planos',a.closest('header')?'topo':a.closest('.fixo')?'barra':a.classList.contains('b2')?'hero':'link')}catch(_){}})});
 
 document.querySelectorAll('#preco .p2c').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});c.addEventListener('touchstart',function(){c.classList.add('toque')},{passive:true});c.addEventListener('touchend',function(){setTimeout(function(){c.classList.remove('toque')},120)},{passive:true})});
 document.querySelectorAll('#preco .p2-seg [data-v]').forEach(function(b){b.onclick=function(){document.querySelectorAll('#preco .p2-seg [data-v]').forEach(function(x){x.classList.toggle('on',x===b)});var el=document.getElementById(b.dataset.v);el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('foco');setTimeout(function(){el.classList.remove('foco')},1200)}});
