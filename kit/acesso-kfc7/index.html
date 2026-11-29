@@ -91,6 +91,15 @@ details.cap[open] summary:after{transform:rotate(-135deg);margin-top:3px}
 .zip{grid-column:1/-1;background:linear-gradient(90deg,rgba(205,244,100,.1),rgba(205,244,100,.02)) ,var(--s1)!important;border-color:rgba(205,244,100,.35)!important}
 .tip{margin-top:12px;font-size:14px;color:var(--mu);background:var(--s1);border:1px dashed var(--ln2);border-radius:14px;padding:12px 14px}
 .tip b{color:var(--tx)}
+/* gerador */
+.gen{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;margin-bottom:14px;background:radial-gradient(420px 220px at 100% 0%,rgba(205,244,100,.18),transparent 70%),var(--s1);border:1px solid rgba(205,244,100,.4);border-radius:22px;padding:22px;text-decoration:none;transition:transform .2s,border-color .2s}
+.gen:hover{transform:translateY(-2px);border-color:var(--li)}
+.gen .tg{display:inline-block;font:700 11px Inter;letter-spacing:.06em;color:var(--ink);background:var(--li);border-radius:999px;padding:3px 9px;margin-bottom:8px}
+.gen h3{font:700 21px/1.2 'Space Grotesk',Inter,sans-serif;margin:0 0 6px}
+.gen p{margin:0;color:var(--mu);font-size:15px}
+.gen .docs{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.gen .docs span{font-size:12.5px;color:var(--tx);background:var(--s2);border:1px solid var(--ln);border-radius:999px;padding:4px 10px}
+@media (max-width:640px){.gen{grid-template-columns:1fr}.gen .bt{justify-content:center}}
 /* faq */
 .faq details{border-bottom:1px solid var(--ln);padding:4px 0}
 .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;padding:14px 2px;font:600 15.5px Inter}
