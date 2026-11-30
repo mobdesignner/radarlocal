@@ -1,6 +1,6 @@
 {
-  "build": 113,
-  "notas": "Versão 1.4.3: barra de baixo com o padrão Início, Leads, Capturar e Clientes (com botão pra voltar ao padrão), botões da Prospecção sem cortar texto no celular e aviso de app novo mais limpo. Instale por cima: seus dados ficam salvos.",
-  "url": "https://mobdesignner.com.br/radar/download/RadarLocal.apk?b=113",
-  "versao": "1.4.3"
+  "build": 114,
+  "notas": "Versão 1.4.4: Hospedagem dos sites nas Configurações (desconectar ou trocar a conta do Cloudflare e do Netlify), editor do site e tela de Capturar no padrão do sistema e aviso curto dos limites grátis. Instale por cima: seus dados ficam salvos.",
+  "url": "https://mobdesignner.com.br/radar/download/RadarLocal.apk?b=114",
+  "versao": "1.4.4"
 }
