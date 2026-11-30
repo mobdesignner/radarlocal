@@ -1,6 +1,6 @@
 {
-  "build": 111,
-  "notas": "Versão 1.4.1: tela Mais arrumada no celular, ficha do cliente organizada, sites sem espaço vazio no topo e tela de mandar pro cliente que prioriza pôr o site no ar. Instale por cima: seus dados ficam salvos.",
-  "url": "https://mobdesignner.com.br/radar/download/RadarLocal.apk?b=111",
-  "versao": "1.4.1"
+  "build": 112,
+  "notas": "Versão 1.4.2: Buscar meus sites (puxa de volta os sites do Cloudflare e do Netlify), botão voltar do celular funcionando em todas as telas, barra de baixo com 4 atalhos que você escolhe e guia do Netlify explicando como deixar os sites públicos. Instale por cima: seus dados ficam salvos.",
+  "url": "https://mobdesignner.com.br/radar/download/RadarLocal.apk?b=112",
+  "versao": "1.4.2"
 }
