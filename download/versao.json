@@ -1,5 +1,6 @@
 {
-  "build": 110,
+  "build": 111,
   "notas": "Versão 1.4.1: tela Mais arrumada no celular, ficha do cliente organizada, sites sem espaço vazio no topo e tela de mandar pro cliente que prioriza pôr o site no ar. Instale por cima: seus dados ficam salvos.",
-  "url": "https://mobdesignner.com.br/radar/download/RadarLocal.apk"
+  "url": "https://mobdesignner.com.br/radar/download/RadarLocal.apk",
+  "versao": "1.4.1"
 }
