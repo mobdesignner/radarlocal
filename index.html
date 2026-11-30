@@ -735,7 +735,7 @@ document.getElementById('crH').textContent=p(h);document.getElementById('crM').t
 .rlrlps-b[disabled]{opacity:.6}
 .rlps-er{color:var(--red);font-size:13px;margin:-4px 0 10px;min-height:0}
 .rlps-fim{text-align:center}.rlps-fim b{display:block;font-size:20px;margin-bottom:6px}
-.rlps-ok2{display:grid;gap:10px}.rlps-ok2[hidden],.rlps-fim[hidden],.rlps-form[hidden],#psEmailBox[hidden]{display:none}.rlps-ok2 b#psOkT{font-size:20px}.rlps-ok2 ol{margin:0;padding-left:20px;color:var(--mut);font-size:14.5px;line-height:1.6}.rlps-ok2 ol b{color:var(--tx)}.rlps-ok2 a.rlps-b{display:block;text-align:center;text-decoration:none}.rlps-mini{font-size:12px;color:var(--mut);margin:0}
+.rlps-ok2{display:grid;gap:10px}.rlps-ok2[hidden],.rlps-fim[hidden],.rlps-form[hidden],#psEmailBox[hidden],#psOutroBox[hidden]{display:none}.rlps-ok2 b#psOkT{font-size:20px}.rlps-ok2 ol{margin:0;padding-left:20px;color:var(--mut);font-size:14.5px;line-height:1.6}.rlps-ok2 ol b{color:var(--tx)}.rlps-ok2 a.rlps-b{display:block;text-align:center;text-decoration:none}.rlps-mini{font-size:12px;color:var(--mut);margin:0}
 .rlps-tbt{text-align:center;margin-top:22px}.rlps-tb{background:transparent;border:1px solid #cdf46488;color:#cdf464;font:inherit;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;cursor:pointer}.rlps-tb:hover{background:#cdf46414}.rlps-tb:focus-visible{outline:2px solid #cdf464;outline-offset:2px}
 </style>
 <div class="rlps" id="psaida" hidden role="dialog" aria-modal="true" aria-labelledby="psT"><div class="rlps-c">
@@ -747,6 +747,7 @@ document.getElementById('crH').textContent=p(h);document.getElementById('crM').t
 <div id="psEmailBox" hidden><label for="psM">E-mail (é com ele que você ativa)</label><input id="psM" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="voce@email.com"></div>
 <label for="psW">WhatsApp com DDD</label><input id="psW" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" maxlength="20">
 <label for="psV">O que você vende?</label><select id="psV"><option value="">Escolha</option><option>Sites</option><option>Social media</option><option>Tráfego pago</option><option>Google Meu Negócio</option><option>Outro serviço</option></select>
+<div id="psOutroBox" hidden><label for="psO">Qual serviço?</label><input id="psO" type="text" maxlength="40" placeholder="Ex.: fotografia, placas, consultoria"></div>
 <label class="rlps-ok"><input id="psK" type="checkbox"><span>Aceito receber mensagens do Radar Local no WhatsApp. Posso pedir pra parar quando quiser.</span></label>
 <div class="rlps-er" id="psE" role="alert"></div>
 <button class="rlps-b" id="psBt" type="submit">Quero ver no WhatsApp</button></form></div>
@@ -766,6 +767,7 @@ function mostra(){el.hidden=false;setTimeout(function(){document.getElementById(
 function abre(){var visto=false;try{visto=!!localStorage.getItem(K)}catch(e){}if(visto||mostrou||comprou||Date.now()-t0<15000)return;mostrou=true;try{localStorage.setItem(K,'1')}catch(e){}form='popup';modo();mostra()}
 window.rlAbrirTeste=function(){form='botao';modo();el.querySelector('.rlps-form').hidden=false;el.querySelector('.rlps-fim').hidden=true;el.querySelector('.rlps-ok2').hidden=true;mostrou=true;try{localStorage.setItem(K,'1')}catch(e){}mostra()};
 function fecha(){el.hidden=true}
+document.getElementById('psV').addEventListener('change',function(){var o=this.value==='Outro serviço',b=document.getElementById('psOutroBox');b.hidden=!o;if(o)setTimeout(function(){document.getElementById('psO').focus()},0)});
 el.querySelector('.rlps-x').onclick=fecha;el.querySelector('.rlps-x2').onclick=fecha;el.addEventListener('click',function(e){if(e.target===el)fecha()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!el.hidden)fecha()});
 document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a.buy,a.buym'))comprou=true},true);
@@ -777,7 +779,7 @@ if(modoTeste&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){er.textContent='Digite seu 
 if(w.length<10||w.length>13){er.textContent='Confira o WhatsApp: DDD e número.';return}
 if(!document.getElementById('psK').checked){er.textContent='Marque a caixa pra eu poder te chamar.';return}
 er.textContent='';bt.disabled=true;var q=new URLSearchParams(location.search),s='';try{s=sessionStorage.getItem('rl_s')||''}catch(e){}
-fetch(URL_LEAD,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({n:document.getElementById('psN').value,w:w,e:m,v:document.getElementById('psV').value,ok:true,teste:modoTeste,f:form,s:s,o:q.get('utm_source')||'',c:q.get('utm_campaign')||''})}).then(function(r){return r.json().then(function(j){return {st:r.status,j:j}})}).then(function(x){bt.disabled=false;
+fetch(URL_LEAD,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({n:document.getElementById('psN').value,w:w,e:m,v:(document.getElementById('psV').value==='Outro serviço'&&document.getElementById('psO').value.trim())?document.getElementById('psO').value.trim():document.getElementById('psV').value,ok:true,teste:modoTeste,f:form,s:s,o:q.get('utm_source')||'',c:q.get('utm_campaign')||''})}).then(function(r){return r.json().then(function(j){return {st:r.status,j:j}})}).then(function(x){bt.disabled=false;
  if(x.j&&x.j.teste){el.querySelector('.rlps-form').hidden=true;document.getElementById('psOkT').textContent='Seu teste grátis está liberado.';document.getElementById('psOkE').textContent=x.j.teste.email;el.querySelector('.rlps-ok2').hidden=false;return}
  if(x.st>=400){er.textContent=(x.j&&x.j.erro)||'Não enviou. Tente de novo.';return}
  el.querySelector('.rlps-form').hidden=true;el.querySelector('.rlps-fim').hidden=false}).catch(function(){bt.disabled=false;er.textContent='Não enviou. Confira a internet e tente de novo.'})});
