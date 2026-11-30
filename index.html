@@ -757,11 +757,11 @@ document.getElementById('crH').textContent=p(h);document.getElementById('crM').t
 (function(){var el=document.getElementById('psaida');if(!el)return;var K='rl_ps',mostrou=false,viuPreco=false,comprou=false,t0=Date.now(),modoTeste=false,form='popup',CFG={ligado:false,horas:24};
 var URL_LEAD='https://luhsufzluckybesdpsym.supabase.co/functions/v1/radar-lead';
 function dur(h){h=+h||24;return h%24===0?(h/24)+(h===24?' dia':' dias'):h+(h===1?' hora':' horas')}
-function modo(){modoTeste=!!CFG.ligado;var d=dur(CFG.horas);
- document.getElementById('psT').textContent=modoTeste?(form==='botao'?'Teste o Radar '+d+' grátis':'Antes de sair: teste o Radar '+d+' grátis'):'Antes de sair: quer ver o Radar achando cliente na sua cidade?';
+function modo(){modoTeste=!!CFG.ligado;
+ document.getElementById('psT').textContent=modoTeste?(form==='botao'?'Teste o Radar grátis':'Antes de sair: teste o Radar grátis'):'Antes de sair: quer ver o Radar achando cliente na sua cidade?';
  document.getElementById('psSub').textContent=modoTeste?'Libera na hora, sem cartão. Você vê os comércios da sua cidade que precisam do seu serviço.':'Deixa seu WhatsApp que eu te mando um vídeo curto mostrando a busca no seu ramo. Sem compromisso.';
  document.getElementById('psEmailBox').hidden=!modoTeste;document.getElementById('psBt').textContent=modoTeste?'Liberar meu teste grátis':'Quero ver no WhatsApp'}
-fetch(URL_LEAD).then(function(r){return r.json()}).then(function(j){CFG=j||CFG;modo();if(CFG.ligado){var bt=document.getElementById('btTeste');if(bt){bt.querySelector('span').textContent='Testar '+dur(CFG.horas)+' grátis';bt.hidden=false}}}).catch(function(){});
+fetch(URL_LEAD).then(function(r){return r.json()}).then(function(j){CFG=j||CFG;modo();if(CFG.ligado){var bt=document.getElementById('btTeste');if(bt){bt.querySelector('span').textContent='Testar grátis';bt.hidden=false}}}).catch(function(){});
 function mostra(){el.hidden=false;setTimeout(function(){document.getElementById('psN').focus()},50)}
 function abre(){var visto=false;try{visto=!!localStorage.getItem(K)}catch(e){}if(visto||mostrou||comprou||Date.now()-t0<15000)return;mostrou=true;try{localStorage.setItem(K,'1')}catch(e){}form='popup';modo();mostra()}
 window.rlAbrirTeste=function(){form='botao';modo();el.querySelector('.rlps-form').hidden=false;el.querySelector('.rlps-fim').hidden=true;el.querySelector('.rlps-ok2').hidden=true;mostrou=true;try{localStorage.setItem(K,'1')}catch(e){}mostra()};
@@ -778,7 +778,7 @@ if(w.length<10||w.length>13){er.textContent='Confira o WhatsApp: DDD e número.'
 if(!document.getElementById('psK').checked){er.textContent='Marque a caixa pra eu poder te chamar.';return}
 er.textContent='';bt.disabled=true;var q=new URLSearchParams(location.search),s='';try{s=sessionStorage.getItem('rl_s')||''}catch(e){}
 fetch(URL_LEAD,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({n:document.getElementById('psN').value,w:w,e:m,v:document.getElementById('psV').value,ok:true,teste:modoTeste,f:form,s:s,o:q.get('utm_source')||'',c:q.get('utm_campaign')||''})}).then(function(r){return r.json().then(function(j){return {st:r.status,j:j}})}).then(function(x){bt.disabled=false;
- if(x.j&&x.j.teste){el.querySelector('.rlps-form').hidden=true;document.getElementById('psOkT').textContent='Seu teste de '+dur(x.j.teste.horas)+' está liberado.';document.getElementById('psOkE').textContent=x.j.teste.email;el.querySelector('.rlps-ok2').hidden=false;return}
+ if(x.j&&x.j.teste){el.querySelector('.rlps-form').hidden=true;document.getElementById('psOkT').textContent='Seu teste grátis está liberado.';document.getElementById('psOkE').textContent=x.j.teste.email;el.querySelector('.rlps-ok2').hidden=false;return}
  if(x.st>=400){er.textContent=(x.j&&x.j.erro)||'Não enviou. Tente de novo.';return}
  el.querySelector('.rlps-form').hidden=true;el.querySelector('.rlps-fim').hidden=false}).catch(function(){bt.disabled=false;er.textContent='Não enviou. Confira a internet e tente de novo.'})});
 })();
