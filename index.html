@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Radar Local — ache clientes no seu bairro e entregue o site pronto</title>
 <meta name="description" content="O Radar Local acha no Google Maps os comércios que mais precisam do seu serviço, monta a proposta e ainda gera o site institucional do cliente. Pagamento único, acesso vitalício.">
-<meta property="og:title" content="Radar Local — pare de pagar mensalidade pra achar cliente">
+<meta property="og:title" content="Radar Local — ache no Maps os comércios que precisam do seu serviço">
 <meta property="og:description" content="Ache o cliente, mande a proposta e entregue o site dele pronto. Pagamento único, seu pra sempre.">
 <meta property="og:image" content="https://mobdesignner.com.br/radar/og-radar.jpg">
 <meta property="og:image:width" content="1200">
@@ -339,8 +339,8 @@ fbq('track','PageView');
 
 <section class="hero"><div class="w hg">
   <div>
-    <h1>Encontre dezenas de clientes <span class="hl">com 1 clique.</span> Comece a vender hoje.</h1>
-    <p class="lead">Você digita o ramo e a cidade. O Radar entrega a lista de cada <span class="rot"><span id="rotw">barbearia</span></span> que precisa de você, diz quem chamar primeiro, escreve a mensagem e gera o site pronto. <b>Sua parte é só fechar.</b></p>
+    <h1>Vende site, social media ou tráfego? <span class="hl">O Radar acha no Maps quem precisa de você.</span></h1>
+    <p class="lead">Feito pra quem vende serviço pra comércio local. Você digita o ramo e a cidade. O Radar entrega a lista de cada <span class="rot"><span id="rotw">barbearia</span></span> que precisa de você, diz quem chamar primeiro, escreve a mensagem e gera o site pronto. <b>Sua parte é só fechar.</b></p>
     <div class="hbts"><a class="btn b1 go-teste" href="#teste">Quero encontrar meus clientes →</a><a class="btn b2 fx-ver" href="#preco">Ver planos</a></div>
   </div>
   <div class="hvis" aria-hidden="true">
@@ -718,5 +718,53 @@ var s=document.createElement('section');s.className='mob-vis';var w=document.cre
 </script>
 <script>(function(){var FIM=Date.UTC(2026,10,28,3,0,0),c=document.getElementById('crono'),fx=document.getElementById('fxs');if(!c||Date.now()>=FIM)return;c.hidden=false;
 function p(n){return (n<10?'0':'')+n}function t(){var d=FIM-Date.now();if(d<=0){c.hidden=true;location.reload();return}var h=Math.floor(d/36e5),m=Math.floor(d%36e5/6e4),s=Math.floor(d%6e4/1e3);
-document.getElementById('crH').textContent=p(h);document.getElementById('crM').textContent=p(m);document.getElementById('crS').textContent=p(s);if(fx)fx.innerHTML='ou 11x de R$ 5,24 · <span class="fx-cr">acaba em '+p(h)+':'+p(m)+':'+p(s)+'</span>'}t();setInterval(t,1000)})();</script></body>
+document.getElementById('crH').textContent=p(h);document.getElementById('crM').textContent=p(m);document.getElementById('crS').textContent=p(s);if(fx)fx.innerHTML='ou 11x de R$ 5,24 · <span class="fx-cr">acaba em '+p(h)+':'+p(m)+':'+p(s)+'</span>'}t();setInterval(t,1000)})();</script><style id="pop-saida">
+.rlps{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:18px;background:rgba(5,6,9,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.rlps[hidden]{display:none}
+.rlps-c{position:relative;width:min(420px,100%);background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 22px 20px;color:var(--tx);box-shadow:0 30px 80px -30px #000}
+.rlps-c h3{margin:0 0 8px;font-size:21px;line-height:1.2}
+.rlps-c p{margin:0 0 16px;color:var(--mut);font-size:14.5px;line-height:1.5}
+.rlps-x{position:absolute;top:8px;right:8px;width:40px;height:40px;border:0;background:none;color:var(--mut);font-size:24px;cursor:pointer;border-radius:10px}
+.rlps-x:focus-visible,.rlps-c input:focus-visible,.rlps-c select:focus-visible,.rlps-b:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.rlps-c label{display:block;font-size:13px;color:var(--mut);margin:0 0 6px}
+.rlps-c input[type=text],.rlps-c input[type=tel],.rlps-c select{width:100%;box-sizing:border-box;background:var(--bg2);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;margin-bottom:12px}
+.rlps-ok{display:flex;gap:9px;align-items:flex-start;font-size:12.5px!important;line-height:1.4;margin:2px 0 14px!important}
+.rlps-ok input{margin-top:2px;accent-color:var(--ac)}
+.rlps-b{width:100%;border:0;border-radius:12px;padding:14px;font:inherit;font-weight:700;font-size:16px;background:var(--ac);color:var(--ink);cursor:pointer}
+.rlrlps-b[disabled]{opacity:.6}
+.rlps-er{color:var(--red);font-size:13px;margin:-4px 0 10px;min-height:0}
+.rlps-fim{text-align:center}.rlps-fim b{display:block;font-size:20px;margin-bottom:6px}
+</style>
+<div class="rlps" id="psaida" hidden role="dialog" aria-modal="true" aria-labelledby="psT"><div class="rlps-c">
+<button class="rlps-x" type="button" aria-label="Fechar">×</button>
+<div class="rlps-form"><h3 id="psT">Antes de sair: quer ver o Radar achando cliente na sua cidade?</h3>
+<p>Deixa seu WhatsApp que eu te mando um vídeo curto mostrando a busca no seu ramo. Sem compromisso.</p>
+<form novalidate>
+<label for="psN">Seu nome</label><input id="psN" type="text" autocomplete="given-name" maxlength="60">
+<label for="psW">WhatsApp com DDD</label><input id="psW" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" maxlength="20">
+<label for="psV">O que você vende?</label><select id="psV"><option value="">Escolha</option><option>Sites</option><option>Social media</option><option>Tráfego pago</option><option>Google Meu Negócio</option><option>Outro serviço</option></select>
+<label class="rlps-ok"><input id="psK" type="checkbox"><span>Aceito receber mensagens do Radar Local no WhatsApp. Posso pedir pra parar quando quiser.</span></label>
+<div class="rlps-er" id="psE" role="alert"></div>
+<button class="rlps-b" type="submit">Quero ver no WhatsApp</button></form></div>
+<div class="rlps-fim" hidden><b>Pronto, recebi.</b><p>Te chamo no WhatsApp em breve. Enquanto isso, dá pra testar o mapa grátis aqui na página.</p><button class="rlps-b rlps-x2" type="button">Voltar pra página</button></div>
+</div></div>
+<script>
+(function(){var el=document.getElementById('psaida');if(!el)return;var K='rl_ps',mostrou=false,viuPreco=false,comprou=false,t0=Date.now();
+try{if(localStorage.getItem(K))return}catch(e){}
+function abre(){if(mostrou||comprou||Date.now()-t0<15000)return;mostrou=true;try{localStorage.setItem(K,'1')}catch(e){}el.hidden=false;setTimeout(function(){document.getElementById('psN').focus()},50)}
+function fecha(){el.hidden=true}
+el.querySelector('.rlps-x').onclick=fecha;el.querySelector('.rlps-x2').onclick=fecha;el.addEventListener('click',function(e){if(e.target===el)fecha()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!el.hidden)fecha()});
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a.buy,a.buym'))comprou=true},true);
+document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<=0)abre()});
+var pr=document.getElementById('preco');if(pr&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){viuPreco=true;o.disconnect();if(matchMedia('(max-width:900px)').matches)setTimeout(abre,40000)}},{threshold:.3});o.observe(pr)}
+var ly=scrollY;addEventListener('scroll',function(){var y=scrollY;if(viuPreco&&ly-y>900&&matchMedia('(max-width:900px)').matches)abre();ly=y},{passive:true});
+el.querySelector('form').addEventListener('submit',function(ev){ev.preventDefault();var w=document.getElementById('psW').value.replace(/\D/g,''),er=document.getElementById('psE'),bt=el.querySelector('.rlps-b');
+if(w.length<10||w.length>13){er.textContent='Confira o WhatsApp: DDD e número.';return}
+if(!document.getElementById('psK').checked){er.textContent='Marque a caixa pra eu poder te chamar.';return}
+er.textContent='';bt.disabled=true;var q=new URLSearchParams(location.search),s='';try{s=sessionStorage.getItem('rl_s')||''}catch(e){}
+fetch('https://luhsufzluckybesdpsym.supabase.co/functions/v1/radar-lead',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({n:document.getElementById('psN').value,w:w,v:document.getElementById('psV').value,ok:true,s:s,o:q.get('utm_source')||'',c:q.get('utm_campaign')||''})}).then(function(r){if(!r.ok)throw 0;el.querySelector('.rlps-form').hidden=true;el.querySelector('.rlps-fim').hidden=false}).catch(function(){bt.disabled=false;er.textContent='Não enviou. Confira a internet e tente de novo.'})});
+})();
+</script>
+</body>
 </html>
