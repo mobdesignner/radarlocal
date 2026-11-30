@@ -23,4 +23,13 @@ small{color:#7d828b}
 <div class="c"><b><span class="n">3</span>Faça a primeira busca</b>Escolha o ramo e o bairro e toque em buscar. O Radar mostra quem precisa de você e monta a mensagem pronta.</div>
 <div class="c"><b><span class="n">4</span>Assista às aulas</b>As aulas do Radar (instalação, capturar clientes, fechar vendas) e os manuais em PDF ficam na <strong style="color:#fff">área de membros da Cakto</strong>. O acesso chega num e-mail separado da Cakto: entre com o mesmo e-mail da compra. Não achou? Olhe o spam ou a aba Promoções.</div>
 <div class="c"><b>Precisa de ajuda?</b>Responda o e-mail da compra ou chame no Instagram @mobdesignner.<br><small>Plano mensal: o acesso fica ativo enquanto a assinatura estiver em dia. Garantia de 7 dias.</small></div>
-</div></body></html>
+</div><script>
+(function(){if(!/[?&]teste=1/.test(location.search))return;
+var trocas=[["Pagamento aprovado.","Teste grátis liberado."],["Seu acesso fica ligado ao e-mail que você usou na compra","Seu teste fica ligado ao e-mail que você cadastrou"],["digite o e-mail da compra","digite o e-mail que você cadastrou no teste"],["Ele confere sozinho e libera em segundos.","O tempo do teste começa nessa hora."]];
+var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode()){var t=n.nodeValue;trocas.forEach(function(x){if(t.indexOf(x[0])>-1)t=t.split(x[0]).join(x[1])});if(t!==n.nodeValue)n.nodeValue=t}
+[].slice.call(document.querySelectorAll('p,span,div')).forEach(function(e){if(e.children.length<4&&/^\s*Seu acesso fica ligado/.test(e.textContent))e.textContent='Seu teste fica ligado ao e-mail que você cadastrou. Não precisa de chave.';if(e.children.length<4&&/^\s*Precisa de ajuda\?/.test(e.textContent))e.textContent='Precisa de ajuda? Chame no WhatsApp que te mandou o teste ou no Instagram @mobdesignner. Gostou? Escolha o mensal ou o vitalício em mobdesignner.com.br/radar e continue com o mesmo e-mail.'});
+document.querySelectorAll('li,section,div').forEach(function(e){if(e.children.length<12&&/Assista às aulas/.test(e.textContent)&&!/Baixe o Radar/.test(e.textContent))e.style.display='none'});
+var x=[].slice.call(document.querySelectorAll('p,small,div')).filter(function(e){return /^\s*Plano mensal:/.test(e.textContent)&&e.children.length<4});x.forEach(function(e){e.textContent='Gostou? Escolha o mensal ou o vitalício em mobdesignner.com.br/radar e continue com o mesmo e-mail.'});
+})();
+</script>
+</body></html>

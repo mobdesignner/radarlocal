@@ -533,6 +533,7 @@ fbq('track','PageView');
       <li><span><b>Acesso para sempre</b> e atualizações futuras</span></li></ul>
   </div>
 </div>
+<div class="rlps-tbt"><button type="button" id="btTeste" class="rlps-tb" hidden onclick="rlAbrirTeste()"><span>Testar grátis</span> · sem cartão</button></div>
 <p class="p2-rod">Pagamento seguro pela Cakto · acesso liberado na hora no seu&nbsp;e&#8209;mail</p>
 <div class="gar"><i>7 dias</i><p><b>Garantia incondicional.</b> Testou e não gostou? Peça o dinheiro de volta em até 7 dias, sem justificativa.</p></div>
 </div></section>
@@ -727,31 +728,43 @@ document.getElementById('crH').textContent=p(h);document.getElementById('crM').t
 .rlps-x{position:absolute;top:8px;right:8px;width:40px;height:40px;border:0;background:none;color:var(--mut);font-size:24px;cursor:pointer;border-radius:10px}
 .rlps-x:focus-visible,.rlps-c input:focus-visible,.rlps-c select:focus-visible,.rlps-b:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 .rlps-c label{display:block;font-size:13px;color:var(--mut);margin:0 0 6px}
-.rlps-c input[type=text],.rlps-c input[type=tel],.rlps-c select{width:100%;box-sizing:border-box;background:var(--bg2);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;margin-bottom:12px}
+.rlps-c input[type=text],.rlps-c input[type=tel],.rlps-c input[type=email],.rlps-c select{width:100%;box-sizing:border-box;background:var(--bg2);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;margin-bottom:12px}
 .rlps-ok{display:flex;gap:9px;align-items:flex-start;font-size:12.5px!important;line-height:1.4;margin:2px 0 14px!important}
 .rlps-ok input{margin-top:2px;accent-color:var(--ac)}
 .rlps-b{width:100%;border:0;border-radius:12px;padding:14px;font:inherit;font-weight:700;font-size:16px;background:var(--ac);color:var(--ink);cursor:pointer}
 .rlrlps-b[disabled]{opacity:.6}
 .rlps-er{color:var(--red);font-size:13px;margin:-4px 0 10px;min-height:0}
 .rlps-fim{text-align:center}.rlps-fim b{display:block;font-size:20px;margin-bottom:6px}
+.rlps-ok2{display:grid;gap:10px}.rlps-ok2[hidden],.rlps-fim[hidden],.rlps-form[hidden],#psEmailBox[hidden]{display:none}.rlps-ok2 b#psOkT{font-size:20px}.rlps-ok2 ol{margin:0;padding-left:20px;color:var(--mut);font-size:14.5px;line-height:1.6}.rlps-ok2 ol b{color:var(--tx)}.rlps-ok2 a.rlps-b{display:block;text-align:center;text-decoration:none}.rlps-mini{font-size:12px;color:var(--mut);margin:0}
+.rlps-tbt{text-align:center;margin-top:22px}.rlps-tb{background:transparent;border:1px solid #cdf46488;color:#cdf464;font:inherit;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;cursor:pointer}.rlps-tb:hover{background:#cdf46414}.rlps-tb:focus-visible{outline:2px solid #cdf464;outline-offset:2px}
 </style>
 <div class="rlps" id="psaida" hidden role="dialog" aria-modal="true" aria-labelledby="psT"><div class="rlps-c">
 <button class="rlps-x" type="button" aria-label="Fechar">×</button>
 <div class="rlps-form"><h3 id="psT">Antes de sair: quer ver o Radar achando cliente na sua cidade?</h3>
-<p>Deixa seu WhatsApp que eu te mando um vídeo curto mostrando a busca no seu ramo. Sem compromisso.</p>
+<p id="psSub">Deixa seu WhatsApp que eu te mando um vídeo curto mostrando a busca no seu ramo. Sem compromisso.</p>
 <form novalidate>
 <label for="psN">Seu nome</label><input id="psN" type="text" autocomplete="given-name" maxlength="60">
+<div id="psEmailBox" hidden><label for="psM">E-mail (é com ele que você ativa)</label><input id="psM" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="voce@email.com"></div>
 <label for="psW">WhatsApp com DDD</label><input id="psW" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" maxlength="20">
 <label for="psV">O que você vende?</label><select id="psV"><option value="">Escolha</option><option>Sites</option><option>Social media</option><option>Tráfego pago</option><option>Google Meu Negócio</option><option>Outro serviço</option></select>
 <label class="rlps-ok"><input id="psK" type="checkbox"><span>Aceito receber mensagens do Radar Local no WhatsApp. Posso pedir pra parar quando quiser.</span></label>
 <div class="rlps-er" id="psE" role="alert"></div>
-<button class="rlps-b" type="submit">Quero ver no WhatsApp</button></form></div>
+<button class="rlps-b" id="psBt" type="submit">Quero ver no WhatsApp</button></form></div>
 <div class="rlps-fim" hidden><b>Pronto, recebi.</b><p>Te chamo no WhatsApp em breve. Enquanto isso, dá pra testar o mapa grátis aqui na página.</p><button class="rlps-b rlps-x2" type="button">Voltar pra página</button></div>
+<div class="rlps-ok2" hidden><b id="psOkT">Seu teste está liberado.</b><ol><li>Baixe o Radar no computador ou no Android.</li><li>Na hora de ativar, use o e-mail <b id="psOkE"></b>.</li><li>O tempo começa quando você ativar.</li></ol><a class="rlps-b" href="https://mobdesignner.com.br/radar/acesso/?teste=1" target="_blank" rel="noopener">Baixar o Radar</a><p class="rlps-mini">Guarde esta tela ou o e-mail acima. Qualquer dúvida, é só me chamar no WhatsApp.</p></div>
 </div></div>
 <script>
-(function(){var el=document.getElementById('psaida');if(!el)return;var K='rl_ps',mostrou=false,viuPreco=false,comprou=false,t0=Date.now();
-try{if(localStorage.getItem(K))return}catch(e){}
-function abre(){if(mostrou||comprou||Date.now()-t0<15000)return;mostrou=true;try{localStorage.setItem(K,'1')}catch(e){}el.hidden=false;setTimeout(function(){document.getElementById('psN').focus()},50)}
+(function(){var el=document.getElementById('psaida');if(!el)return;var K='rl_ps',mostrou=false,viuPreco=false,comprou=false,t0=Date.now(),modoTeste=false,form='popup',CFG={ligado:false,horas:24};
+var URL_LEAD='https://luhsufzluckybesdpsym.supabase.co/functions/v1/radar-lead';
+function dur(h){h=+h||24;return h%24===0?(h/24)+(h===24?' dia':' dias'):h+(h===1?' hora':' horas')}
+function modo(){modoTeste=!!CFG.ligado;var d=dur(CFG.horas);
+ document.getElementById('psT').textContent=modoTeste?(form==='botao'?'Teste o Radar '+d+' grátis':'Antes de sair: teste o Radar '+d+' grátis'):'Antes de sair: quer ver o Radar achando cliente na sua cidade?';
+ document.getElementById('psSub').textContent=modoTeste?'Libera na hora, sem cartão. Você vê os comércios da sua cidade que precisam do seu serviço.':'Deixa seu WhatsApp que eu te mando um vídeo curto mostrando a busca no seu ramo. Sem compromisso.';
+ document.getElementById('psEmailBox').hidden=!modoTeste;document.getElementById('psBt').textContent=modoTeste?'Liberar meu teste grátis':'Quero ver no WhatsApp'}
+fetch(URL_LEAD).then(function(r){return r.json()}).then(function(j){CFG=j||CFG;modo();if(CFG.ligado){var bt=document.getElementById('btTeste');if(bt){bt.querySelector('span').textContent='Testar '+dur(CFG.horas)+' grátis';bt.hidden=false}}}).catch(function(){});
+function mostra(){el.hidden=false;setTimeout(function(){document.getElementById('psN').focus()},50)}
+function abre(){var visto=false;try{visto=!!localStorage.getItem(K)}catch(e){}if(visto||mostrou||comprou||Date.now()-t0<15000)return;mostrou=true;try{localStorage.setItem(K,'1')}catch(e){}form='popup';modo();mostra()}
+window.rlAbrirTeste=function(){form='botao';modo();el.querySelector('.rlps-form').hidden=false;el.querySelector('.rlps-fim').hidden=true;el.querySelector('.rlps-ok2').hidden=true;mostrou=true;try{localStorage.setItem(K,'1')}catch(e){}mostra()};
 function fecha(){el.hidden=true}
 el.querySelector('.rlps-x').onclick=fecha;el.querySelector('.rlps-x2').onclick=fecha;el.addEventListener('click',function(e){if(e.target===el)fecha()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!el.hidden)fecha()});
@@ -759,11 +772,15 @@ document.addEventListener('click',function(e){if(e.target.closest&&e.target.clos
 document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<=0)abre()});
 var pr=document.getElementById('preco');if(pr&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){viuPreco=true;o.disconnect();if(matchMedia('(max-width:900px)').matches)setTimeout(abre,40000)}},{threshold:.3});o.observe(pr)}
 var ly=scrollY;addEventListener('scroll',function(){var y=scrollY;if(viuPreco&&ly-y>900&&matchMedia('(max-width:900px)').matches)abre();ly=y},{passive:true});
-el.querySelector('form').addEventListener('submit',function(ev){ev.preventDefault();var w=document.getElementById('psW').value.replace(/\D/g,''),er=document.getElementById('psE'),bt=el.querySelector('.rlps-b');
+el.querySelector('form').addEventListener('submit',function(ev){ev.preventDefault();var w=document.getElementById('psW').value.replace(/\D/g,''),m=document.getElementById('psM').value.trim(),er=document.getElementById('psE'),bt=document.getElementById('psBt');
+if(modoTeste&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){er.textContent='Digite seu e-mail: é com ele que você ativa o teste.';return}
 if(w.length<10||w.length>13){er.textContent='Confira o WhatsApp: DDD e número.';return}
 if(!document.getElementById('psK').checked){er.textContent='Marque a caixa pra eu poder te chamar.';return}
 er.textContent='';bt.disabled=true;var q=new URLSearchParams(location.search),s='';try{s=sessionStorage.getItem('rl_s')||''}catch(e){}
-fetch('https://luhsufzluckybesdpsym.supabase.co/functions/v1/radar-lead',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({n:document.getElementById('psN').value,w:w,v:document.getElementById('psV').value,ok:true,s:s,o:q.get('utm_source')||'',c:q.get('utm_campaign')||''})}).then(function(r){if(!r.ok)throw 0;el.querySelector('.rlps-form').hidden=true;el.querySelector('.rlps-fim').hidden=false}).catch(function(){bt.disabled=false;er.textContent='Não enviou. Confira a internet e tente de novo.'})});
+fetch(URL_LEAD,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({n:document.getElementById('psN').value,w:w,e:m,v:document.getElementById('psV').value,ok:true,teste:modoTeste,f:form,s:s,o:q.get('utm_source')||'',c:q.get('utm_campaign')||''})}).then(function(r){return r.json().then(function(j){return {st:r.status,j:j}})}).then(function(x){bt.disabled=false;
+ if(x.j&&x.j.teste){el.querySelector('.rlps-form').hidden=true;document.getElementById('psOkT').textContent='Seu teste de '+dur(x.j.teste.horas)+' está liberado.';document.getElementById('psOkE').textContent=x.j.teste.email;el.querySelector('.rlps-ok2').hidden=false;return}
+ if(x.st>=400){er.textContent=(x.j&&x.j.erro)||'Não enviou. Tente de novo.';return}
+ el.querySelector('.rlps-form').hidden=true;el.querySelector('.rlps-fim').hidden=false}).catch(function(){bt.disabled=false;er.textContent='Não enviou. Confira a internet e tente de novo.'})});
 })();
 </script>
 </body>
