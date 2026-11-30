@@ -1,6 +1,6 @@
 {
-  "build": 114,
-  "notas": "Versão 1.4.4: Hospedagem dos sites nas Configurações (desconectar ou trocar a conta do Cloudflare e do Netlify), editor do site e tela de Capturar no padrão do sistema e aviso curto dos limites grátis. Instale por cima: seus dados ficam salvos.",
-  "url": "https://mobdesignner.com.br/radar/download/RadarLocal.apk?b=114",
-  "versao": "1.4.4"
+  "build": 115,
+  "notas": "Versão 1.4.5: tema claro caprichado em todas as telas, Pipeline e lista de Leads redesenhados, mapa com pinos e rota novos, listas de opções no padrão do sistema e editor do site organizado. Instale por cima: seus dados ficam salvos.",
+  "url": "https://mobdesignner.com.br/radar/download/RadarLocal.apk?b=115",
+  "versao": "1.4.5"
 }
