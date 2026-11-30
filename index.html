@@ -507,7 +507,7 @@ fbq('track','PageView');
 </style>
 <div class="p2-hd">
   <span class="eb">Preço</span><h2>Escolha seu plano.<br><span>O vitalício custa menos que 2&nbsp;meses.</span></h2>
-  <div class="p2-seg"><span role="button" tabindex="0" data-v="p2m">Mensal</span><span role="button" tabindex="0" class="on" data-v="p2v">Vitalício <em>Economize 83%</em></span></div>
+  <div class="p2-seg"><span role="button" tabindex="0" data-v="p2m">Mensal</span><span role="button" tabindex="0" class="on" data-v="p2v">Vitalício <em>Economize 87%</em></span></div>
   <div class="p2-gar"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.5 8 11 4.6-1.5 8-6 8-11V5zm-1.2 13.6-3.4-3.4 1.4-1.4 2 2 4.6-4.6 1.4 1.4z"/></svg>Garantia de 7 dias · Pix ou cartão</div>
 </div>
 <div class="p2">
@@ -525,8 +525,8 @@ fbq('track','PageView');
     <span class="selo"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 8l4.5 3L12 4l4.5 7L21 8l-2 11H5z"/></svg>Mais escolhido</span>
     <h3>Vitalício</h3><div class="s">Paga uma vez, usa pra sempre</div>
     <span class="rs"><s>R$ 538,80</s> em 12 meses de mensal</span>
-    <div class="v"><small>R$</small><b>87,90</b><i>/uma vez</i></div>
-    <div class="d">ou <b>12x de R$ 9,06</b> no cartão</div>
+    <div class="v"><small>R$</small><b>67,00</b><i>/uma vez</i></div>
+    <div class="d">ou <b>12x de R$ 6,90</b> no cartão</div>
     <a class="bt buy" href="#">Quero o vitalício</a>
     <hr><p class="ip">Inclui:</p><ul>
       <li>Captura ilimitada no Google Maps</li><li>Mensagens prontas e modo ligação</li><li>Gerador de sites para clientes</li><li>Programa para Windows e app Android</li>
@@ -558,7 +558,7 @@ fbq('track','PageView');
 </div></section>
 
 <footer><div class="w"><span>Radar Local · prospecção para comércio local</span><span>Pagamento processado pela Cakto</span></div></footer>
-<div class="fixo"><div class="fx-in"><div><b class="fx-a">Planos a partir de R$&nbsp;44,90</b><small>Vitalício R$ 87,90 · ou mensal</small></div><a class="btn b1 fx-ver" href="#preco">Ver planos</a></div></div>
+<div class="fixo"><div class="fx-in"><div><b class="fx-a">Planos a partir de R$&nbsp;44,90</b><small>Vitalício R$ 67,00 · ou mensal</small></div><a class="btn b1 fx-ver" href="#preco">Ver planos</a></div></div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
@@ -566,9 +566,9 @@ var ICO={"logo": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor
 // ===== checkout (mantém as UTMs do anúncio) =====
 var CHECKOUT="https://pay.cakto.com.br/n5sqxui_1348794";
 var _q=location.search||'';document.querySelectorAll('a.buy').forEach(function(a){a.href=CHECKOUT+_q});document.querySelectorAll('a.buym').forEach(function(a){a.href='https://pay.cakto.com.br/aovu5uu_1383992'+_q});
-// ===== preço (28/11): vitalício R$ 87,90 e mensal R$ 44,90 (já com a taxa da Cakto) =====
-var PRECO=87.9;
-document.querySelectorAll('.vp').forEach(function(e){e.textContent='por R$ 87,90'});document.querySelectorAll('.vp2').forEach(function(e){e.textContent='R$ 87,90'});document.querySelectorAll('.vpn').forEach(function(e){e.textContent='87,90'});
+// ===== preço (30/11): vitalício R$ 67,00 e mensal R$ 44,90 (já com a taxa da Cakto) =====
+var PRECO=67;
+document.querySelectorAll('.vp').forEach(function(e){e.textContent='por R$ 67,00'});document.querySelectorAll('.vp2').forEach(function(e){e.textContent='R$ 67,00'});document.querySelectorAll('.vpn').forEach(function(e){e.textContent='67,00'});
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.fx-ver,a[href="#preco"]');if(!a)return;(function(e){e.preventDefault();var el=document.querySelector('#preco .p2')||document.getElementById('preco');if(el){var hd=document.querySelector('header.top'),off=(hd?hd.offsetHeight:0)+(innerWidth<=700?28:36);scrollTo({top:el.getBoundingClientRect().top+scrollY-off,behavior:'smooth'})}try{rlEv('clique_planos',a.closest('header')?'topo':a.closest('.fixo')?'barra':a.classList.contains('b2')?'hero':a.closest('#ftg,#teste')?'teste':'link')}catch(_){}})(e)});
 
 document.querySelectorAll('#preco .p2c').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});c.addEventListener('touchstart',function(){c.classList.add('toque')},{passive:true});c.addEventListener('touchend',function(){setTimeout(function(){c.classList.remove('toque')},120)},{passive:true})});
@@ -708,7 +708,7 @@ function mostra(els,cx,R,lugar,orig){if(camada)mapa.removeLayer(camada);camada=L
   +(nomes.length?'<p class="rz-t">Amostra grátis <em>'+nomes.length+' de '+n+'</em></p><div class="rz-l">'+nomes.map(function(x){return '<div class="rz-c"><i>'+esc(ini(x.n))+'</i><div><b>'+esc(x.n)+'</b><span>'+esc(x.e||lugar)+'</span></div><em>sem site</em></div>'}).join('')
    +(tr?'<div class="rz-c tr"><i>'+ICO.cad+'</i><div><u style="width:62%"></u><u style="width:40%"></u></div><em>trancado</em></div><div class="rz-mais">'+ICO.cad+'<span>+ '+tr+' '+(tr>1?'comércios trancados':'comércio trancado')+' com nome, telefone e endereço</span></div>':'')+'</div>':'')
   +'<p class="rz-t">No Radar você libera</p><div class="rz-g"><div>'+ICO.cad+'<span>Nota e avaliações no Google</span></div><div>'+ICO.cad+'<span>Quem não responde cliente</span></div><div>'+ICO.cad+'<span>Score de quem chamar primeiro</span></div><div>'+ICO.cad+'<span>Proposta e site prontos</span></div></div>'
-  +'<a class="btn b1 fx-ver" href="#preco">'+(orig?'Achar '+orig.p+' em '+esc(lugar):'Liberar os '+n+' no Radar')+'</a><p class="mini" style="text-align:center;margin-top:8px">Planos a partir de R$ 44,90 · vitalício R$ 87,90</p>'
+  +'<a class="btn b1 fx-ver" href="#preco">'+(orig?'Achar '+orig.p+' em '+esc(lugar):'Liberar os '+n+' no Radar')+'</a><p class="mini" style="text-align:center;margin-top:8px">Planos a partir de R$ 44,90 · vitalício R$ 67,00</p>'
   +'<p class="ft-nota">Teste feito com um mapa aberto (OpenStreetMap), que tem menos comércios cadastrados que o Google Maps.</p>'}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 </script>
