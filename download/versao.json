@@ -1,6 +1,6 @@
 {
- "build": 126,
- "notas": "Posição no Google: cada lead capturado mostra em que lugar aparece na busca do Maps.",
- "url": "https://mobdesignner.com.br/radar/download/RadarLocal.apk?b=126",
- "versao": "1.5.6"
+ "build": 127,
+ "notas": "Posição no Google em cada lead, com filtros Fora do top 3 e Top 3.",
+ "url": "https://mobdesignner.com.br/radar/download/RadarLocal.apk?b=127",
+ "versao": "1.5.7"
 }
