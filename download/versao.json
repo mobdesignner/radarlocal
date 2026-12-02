@@ -1,6 +1,6 @@
 {
- "build": 142,
- "notas": "Durante a captura, cada lugar encontrado já aparece na lista e no mapa. Mapas não ficam mais cortados.",
- "url": "https://mobdesignner.com.br/radar/download/RadarLocal.apk?b=142",
- "versao": "1.7.2"
+ "build": 143,
+ "notas": "Ao terminar a captura, o mapa volta às cores normais com os leads novos.",
+ "url": "https://mobdesignner.com.br/radar/download/RadarLocal.apk?b=143",
+ "versao": "1.7.3"
 }
