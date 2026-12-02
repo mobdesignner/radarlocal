@@ -1,6 +1,6 @@
 {
- "build": 144,
- "notas": "Tocar num ponto do Mapa e rota dá zoom nele.",
- "url": "https://mobdesignner.com.br/radar/download/RadarLocal.apk?b=144",
- "versao": "1.7.4"
+ "build": 145,
+ "notas": "Potencial da rota mostra quanto vale a rota somando o pacote sugerido de cada lead.",
+ "url": "https://mobdesignner.com.br/radar/download/RadarLocal.apk?b=145",
+ "versao": "1.7.5"
 }
