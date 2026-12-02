@@ -743,7 +743,7 @@ document.getElementById('crH').textContent=p(h);document.getElementById('crM').t
 <div class="rlps-form"><h3 id="psT">Antes de sair: quer ver o Radar achando cliente na sua cidade?</h3>
 <p id="psSub">Deixa seu WhatsApp que eu te mando um vídeo curto mostrando a busca no seu ramo. Sem compromisso.</p>
 <form novalidate>
-<label for="psN">Seu nome</label><input id="psN" type="text" autocomplete="given-name" maxlength="60">
+<div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Empresa<input id="psHp" type="text" name="empresa_site" tabindex="-1" autocomplete="off"></label></div><label for="psN">Seu nome</label><input id="psN" type="text" autocomplete="given-name" maxlength="60">
 <div id="psEmailBox" hidden><label for="psM">E-mail (é com ele que você ativa)</label><input id="psM" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="voce@email.com"></div>
 <label for="psW">WhatsApp com DDD</label><input id="psW" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" maxlength="20">
 <label for="psV">O que você vende?</label><select id="psV"><option value="">Escolha</option><option>Sites</option><option>Social media</option><option>Tráfego pago</option><option>Google Meu Negócio</option><option>Outro serviço</option></select>
@@ -756,17 +756,19 @@ document.getElementById('crH').textContent=p(h);document.getElementById('crM').t
 </div></div>
 <script>
 (function(){var el=document.getElementById('psaida');if(!el)return;var K='rl_ps',mostrou=false,viuPreco=false,comprou=false,t0=Date.now(),modoTeste=false,form='popup',CFG={ligado:false,horas:24};
-var URL_LEAD='https://luhsufzluckybesdpsym.supabase.co/functions/v1/radar-lead';
+var URL_LEAD='https://luhsufzluckybesdpsym.supabase.co/functions/v1/radar-lead-v2';
 function dur(h){h=+h||24;return h%24===0?(h/24)+(h===24?' dia':' dias'):h+(h===1?' hora':' horas')}
 function modo(){modoTeste=!!CFG.ligado;
  document.getElementById('psT').textContent=modoTeste?(form==='botao'?'Teste o Radar grátis':'Antes de sair: teste o Radar grátis'):'Antes de sair: quer ver o Radar achando cliente na sua cidade?';
  document.getElementById('psSub').textContent=modoTeste?'Libera na hora, sem cartão. Você vê os comércios da sua cidade que precisam do seu serviço.':'Deixa seu WhatsApp que eu te mando um vídeo curto mostrando a busca no seu ramo. Sem compromisso.';
  document.getElementById('psEmailBox').hidden=!modoTeste;document.getElementById('psBt').textContent=modoTeste?'Liberar meu teste grátis':'Quero ver no WhatsApp'}
 fetch(URL_LEAD).then(function(r){return r.json()}).then(function(j){CFG=j||CFG;modo();if(CFG.ligado){var bt=document.getElementById('btTeste');if(bt){bt.querySelector('span').textContent='Testar grátis';bt.hidden=false}}}).catch(function(){});
-function mostra(){el.hidden=false;setTimeout(function(){document.getElementById('psN').focus()},50)}
+var tAbre=0,enviando=false;function mostra(){tAbre=Date.now();el.hidden=false;setTimeout(function(){document.getElementById('psN').focus()},50)}
 function abre(){var visto=false;try{visto=!!localStorage.getItem(K)}catch(e){}if(visto||mostrou||comprou||Date.now()-t0<15000)return;mostrou=true;try{localStorage.setItem(K,'1')}catch(e){}form='popup';modo();mostra()}
 window.rlAbrirTeste=function(){form='botao';modo();el.querySelector('.rlps-form').hidden=false;el.querySelector('.rlps-fim').hidden=true;el.querySelector('.rlps-ok2').hidden=true;mostrou=true;try{localStorage.setItem(K,'1')}catch(e){}mostra()};
 function fecha(){el.hidden=true}
+var DDD=[11,12,13,14,15,16,17,18,19,21,22,24,27,28,31,32,33,34,35,37,38,41,42,43,44,45,46,47,48,49,51,53,54,55,61,62,63,64,65,66,67,68,69,71,73,74,75,77,79,81,82,83,84,85,86,87,88,89,91,92,93,94,95,96,97,98,99];
+function telOk(d){d=d.replace(/^0+/,'');if((d.length===12||d.length===13)&&d.indexOf('55')===0)d=d.slice(2);if(d.length<10)return 'Faltam números no WhatsApp. Coloque o DDD e o número.';if(d.length>11)return 'Esse WhatsApp tem números demais. Confira o DDD e o número.';if(DDD.indexOf(+d.slice(0,2))<0)return 'Esse DDD não existe. Confira o WhatsApp.';var n=d.slice(2);if(n.length===9&&n[0]!=='9')return 'Celular começa com 9 depois do DDD. Confira o WhatsApp.';if(n.length===8&&!/[2-5]/.test(n[0]))return 'Falta o 9 na frente do número. Confira o WhatsApp.';var f=n.slice(-8);if(new Set(f).size<=2||'0123456789'.indexOf(f)>=0||'9876543210'.indexOf(f)>=0)return 'Esse número não parece um WhatsApp de verdade. Confira.';return ''}
 document.getElementById('psV').addEventListener('change',function(){var o=this.value==='Outro serviço',b=document.getElementById('psOutroBox');b.hidden=!o;if(o)setTimeout(function(){document.getElementById('psO').focus()},0)});
 el.querySelector('.rlps-x').onclick=fecha;el.querySelector('.rlps-x2').onclick=fecha;el.addEventListener('click',function(e){if(e.target===el)fecha()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!el.hidden)fecha()});
@@ -776,13 +778,13 @@ var pr=document.getElementById('preco');if(pr&&'IntersectionObserver' in window)
 var ly=scrollY;addEventListener('scroll',function(){var y=scrollY;if(viuPreco&&ly-y>900&&matchMedia('(max-width:900px)').matches)abre();ly=y},{passive:true});
 el.querySelector('form').addEventListener('submit',function(ev){ev.preventDefault();var w=document.getElementById('psW').value.replace(/\D/g,''),m=document.getElementById('psM').value.trim(),er=document.getElementById('psE'),bt=document.getElementById('psBt');
 if(modoTeste&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){er.textContent='Digite seu e-mail: é com ele que você ativa o teste.';return}
-if(w.length<10||w.length>13){er.textContent='Confira o WhatsApp: DDD e número.';return}
+var tv=telOk(w);if(tv){er.textContent=tv;return}if(enviando)return;
 if(!document.getElementById('psK').checked){er.textContent='Marque a caixa pra eu poder te chamar.';return}
-er.textContent='';bt.disabled=true;var q=new URLSearchParams(location.search),s='';try{s=sessionStorage.getItem('rl_s')||''}catch(e){}
-fetch(URL_LEAD,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({n:document.getElementById('psN').value,w:w,e:m,v:(document.getElementById('psV').value==='Outro serviço'&&document.getElementById('psO').value.trim())?document.getElementById('psO').value.trim():document.getElementById('psV').value,ok:true,teste:modoTeste,f:form,s:s,o:q.get('utm_source')||'',c:q.get('utm_campaign')||''})}).then(function(r){return r.json().then(function(j){return {st:r.status,j:j}})}).then(function(x){bt.disabled=false;
+er.textContent='';bt.disabled=true;enviando=true;var q=new URLSearchParams(location.search),s='';try{s=sessionStorage.getItem('rl_s')||''}catch(e){}
+fetch(URL_LEAD,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({n:document.getElementById('psN').value,w:w,e:m,v:(document.getElementById('psV').value==='Outro serviço'&&document.getElementById('psO').value.trim())?document.getElementById('psO').value.trim():document.getElementById('psV').value,ok:true,teste:modoTeste,f:form,s:s,hp:document.getElementById('psHp').value,t:Date.now()-tAbre,o:q.get('utm_source')||'',c:q.get('utm_campaign')||''})}).then(function(r){return r.json().then(function(j){return {st:r.status,j:j}})}).then(function(x){bt.disabled=false;enviando=false;
  if(x.j&&x.j.teste){el.querySelector('.rlps-form').hidden=true;document.getElementById('psOkT').textContent='Seu teste grátis está liberado.';document.getElementById('psOkE').textContent=x.j.teste.email;el.querySelector('.rlps-ok2').hidden=false;return}
  if(x.st>=400){er.textContent=(x.j&&x.j.erro)||'Não enviou. Tente de novo.';return}
- el.querySelector('.rlps-form').hidden=true;el.querySelector('.rlps-fim').hidden=false}).catch(function(){bt.disabled=false;er.textContent='Não enviou. Confira a internet e tente de novo.'})});
+ el.querySelector('.rlps-form').hidden=true;el.querySelector('.rlps-fim').hidden=false}).catch(function(){bt.disabled=false;enviando=false;er.textContent='Não enviou. Confira a internet e tente de novo.'})});
 })();
 </script>
 </body>
