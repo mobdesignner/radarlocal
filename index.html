@@ -720,39 +720,68 @@ var s=document.createElement('section');s.className='mob-vis';var w=document.cre
 <script>(function(){var FIM=Date.UTC(2026,10,28,3,0,0),c=document.getElementById('crono'),fx=document.getElementById('fxs');if(!c||Date.now()>=FIM)return;c.hidden=false;
 function p(n){return (n<10?'0':'')+n}function t(){var d=FIM-Date.now();if(d<=0){c.hidden=true;location.reload();return}var h=Math.floor(d/36e5),m=Math.floor(d%36e5/6e4),s=Math.floor(d%6e4/1e3);
 document.getElementById('crH').textContent=p(h);document.getElementById('crM').textContent=p(m);document.getElementById('crS').textContent=p(s);if(fx)fx.innerHTML='ou 11x de R$ 5,24 · <span class="fx-cr">acaba em '+p(h)+':'+p(m)+':'+p(s)+'</span>'}t();setInterval(t,1000)})();</script><style id="pop-saida">
-.rlps{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:18px;background:rgba(5,6,9,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.rlps{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:18px;background:rgba(5,6,9,.74);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .rlps[hidden]{display:none}
-.rlps-c{position:relative;width:min(420px,100%);background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 22px 20px;color:var(--tx);box-shadow:0 30px 80px -30px #000}
-.rlps-c h3{margin:0 0 8px;font-size:21px;line-height:1.2}
-.rlps-c p{margin:0 0 16px;color:var(--mut);font-size:14.5px;line-height:1.5}
-.rlps-x{position:absolute;top:8px;right:8px;width:40px;height:40px;border:0;background:none;color:var(--mut);font-size:24px;cursor:pointer;border-radius:10px}
-.rlps-x:focus-visible,.rlps-c input:focus-visible,.rlps-c select:focus-visible,.rlps-b:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
-.rlps-c label{display:block;font-size:13px;color:var(--mut);margin:0 0 6px}
-.rlps-c input[type=text],.rlps-c input[type=tel],.rlps-c input[type=email],.rlps-c select{width:100%;box-sizing:border-box;background:var(--bg2);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;margin-bottom:12px}
-.rlps-ok{display:flex;gap:9px;align-items:flex-start;font-size:12.5px!important;line-height:1.4;margin:2px 0 14px!important}
-.rlps-ok input{margin-top:2px;accent-color:var(--ac)}
-.rlps-b{width:100%;border:0;border-radius:12px;padding:14px;font:inherit;font-weight:700;font-size:16px;background:var(--ac);color:var(--ink);cursor:pointer}
-.rlrlps-b[disabled]{opacity:.6}
-.rlps-er{color:var(--red);font-size:13px;margin:-4px 0 10px;min-height:0}
-.rlps-fim{text-align:center}.rlps-fim b{display:block;font-size:20px;margin-bottom:6px}
-.rlps-ok2{display:grid;gap:10px}.rlps-ok2[hidden],.rlps-fim[hidden],.rlps-form[hidden],#psEmailBox[hidden],#psOutroBox[hidden]{display:none}.rlps-ok2 b#psOkT{font-size:20px}.rlps-ok2 ol{margin:0;padding-left:20px;color:var(--mut);font-size:14.5px;line-height:1.6}.rlps-ok2 ol b{color:var(--tx)}.rlps-ok2 a.rlps-b{display:block;text-align:center;text-decoration:none}.rlps-mini{font-size:12px;color:var(--mut);margin:0}
+.rlps-c{position:relative;width:min(430px,100%);max-height:calc(100dvh - 24px);overflow:auto;background:linear-gradient(180deg,#141821 0,var(--card) 140px);border:1px solid var(--line);border-radius:24px;padding:22px 22px 18px;color:var(--tx);box-shadow:0 40px 90px -30px #000,inset 0 1px 0 #ffffff0d;animation:rlpsIn .32s cubic-bezier(.2,.9,.3,1.1)}
+@keyframes rlpsIn{from{opacity:0;transform:translateY(18px) scale(.98)}}
+.rlps-hd{display:flex;align-items:center;gap:12px;margin:0 40px 18px 0}
+.rlps-ic{position:relative;flex:none;width:46px;height:46px;border-radius:14px;background:#0d1117;border:1px solid #263022;overflow:hidden}
+.rlps-ic i{position:absolute;inset:9px;border-radius:50%;border:1.5px solid #cdf46440}.rlps-ic i+i{inset:16px}
+.rlps-ic b{position:absolute;inset:0;background:conic-gradient(from 0deg,#cdf46400 0 300deg,#cdf46466 340deg,#cdf464 360deg);border-radius:50%;transform:scale(.78);animation:rlpsVar 2.6s linear infinite;-webkit-mask:radial-gradient(circle,#000 62%,transparent 63%);mask:radial-gradient(circle,#000 62%,transparent 63%)}
+.rlps-ic em{position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:#cdf464;box-shadow:0 0 10px #cdf464}
+@keyframes rlpsVar{to{transform:scale(.78) rotate(360deg)}}
+.rlps-hd strong{display:block;font:700 16px "Space Grotesk",Inter,sans-serif;letter-spacing:-.01em}.rlps-hd span{display:block;font-size:12.5px;color:var(--mut);margin-top:1px}
+.rlps-c h3{margin:0 0 8px;font-size:23px;line-height:1.15}
+.rlps-c p{margin:0 0 18px;color:var(--mut);font-size:14.5px;line-height:1.5}
+.rlps-x{position:absolute;top:14px;right:14px;width:36px;height:36px;border:1px solid var(--line);background:#ffffff08;color:var(--mut);font-size:20px;line-height:1;cursor:pointer;border-radius:11px;display:grid;place-items:center}.rlps-x:hover{color:var(--tx);background:#ffffff12}
+.rlps-x:focus-visible,.rlps-c input:focus-visible,.rlps-ch:focus-visible,.rlps-b:focus-visible,.rlps-ok:has(input:focus-visible){outline:2px solid var(--ac);outline-offset:2px}
+.rlps-f{margin-bottom:14px}.rlps-c label.rlps-l{display:block;font-size:12.5px;font-weight:600;color:var(--mut);margin:0 0 7px}
+.rlps-c input[type=text],.rlps-c input[type=tel],.rlps-c input[type=email]{width:100%;box-sizing:border-box;background:#0c0e13;border:1px solid var(--line);color:var(--tx);border-radius:14px;padding:13px 14px;font:inherit;font-size:16px;transition:border-color .15s,box-shadow .15s}
+.rlps-c input[type=text]:focus,.rlps-c input[type=tel]:focus,.rlps-c input[type=email]:focus{outline:0;border-color:#cdf464aa;box-shadow:0 0 0 4px #cdf46414}
+.rlps-c input::placeholder{color:#5d6470}
+.rlps-tel{position:relative;display:flex;align-items:center}.rlps-tel>span{position:absolute;left:14px;font-size:15px;color:var(--mut);pointer-events:none;display:flex;gap:6px;align-items:center}.rlps-tel>span:after{content:"";width:1px;height:18px;background:var(--line)}
+.rlps-c .rlps-tel input{padding-left:88px;padding-right:40px;letter-spacing:.01em}
+.rlps-tel>b{position:absolute;right:12px;width:22px;height:22px;border-radius:50%;background:var(--ac);color:var(--ink);font-size:13px;display:grid;place-items:center;transform:scale(0);transition:transform .2s cubic-bezier(.2,.9,.3,1.4)}.rlps-tel.ok>b{transform:scale(1)}.rlps-tel.ok input{border-color:#cdf46488}
+.rlps-chs{display:flex;flex-wrap:wrap;gap:8px}
+.rlps-ch{border:1px solid var(--line);background:#0c0e13;color:var(--tx);font:inherit;font-size:14px;font-weight:500;padding:9px 13px;border-radius:999px;cursor:pointer;transition:background .15s,border-color .15s,color .15s}.rlps-ch:hover{border-color:#4a5260}
+.rlps-ch[aria-pressed=true]{background:#cdf464;border-color:#cdf464;color:var(--ink);font-weight:700}
+.rlps-ok{display:flex;gap:11px;align-items:flex-start;font-size:12.5px;line-height:1.45;color:var(--mut);margin:4px 0 14px;cursor:pointer;border-radius:12px}
+.rlps-ok input{position:absolute;opacity:0;width:1px;height:1px}
+.rlps-ok i{flex:none;width:20px;height:20px;margin-top:1px;border-radius:6px;border:1.5px solid #4a5260;display:grid;place-items:center;transition:background .15s,border-color .15s}
+.rlps-ok i:after{content:"";width:9px;height:5px;border:2px solid var(--ink);border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px) scale(0);transition:transform .15s}
+.rlps-ok input:checked+i{background:var(--ac);border-color:var(--ac)}.rlps-ok input:checked+i:after{transform:rotate(-45deg) translate(1px,-1px) scale(1)}
+.rlps-b{width:100%;border:0;border-radius:14px;padding:15px;font:inherit;font-weight:700;font-size:16px;background:var(--ac);color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;box-shadow:0 10px 30px -12px #cdf464aa;transition:transform .12s,filter .15s}.rlps-b:hover{filter:brightness(1.05)}.rlps-b:active{transform:scale(.985)}
+.rlps-b svg{width:19px;height:19px;flex:none}
+.rlps-b[disabled]{opacity:.65;cursor:progress}
+.rlps-ft{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:12px 0 0;font-size:12px;color:#7d8490}.rlps-ft span:before{content:"✓ ";color:var(--ac)}
+.rlps-er{color:var(--red);font-size:13px;margin:-4px 0 12px;line-height:1.4}.rlps-er:empty{display:none}
+.rlps-fim{text-align:center;padding:8px 0 2px}.rlps-fim b{display:block;font:700 22px "Space Grotesk",Inter,sans-serif;margin:14px 0 6px}
+.rlps-chk{width:64px;height:64px;margin:0 auto;border-radius:50%;background:#cdf4641a;border:1px solid #cdf46455;display:grid;place-items:center;animation:rlpsPop .4s cubic-bezier(.2,.9,.3,1.4)}.rlps-chk:after{content:"";width:22px;height:11px;border:3px solid var(--ac);border-top:0;border-right:0;transform:rotate(-45deg) translate(2px,-3px)}
+@keyframes rlpsPop{from{transform:scale(.4);opacity:0}}
+.rlps-ok2{display:grid;gap:10px}.rlps-ok2[hidden],.rlps-fim[hidden],.rlps-form[hidden],#psEmailBox[hidden],#psOutroBox[hidden]{display:none}.rlps-ok2 b#psOkT{font:700 21px "Space Grotesk",Inter,sans-serif}.rlps-ok2 ol{margin:0;padding-left:20px;color:var(--mut);font-size:14.5px;line-height:1.6}.rlps-ok2 ol b{color:var(--tx)}.rlps-ok2 a.rlps-b{text-decoration:none}.rlps-mini{font-size:12px;color:var(--mut);margin:0}
+@media (max-width:560px){.rlps{place-items:end center;padding:0}.rlps-c{width:100%;border-radius:24px 24px 0 0;border-bottom:0;padding:16px 18px calc(16px + env(safe-area-inset-bottom));animation-name:rlpsUp}.rlps-c:before{content:"";display:block;width:40px;height:4px;border-radius:4px;background:#ffffff26;margin:0 auto 14px}.rlps-x{top:22px}.rlps-c h3{font-size:21px}}
+@keyframes rlpsUp{from{transform:translateY(100%)}}
+@media (prefers-reduced-motion:reduce){.rlps-c,.rlps-chk,.rlps-ic b{animation:none}}
 .rlps-tbt{text-align:center;margin-top:22px}.rlps-tb{background:transparent;border:1px solid #cdf46488;color:#cdf464;font:inherit;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;cursor:pointer}.rlps-tb:hover{background:#cdf46414}.rlps-tb:focus-visible{outline:2px solid #cdf464;outline-offset:2px}
 </style>
 <div class="rlps" id="psaida" hidden role="dialog" aria-modal="true" aria-labelledby="psT"><div class="rlps-c">
 <button class="rlps-x" type="button" aria-label="Fechar">×</button>
+<div class="rlps-hd"><div class="rlps-ic" aria-hidden="true"><i></i><i></i><b></b><em></em></div><div><strong>Radar Local</strong><span>clientes no Google Maps, todo dia</span></div></div>
 <div class="rlps-form"><h3 id="psT">Antes de sair: quer ver o Radar achando cliente na sua cidade?</h3>
 <p id="psSub">Deixa seu WhatsApp que eu te mando um vídeo curto mostrando a busca no seu ramo. Sem compromisso.</p>
 <form novalidate>
-<div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Empresa<input id="psHp" type="text" name="empresa_site" tabindex="-1" autocomplete="off"></label></div><label for="psN">Seu nome</label><input id="psN" type="text" autocomplete="given-name" maxlength="60">
-<div id="psEmailBox" hidden><label for="psM">E-mail (é com ele que você ativa)</label><input id="psM" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="voce@email.com"></div>
-<label for="psW">WhatsApp com DDD</label><input id="psW" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" maxlength="20">
-<label for="psV">O que você vende?</label><select id="psV"><option value="">Escolha</option><option>Sites</option><option>Social media</option><option>Tráfego pago</option><option>Google Meu Negócio</option><option>Outro serviço</option></select>
-<div id="psOutroBox" hidden><label for="psO">Qual serviço?</label><input id="psO" type="text" maxlength="40" placeholder="Ex.: fotografia, placas, consultoria"></div>
-<label class="rlps-ok"><input id="psK" type="checkbox"><span>Aceito receber mensagens do Radar Local no WhatsApp. Posso pedir pra parar quando quiser.</span></label>
+<div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label>Empresa<input id="psHp" type="text" name="empresa_site" tabindex="-1" autocomplete="off"></label></div>
+<div class="rlps-f"><label class="rlps-l" for="psN">Seu nome</label><input id="psN" type="text" autocomplete="given-name" maxlength="60" placeholder="Como você quer ser chamado"></div>
+<div class="rlps-f" id="psEmailBox" hidden><label class="rlps-l" for="psM">E-mail (é com ele que você ativa)</label><input id="psM" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="voce@email.com"></div>
+<div class="rlps-f"><label class="rlps-l" for="psW">WhatsApp com DDD</label><div class="rlps-tel" id="psTel"><span>🇧🇷 +55</span><input id="psW" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(11) 90000-0000" maxlength="16"><b aria-hidden="true">✓</b></div></div>
+<div class="rlps-f"><span class="rlps-l" id="psVl" style="display:block;font-size:12.5px;font-weight:600;color:var(--mut);margin:0 0 7px">O que você vende?</span><input type="hidden" id="psV" value=""><div class="rlps-chs" role="group" aria-labelledby="psVl"><button type="button" class="rlps-ch" aria-pressed="false">Sites</button><button type="button" class="rlps-ch" aria-pressed="false">Social media</button><button type="button" class="rlps-ch" aria-pressed="false">Tráfego pago</button><button type="button" class="rlps-ch" aria-pressed="false">Google Meu Negócio</button><button type="button" class="rlps-ch" aria-pressed="false" data-v="Outro serviço">Outro</button></div></div>
+<div class="rlps-f" id="psOutroBox" hidden><label class="rlps-l" for="psO">Qual serviço?</label><input id="psO" type="text" maxlength="40" placeholder="Ex.: fotografia, placas, consultoria"></div>
+<label class="rlps-ok"><input id="psK" type="checkbox"><i aria-hidden="true"></i><span>Aceito receber mensagens do Radar Local no WhatsApp. Posso pedir pra parar quando quiser.</span></label>
 <div class="rlps-er" id="psE" role="alert"></div>
-<button class="rlps-b" id="psBt" type="submit">Quero ver no WhatsApp</button></form></div>
-<div class="rlps-fim" hidden><b>Pronto, recebi.</b><p>Te chamo no WhatsApp em breve. Enquanto isso, dá pra testar o mapa grátis aqui na página.</p><button class="rlps-b rlps-x2" type="button">Voltar pra página</button></div>
-<div class="rlps-ok2" hidden><b id="psOkT">Seu teste está liberado.</b><ol><li>Baixe o Radar no computador ou no Android.</li><li>Na hora de ativar, use o e-mail <b id="psOkE"></b>.</li><li>O tempo começa quando você ativar.</li></ol><a class="rlps-b" href="https://mobdesignner.com.br/radar/acesso/?teste=1" target="_blank" rel="noopener">Baixar o Radar</a><p class="rlps-mini">Guarde esta tela ou o e-mail acima. Qualquer dúvida, é só me chamar no WhatsApp.</p></div>
+<button class="rlps-b" id="psBt" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span id="psBtT">Quero ver no WhatsApp</span></button>
+<div class="rlps-ft"><span>Sem cartão</span><span>Vídeo curto</span><span>Zero spam</span></div></form></div>
+<div class="rlps-fim" hidden><div class="rlps-chk" aria-hidden="true"></div><b>Pronto, recebi.</b><p>Te chamo no WhatsApp em breve. Enquanto isso, dá pra testar o mapa grátis aqui na página.</p><button class="rlps-b rlps-x2" type="button">Voltar pra página</button></div>
+<div class="rlps-ok2" hidden><div class="rlps-chk" aria-hidden="true"></div><b id="psOkT">Seu teste está liberado.</b><ol><li>Baixe o Radar no computador ou no Android.</li><li>Na hora de ativar, use o e-mail <b id="psOkE"></b>.</li><li>O tempo começa quando você ativar.</li></ol><a class="rlps-b" href="https://mobdesignner.com.br/radar/acesso/?teste=1" target="_blank" rel="noopener">Baixar o Radar</a><p class="rlps-mini">Guarde esta tela ou o e-mail acima. Qualquer dúvida, é só me chamar no WhatsApp.</p></div>
 </div></div>
 <script>
 (function(){var el=document.getElementById('psaida');if(!el)return;var K='rl_ps',mostrou=false,viuPreco=false,comprou=false,t0=Date.now(),modoTeste=false,form='popup',CFG={ligado:false,horas:24};
@@ -761,7 +790,7 @@ function dur(h){h=+h||24;return h%24===0?(h/24)+(h===24?' dia':' dias'):h+(h===1
 function modo(){modoTeste=!!CFG.ligado;
  document.getElementById('psT').textContent=modoTeste?(form==='botao'?'Teste o Radar grátis':'Antes de sair: teste o Radar grátis'):'Antes de sair: quer ver o Radar achando cliente na sua cidade?';
  document.getElementById('psSub').textContent=modoTeste?'Libera na hora, sem cartão. Você vê os comércios da sua cidade que precisam do seu serviço.':'Deixa seu WhatsApp que eu te mando um vídeo curto mostrando a busca no seu ramo. Sem compromisso.';
- document.getElementById('psEmailBox').hidden=!modoTeste;document.getElementById('psBt').textContent=modoTeste?'Liberar meu teste grátis':'Quero ver no WhatsApp'}
+ document.getElementById('psEmailBox').hidden=!modoTeste;document.getElementById('psBtT').textContent=modoTeste?'Liberar meu teste grátis':'Quero ver no WhatsApp'}
 fetch(URL_LEAD).then(function(r){return r.json()}).then(function(j){CFG=j||CFG;modo();if(CFG.ligado){var bt=document.getElementById('btTeste');if(bt){bt.querySelector('span').textContent='Testar grátis';bt.hidden=false}}}).catch(function(){});
 var tAbre=0,enviando=false;function mostra(){tAbre=Date.now();el.hidden=false;setTimeout(function(){document.getElementById('psN').focus()},50)}
 function abre(){var visto=false;try{visto=!!localStorage.getItem(K)}catch(e){}if(visto||mostrou||comprou||Date.now()-t0<15000)return;mostrou=true;try{localStorage.setItem(K,'1')}catch(e){}form='popup';modo();mostra()}
@@ -769,6 +798,8 @@ window.rlAbrirTeste=function(){form='botao';modo();el.querySelector('.rlps-form'
 function fecha(){el.hidden=true}
 var DDD=[11,12,13,14,15,16,17,18,19,21,22,24,27,28,31,32,33,34,35,37,38,41,42,43,44,45,46,47,48,49,51,53,54,55,61,62,63,64,65,66,67,68,69,71,73,74,75,77,79,81,82,83,84,85,86,87,88,89,91,92,93,94,95,96,97,98,99];
 function telOk(d){d=d.replace(/^0+/,'');if((d.length===12||d.length===13)&&d.indexOf('55')===0)d=d.slice(2);if(d.length<10)return 'Faltam números no WhatsApp. Coloque o DDD e o número.';if(d.length>11)return 'Esse WhatsApp tem números demais. Confira o DDD e o número.';if(DDD.indexOf(+d.slice(0,2))<0)return 'Esse DDD não existe. Confira o WhatsApp.';var n=d.slice(2);if(n.length===9&&n[0]!=='9')return 'Celular começa com 9 depois do DDD. Confira o WhatsApp.';if(n.length===8&&!/[2-9]/.test(n[0]))return 'Esse número não parece um WhatsApp de verdade. Confira.';var f=n.slice(-8);if(new Set(f).size<=2||'0123456789'.indexOf(f)>=0||'9876543210'.indexOf(f)>=0)return 'Esse número não parece um WhatsApp de verdade. Confira.';return ''}
+el.querySelectorAll('.rlps-ch').forEach(function(c){c.addEventListener('click',function(){var on=c.getAttribute('aria-pressed')!=='true';el.querySelectorAll('.rlps-ch').forEach(function(x){x.setAttribute('aria-pressed','false')});c.setAttribute('aria-pressed',on?'true':'false');var v=document.getElementById('psV');v.value=on?(c.dataset.v||c.textContent):'';v.dispatchEvent(new Event('change'))})});
+document.getElementById('psW').addEventListener('input',function(){var d=this.value.replace(/\D/g,'');if(d.indexOf('55')===0&&d.length>11)d=d.slice(2);d=d.slice(0,11);var m=d.length>10?'('+d.slice(0,2)+') '+d.slice(2,7)+'-'+d.slice(7):d.length>6?'('+d.slice(0,2)+') '+d.slice(2,6)+'-'+d.slice(6):d.length>2?'('+d.slice(0,2)+') '+d.slice(2):d;this.value=m;document.getElementById('psTel').classList.toggle('ok',d.length>=10&&!telOk(d));if(document.getElementById('psE').textContent&&!telOk(d))document.getElementById('psE').textContent=''});
 document.getElementById('psV').addEventListener('change',function(){var o=this.value==='Outro serviço',b=document.getElementById('psOutroBox');b.hidden=!o;if(o)setTimeout(function(){document.getElementById('psO').focus()},0)});
 el.querySelector('.rlps-x').onclick=fecha;el.querySelector('.rlps-x2').onclick=fecha;el.addEventListener('click',function(e){if(e.target===el)fecha()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!el.hidden)fecha()});
