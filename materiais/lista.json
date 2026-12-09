@@ -1,0 +1,102 @@
+{
+ "versao": 1,
+ "atualizado": "2026-12-09",
+ "itens": [
+  {
+   "cat": "videos",
+   "titulo": "Para quem vende Google Meu Negócio",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-gmn.mp4",
+   "previa": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-gmn.jpg",
+   "formato": "Vídeo 9:16 · 52 s",
+   "mb": 19.0
+  },
+  {
+   "cat": "videos",
+   "titulo": "Para quem vende site",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-site.mp4",
+   "previa": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-site.jpg",
+   "formato": "Vídeo 9:16 · 52 s",
+   "mb": 19.0
+  },
+  {
+   "cat": "videos",
+   "titulo": "Para quem faz social media",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-social.mp4",
+   "previa": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-social.jpg",
+   "formato": "Vídeo 9:16 · 52 s",
+   "mb": 19.1
+  },
+  {
+   "cat": "videos",
+   "titulo": "Para quem vende tráfego pago",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-trafego.mp4",
+   "previa": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-trafego.jpg",
+   "formato": "Vídeo 9:16 · 52 s",
+   "mb": 19.1
+  },
+  {
+   "cat": "videos",
+   "titulo": "O Google Maps tá cheio de cliente",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/radar-HD-D-maps.mp4",
+   "previa": "https://mobdesignner.com.br/radar/materiais/radar-HD-D-maps.jpg",
+   "formato": "Vídeo 9:16 · 52 s",
+   "mb": 19.0
+  },
+  {
+   "cat": "telas",
+   "titulo": "Captura no mapa",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/app-captura.jpg",
+   "previa": "https://mobdesignner.com.br/radar/app-captura.webp",
+   "formato": "Print do app",
+   "mb": 0.06
+  },
+  {
+   "cat": "telas",
+   "titulo": "Lista de comércios",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/app-leads.jpg",
+   "previa": "https://mobdesignner.com.br/radar/app-leads.webp",
+   "formato": "Print do app",
+   "mb": 0.09
+  },
+  {
+   "cat": "telas",
+   "titulo": "Ficha do comércio",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/app-lead.jpg",
+   "previa": "https://mobdesignner.com.br/radar/app-lead.webp",
+   "formato": "Print do app",
+   "mb": 0.1
+  },
+  {
+   "cat": "telas",
+   "titulo": "Nota de 0 a 100",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/app-diagnostico.jpg",
+   "previa": "https://mobdesignner.com.br/radar/app-diagnostico.webp",
+   "formato": "Print do app",
+   "mb": 0.16
+  },
+  {
+   "cat": "telas",
+   "titulo": "Proposta pronta",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/app-proposta.jpg",
+   "previa": "https://mobdesignner.com.br/radar/app-proposta.webp",
+   "formato": "Print do app",
+   "mb": 0.09
+  },
+  {
+   "cat": "telas",
+   "titulo": "Rota do dia",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/app-rota.jpg",
+   "previa": "https://mobdesignner.com.br/radar/app-rota.webp",
+   "formato": "Print do app",
+   "mb": 0.08
+  },
+  {
+   "cat": "artes",
+   "titulo": "Garantia de 7 dias",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/garantia-7-dias.jpg",
+   "previa": "https://mobdesignner.com.br/radar/materiais/garantia-7-dias-p.jpg",
+   "formato": "Arte horizontal",
+   "mb": 0.09
+  }
+ ]
+}
