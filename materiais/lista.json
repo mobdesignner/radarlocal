@@ -1,0 +1,78 @@
+{
+ "versao": 3,
+ "atualizado": "2026-12-09",
+ "itens": [
+  {
+   "cat": "videos",
+   "titulo": "Para quem vende Google Meu Negócio",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-gmn.mp4",
+   "previa": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-gmn.jpg",
+   "formato": "Vídeo 9:16 · 52 s",
+   "mb": 19.0
+  },
+  {
+   "cat": "videos",
+   "titulo": "Para quem vende site",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-site.mp4",
+   "previa": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-site.jpg",
+   "formato": "Vídeo 9:16 · 52 s",
+   "mb": 19.0
+  },
+  {
+   "cat": "videos",
+   "titulo": "Para quem faz social media",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-social.mp4",
+   "previa": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-social.jpg",
+   "formato": "Vídeo 9:16 · 52 s",
+   "mb": 19.1
+  },
+  {
+   "cat": "videos",
+   "titulo": "Para quem vende tráfego pago",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-trafego.mp4",
+   "previa": "https://mobdesignner.com.br/radar/materiais/radar-HD-A-trafego.jpg",
+   "formato": "Vídeo 9:16 · 52 s",
+   "mb": 19.1
+  },
+  {
+   "cat": "videos",
+   "titulo": "O Google Maps tá cheio de cliente",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/radar-HD-D-maps.mp4",
+   "previa": "https://mobdesignner.com.br/radar/materiais/radar-HD-D-maps.jpg",
+   "formato": "Vídeo 9:16 · 52 s",
+   "mb": 19.0
+  },
+  {
+   "cat": "videos",
+   "titulo": "Guru vende mentoria, eu acho cliente",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/radar-guru-mentoria.mp4",
+   "previa": "https://mobdesignner.com.br/radar/materiais/radar-guru-mentoria.jpg",
+   "formato": "Vídeo 9:16 · 39 s",
+   "mb": 6.0
+  },
+  {
+   "cat": "videos",
+   "titulo": "Aplicativo que coloca cliente na tela",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/radar-aplicativo.mp4",
+   "previa": "https://mobdesignner.com.br/radar/materiais/radar-aplicativo.jpg",
+   "formato": "Vídeo 9:16 · 23 s",
+   "mb": 2.4
+  },
+  {
+   "cat": "artes",
+   "titulo": "Garantia de 7 dias",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/garantia-7-dias.jpg",
+   "previa": "https://mobdesignner.com.br/radar/materiais/garantia-7-dias-p.jpg",
+   "formato": "Arte horizontal",
+   "mb": 0.09
+  }
+ ],
+ "drive": {
+  "pasta": "",
+  "feed": "",
+  "stories": "",
+  "videos": "",
+  "prints": "",
+  "logo": ""
+ }
+}
