@@ -1,5 +1,5 @@
 {
- "versao": 2,
+ "versao": 3,
  "atualizado": "2026-12-09",
  "itens": [
   {
@@ -66,5 +66,13 @@
    "formato": "Arte horizontal",
    "mb": 0.09
   }
- ]
+ ],
+ "drive": {
+  "pasta": "",
+  "feed": "",
+  "stories": "",
+  "videos": "",
+  "prints": "",
+  "logo": ""
+ }
 }
