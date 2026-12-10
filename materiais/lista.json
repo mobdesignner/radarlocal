@@ -1,5 +1,5 @@
 {
- "versao": 1,
+ "versao": 2,
  "atualizado": "2026-12-09",
  "itens": [
   {
@@ -43,52 +43,20 @@
    "mb": 19.0
   },
   {
-   "cat": "telas",
-   "titulo": "Captura no mapa",
-   "arquivo": "https://mobdesignner.com.br/radar/materiais/app-captura.jpg",
-   "previa": "https://mobdesignner.com.br/radar/app-captura.webp",
-   "formato": "Print do app",
-   "mb": 0.06
+   "cat": "videos",
+   "titulo": "Guru vende mentoria, eu acho cliente",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/radar-guru-mentoria.mp4",
+   "previa": "https://mobdesignner.com.br/radar/materiais/radar-guru-mentoria.jpg",
+   "formato": "Vídeo 9:16 · 39 s",
+   "mb": 6.0
   },
   {
-   "cat": "telas",
-   "titulo": "Lista de comércios",
-   "arquivo": "https://mobdesignner.com.br/radar/materiais/app-leads.jpg",
-   "previa": "https://mobdesignner.com.br/radar/app-leads.webp",
-   "formato": "Print do app",
-   "mb": 0.09
-  },
-  {
-   "cat": "telas",
-   "titulo": "Ficha do comércio",
-   "arquivo": "https://mobdesignner.com.br/radar/materiais/app-lead.jpg",
-   "previa": "https://mobdesignner.com.br/radar/app-lead.webp",
-   "formato": "Print do app",
-   "mb": 0.1
-  },
-  {
-   "cat": "telas",
-   "titulo": "Nota de 0 a 100",
-   "arquivo": "https://mobdesignner.com.br/radar/materiais/app-diagnostico.jpg",
-   "previa": "https://mobdesignner.com.br/radar/app-diagnostico.webp",
-   "formato": "Print do app",
-   "mb": 0.16
-  },
-  {
-   "cat": "telas",
-   "titulo": "Proposta pronta",
-   "arquivo": "https://mobdesignner.com.br/radar/materiais/app-proposta.jpg",
-   "previa": "https://mobdesignner.com.br/radar/app-proposta.webp",
-   "formato": "Print do app",
-   "mb": 0.09
-  },
-  {
-   "cat": "telas",
-   "titulo": "Rota do dia",
-   "arquivo": "https://mobdesignner.com.br/radar/materiais/app-rota.jpg",
-   "previa": "https://mobdesignner.com.br/radar/app-rota.webp",
-   "formato": "Print do app",
-   "mb": 0.08
+   "cat": "videos",
+   "titulo": "Aplicativo que coloca cliente na tela",
+   "arquivo": "https://mobdesignner.com.br/radar/materiais/radar-aplicativo.mp4",
+   "previa": "https://mobdesignner.com.br/radar/materiais/radar-aplicativo.jpg",
+   "formato": "Vídeo 9:16 · 23 s",
+   "mb": 2.4
   },
   {
    "cat": "artes",
