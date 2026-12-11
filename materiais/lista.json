@@ -1,5 +1,5 @@
 {
- "versao": 3,
+ "versao": 4,
  "atualizado": "2026-12-11",
  "itens": [
   {
@@ -73,6 +73,15 @@
   "feed": "https://drive.google.com/drive/folders/1ixSVTCKln9npoOXX1QIdArjqkKl9dH6m",
   "stories": "https://drive.google.com/drive/folders/1qj4optlCUP4STVkgf_y7hxTt8-FwW9Wx",
   "prints": "https://drive.google.com/drive/folders/1YkvLjiwRRvkBFqwrsNweAI1KwlDZJ-m_",
-  "logo": "https://drive.google.com/drive/folders/15l0WRN-a4hQxtBfzFmaG4v2gsCKsl2I_"
+  "logo": "https://drive.google.com/drive/folders/15l0WRN-a4hQxtBfzFmaG4v2gsCKsl2I_",
+  "artes": "https://drive.google.com/drive/folders/13zzwquiUZrIf_7LFhkhA2N569qQEkAJa"
+ },
+ "quantos": {
+  "videos": 8,
+  "feed": 32,
+  "stories": 32,
+  "prints": 11,
+  "logo": 12,
+  "artes": 1
  }
 }
