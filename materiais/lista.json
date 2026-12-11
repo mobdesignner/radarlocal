@@ -1,6 +1,6 @@
 {
  "versao": 3,
- "atualizado": "2026-12-09",
+ "atualizado": "2026-12-11",
  "itens": [
   {
    "cat": "videos",
@@ -68,11 +68,11 @@
   }
  ],
  "drive": {
-  "pasta": "",
-  "feed": "",
-  "stories": "",
-  "videos": "",
-  "prints": "",
-  "logo": ""
+  "pasta": "https://drive.google.com/drive/folders/1V6qmz07V4gaD9GSCfGDA00i6-8Njhp7s",
+  "videos": "https://drive.google.com/drive/folders/1dRJce-eE9_DFYO7-WhwvcbrYliR1es4o",
+  "feed": "https://drive.google.com/drive/folders/1ixSVTCKln9npoOXX1QIdArjqkKl9dH6m",
+  "stories": "https://drive.google.com/drive/folders/1qj4optlCUP4STVkgf_y7hxTt8-FwW9Wx",
+  "prints": "https://drive.google.com/drive/folders/1YkvLjiwRRvkBFqwrsNweAI1KwlDZJ-m_",
+  "logo": "https://drive.google.com/drive/folders/15l0WRN-a4hQxtBfzFmaG4v2gsCKsl2I_"
  }
 }
